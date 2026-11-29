@@ -1,0 +1,59 @@
+{
+  "id": "reunion_01",
+  "titre": "Point hebdomadaire de l'application Fitaterana",
+  "date_reunion": "2026-11-30",
+  "participants": [
+    { "nom": "Andry", "role": "Chef de projet" },
+    { "nom": "Fanja", "role": "Développeuse" },
+    { "nom": "Hery", "role": "Designer" }
+  ],
+  "compte_rendu": {
+    "contexte": "Point hebdomadaire de l'équipe qui développe l'application mobile Fitaterana (lignes de bus d'Antananarivo), avant la démo client du vendredi 11 décembre.",
+    "points_discutes": [
+      "Avancement du sprint : l'écran de recherche des lignes est terminé, les 340 arrêts s'affichent et 85 % des tests passent",
+      "Bug de connexion sur Android 12 : l'application plante sans réseau à cause de l'appel à l'API au démarrage, ce qui bloque la démo",
+      "Favoris terminés : jusqu'à dix arrêts enregistrés",
+      "Test auprès de cinq étudiants : recherche jugée claire ; l'heure du prochain bus est demandée mais impossible sans données en temps réel, hors de cette version",
+      "Design : icônes des lignes terminées ; refonte de l'interface en mode sombre proposée par Hery puis écartée faute de temps",
+      "Paiement mobile : intégration estimée à au moins trois semaines",
+      "Liste des arrêts à mettre à jour, elle date de l'an dernier",
+      "Démo client le vendredi 11 décembre à 14 h : vingt minutes sur la recherche, les favoris et l'écran d'accueil, puis les questions ; une répétition est envisagée mais pas décidée"
+    ],
+    "decisions": [
+      {
+        "description": "Le paiement mobile est retiré de la version 1.2 et reporté à la version 2",
+        "extrait_source": "Donc on sort le paiement mobile de la version 1.2. C'est décidé, on le garde pour la version 2."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Corriger le bug de connexion sur Android 12",
+        "responsable": "Fanja",
+        "echeance": "2026-12-02",
+        "echeance_texte": "d'ici mercredi",
+        "extrait_source": "Fanja, tu peux corriger ce bug d'ici mercredi ?"
+      },
+      {
+        "description": "Préparer les maquettes de l'écran d'accueil",
+        "responsable": "Hery",
+        "echeance": "2026-12-10",
+        "echeance_texte": "avant le 10 décembre",
+        "extrait_source": "Hery, tu peux les préparer avant le 10 décembre ?"
+      },
+      {
+        "description": "Envoyer au client l'invitation à la démo, avec l'ordre du jour",
+        "responsable": "Andry",
+        "echeance": "2026-11-30",
+        "echeance_texte": "aujourd'hui",
+        "extrait_source": "Oui, je l'envoie aujourd'hui, avec l'ordre du jour."
+      },
+      {
+        "description": "Mettre à jour la liste des arrêts",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Oui, quelqu'un devra mettre à jour la liste des arrêts."
+      }
+    ]
+  }
+}

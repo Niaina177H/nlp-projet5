@@ -1,0 +1,77 @@
+{
+  "id": "reunion_03",
+  "titre": "Refonte du site de Vanille Mazava",
+  "date_reunion": "2026-12-08",
+  "participants": [
+    { "nom": "Julie", "role": "Cliente, gérante de la boutique Vanille Mazava" },
+    { "nom": "Nirina", "role": "Cheffe de projet de l'agence" },
+    { "nom": "Toky", "role": "Développeur de l'agence" }
+  ],
+  "compte_rendu": {
+    "contexte": "Réunion entre l'agence web (Nirina et Toky) et Julie, gérante de la boutique Vanille Mazava, pour lancer la refonte du site avec vente en ligne.",
+    "points_discutes": [
+      "Site actuel vieux de presque dix ans : pas de HTTPS, mal affiché sur téléphone, pas de vente en ligne ; la moitié des commandes arrive par WhatsApp",
+      "Ventes à l'export, surtout en France et un peu au Canada",
+      "Deux options : A, WordPress et WooCommerce, 4 800 000 ariary en six semaines ; B, développement sur mesure, 9 500 000 ariary en trois mois, écartée car trop chère",
+      "Catalogue d'une quarantaine de produits",
+      "Mise en ligne prévue vers la fin janvier, avant les commandes de la Saint-Valentin",
+      "Paiement en ligne : carte bancaire pour les clients à l'étranger, mobile money pour les clients locaux",
+      "Langues : français et anglais au lancement ; le malgache reste une question ouverte",
+      "Référencement (SEO) : il faut des textes et des photos pour chaque produit",
+      "Statistiques de visite : compte Google Analytics déjà créé par Julie",
+      "Nom de domaine vanillemazava.mg à acheter, sans savoir encore si c'est l'agence ou la boutique",
+      "Prochaine réunion le jeudi 17 décembre au matin"
+    ],
+    "decisions": [
+      {
+        "description": "Le site est fait avec l'option A : WordPress et WooCommerce",
+        "extrait_source": "Oui, on part sur l'option A."
+      },
+      {
+        "description": "Le paiement en ligne accepte la carte bancaire et le mobile money",
+        "extrait_source": "WooCommerce gère les deux, pas de problème. On active les deux, alors."
+      },
+      {
+        "description": "Le site est en français et en anglais pour le lancement",
+        "extrait_source": "D'accord, donc français et anglais pour le lancement."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Envoyer les photos des produits et les textes",
+        "responsable": "Julie",
+        "echeance": null,
+        "echeance_texte": "vendredi prochain",
+        "extrait_source": "Oui, je vous les envoie vendredi prochain."
+      },
+      {
+        "description": "Envoyer le devis détaillé de l'option A pour signature",
+        "responsable": "Nirina",
+        "echeance": "2026-12-09",
+        "echeance_texte": "demain",
+        "extrait_source": "Oui, je vous l'envoie demain, pour signature."
+      },
+      {
+        "description": "Acheter le nom de domaine vanillemazava.mg",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Autre chose : il faudra acheter le nom de domaine, vanillemazava point mg."
+      },
+      {
+        "description": "Récupérer auprès de son neveu les codes d'accès de l'hébergement de l'ancien site",
+        "responsable": "Julie",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Julie, vous pouvez récupérer les accès de l'ancien site auprès de lui ?"
+      },
+      {
+        "description": "Préparer une maquette de la page d'accueil, en français et en anglais",
+        "responsable": "Toky",
+        "echeance": "2026-12-17",
+        "echeance_texte": "pour la prochaine réunion",
+        "extrait_source": "Toky, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ?"
+      }
+    ]
+  }
+}

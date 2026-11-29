@@ -1,0 +1,72 @@
+{
+  "id": "reunion_05",
+  "titre": "Recrutement d'un stagiaire en comptabilité",
+  "date_reunion": "2026-12-03",
+  "participants": [
+    { "nom": "Faly", "role": "Responsable de l'agence" },
+    { "nom": "Nomena", "role": "Assistante RH" }
+  ],
+  "compte_rendu": {
+    "contexte": "Point rapide entre Faly, responsable de l'agence, et Nomena, assistante RH, sur le recrutement d'un stagiaire en comptabilité.",
+    "points_discutes": [
+      "Douze candidatures reçues, par le site de l'université (offre déjà publiée) et par LinkedIn ; les candidats viennent surtout de l'université d'Antananarivo, deux de l'ISCAM",
+      "Trois candidats retenus pour l'entretien : Tahina, Elie et Mendrika",
+      "Profils : Tahina a fait son stage dans un cabinet à Toamasina, Mendrika parle aussi espagnol, Elie a surtout travaillé sur Excel et Ciel Compta",
+      "Test écrit avant l'entretien proposé par Nomena puis écarté, car il rallonge le recrutement",
+      "Entretiens en présentiel à l'agence, les après-midi du mercredi 9 et du jeudi 10 décembre : 45 minutes chacun, menés par Faly et Nomena, sans le directeur dans le jury",
+      "Indemnité de 300 000 ariary par mois pendant six mois, du lundi au vendredi de 8 h à 16 h ; début du stage le 15 janvier",
+      "Faly sera le tuteur du stagiaire",
+      "L'an dernier, le stagiaire n'a eu accès au logiciel de comptabilité qu'à sa deuxième semaine : cette fois, tout doit être prêt le premier jour",
+      "Poste de travail et convention de stage à préparer",
+      "Prochain point après les entretiens, le vendredi 11 décembre en fin de matinée"
+    ],
+    "decisions": [
+      {
+        "description": "Tahina, Elie et Mendrika sont retenus pour les entretiens",
+        "extrait_source": "Oui, on retient ces trois-là pour les entretiens."
+      },
+      {
+        "description": "Les entretiens ont lieu en présentiel à l'agence, les après-midi du mercredi 9 et du jeudi 10 décembre",
+        "extrait_source": "On les fait en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi."
+      },
+      {
+        "description": "L'indemnité de stage est de 300 000 ariary par mois pendant six mois",
+        "extrait_source": "Oui, trois cent mille par mois, pendant six mois. C'est validé avec la direction."
+      },
+      {
+        "description": "Faly est le tuteur du stagiaire",
+        "extrait_source": "Oui, c'est moi qui serai son tuteur."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Appeler les trois candidats pour fixer les heures d'entretien",
+        "responsable": "Nomena",
+        "echeance": "2026-12-04",
+        "echeance_texte": "demain",
+        "extrait_source": "Nomena, tu peux appeler les trois candidats demain pour fixer les heures ?"
+      },
+      {
+        "description": "Préparer les questions d'entretien",
+        "responsable": "Faly",
+        "echeance": "2026-12-07",
+        "echeance_texte": "pour lundi prochain",
+        "extrait_source": "Oui, je les prépare pour lundi prochain."
+      },
+      {
+        "description": "Réserver un ordinateur, un bureau et l'accès au logiciel de comptabilité pour le stagiaire",
+        "responsable": "Nomena",
+        "echeance": "2027-01-15",
+        "echeance_texte": "avant le 15 janvier",
+        "extrait_source": "Nomena, tu peux réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier ?"
+      },
+      {
+        "description": "Préparer la convention de stage avec l'université",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Il faudra aussi préparer la convention de stage avec l'université."
+      }
+    ]
+  }
+}

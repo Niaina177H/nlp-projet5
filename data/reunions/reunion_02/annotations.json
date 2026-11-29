@@ -1,0 +1,73 @@
+{
+  "id": "reunion_02",
+  "titre": "Organisation de la journée portes ouvertes",
+  "date_reunion": "2026-12-02",
+  "participants": [
+    { "nom": "Miora", "role": "Présidente du BDE" },
+    { "nom": "Tsiry", "role": "Trésorier" },
+    { "nom": "Lalaina", "role": "Chargée de communication" },
+    { "nom": "Rado", "role": "Chargé de logistique" }
+  ],
+  "compte_rendu": {
+    "contexte": "Réunion du bureau des étudiants (BDE) pour organiser la journée portes ouvertes de l'école, le samedi 19 décembre.",
+    "points_discutes": [
+      "Date confirmée avec l'administration : samedi 19 décembre, de 9 h à 16 h",
+      "Budget de 1 200 000 ariary (subvention de l'école et vente des tee-shirts), environ 150 visiteurs attendus",
+      "Concert proposé par Lalaina puis écarté : un groupe coûterait 900 000 ariary, trop cher",
+      "Scène ouverte proposée par Rado pour remplacer le concert ; il faudra une sonorisation",
+      "Programme : visites guidées des salles toutes les heures le matin, scène ouverte l'après-midi, stands des quatre filières (informatique, gestion, droit, tourisme) toute la journée",
+      "Sans concert, il reste environ un million d'ariary pour la sonorisation, la décoration et les flyers",
+      "Communication : affiches et publication sur la page Facebook du BDE",
+      "Venue de deux ou trois anciens élèves pour témoigner",
+      "Logistique : amphi B et six tables pour les stands des filières, tables déjà réservées auprès du club de théâtre",
+      "Buvette : pas décidée, à rediscuter la semaine prochaine"
+    ],
+    "decisions": [
+      {
+        "description": "La journée portes ouvertes a lieu le samedi 19 décembre, de 9 h à 16 h",
+        "extrait_source": "Oui, c'est confirmé pour le 19."
+      },
+      {
+        "description": "Une scène ouverte avec les étudiants remplace le concert",
+        "extrait_source": "Alors on part sur la scène ouverte."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Ramener trois devis pour la sonorisation",
+        "responsable": "Tsiry",
+        "echeance": "2026-12-12",
+        "echeance_texte": "d'ici le 12 décembre",
+        "extrait_source": "Oui, Tsiry, tu nous ramènes trois devis pour la sono d'ici le 12 décembre ?"
+      },
+      {
+        "description": "Faire les affiches",
+        "responsable": "Rado",
+        "echeance": "2026-12-07",
+        "echeance_texte": "pour lundi prochain",
+        "extrait_source": "Oui, je reprends. Je les fais pour lundi prochain."
+      },
+      {
+        "description": "Publier l'annonce sur la page Facebook du BDE",
+        "responsable": "Lalaina",
+        "echeance": "2026-12-16",
+        "echeance_texte": "dans deux semaines",
+        "extrait_source": "Je la publie dans deux semaines, comme ça c'est frais dans la tête des gens."
+      },
+      {
+        "description": "Contacter les anciens élèves pour qu'ils viennent témoigner",
+        "responsable": "Miora",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Miora, tu contactes les anciens ?"
+      },
+      {
+        "description": "Demander à l'administration l'autorisation d'utiliser l'amphi B",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": "rapidement",
+        "extrait_source": "Il faut demander l'autorisation à l'administration pour l'amphi, et rapidement, parce qu'ils sont lents à répondre."
+      }
+    ]
+  }
+}

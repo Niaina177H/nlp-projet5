@@ -1,0 +1,3 @@
+Remplacer ce texte par la transcription exacte de audio.wav, faite à l'écoute.
+Écrire ce qui est dit, hésitations comprises (« euh » inclus ou exclus, mais de la même façon pour toutes les réunions).
+Ne pas indiquer les noms des locuteurs ni d'horodatage : le WER se calcule sur le texte seul.

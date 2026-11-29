@@ -1,0 +1,29 @@
+{
+  "id": "reelle_NN",
+  "titre": "Titre de la réunion",
+  "date_reunion": "AAAA-MM-JJ",
+  "participants": [
+    { "nom": "Nom ou prénom entendu", "role": "Rôle, s'il est connu" }
+  ],
+  "compte_rendu": {
+    "contexte": "Pourquoi la réunion a lieu, en une ou deux phrases.",
+    "points_discutes": [
+      "Premier sujet abordé"
+    ],
+    "decisions": [
+      {
+        "description": "Ce qui a été décidé",
+        "extrait_source": "Phrase de la transcription où la décision est prise"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Tâche",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Phrase de la transcription"
+      }
+    ]
+  }
+}

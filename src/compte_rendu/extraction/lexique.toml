@@ -1,0 +1,171 @@
+# Lexique des réunions : expressions qui signalent ce qu'il faut faire remonter dans le compte rendu.
+#
+# Le repérage (extraction/reperage.py) étiquette chaque phrase de la transcription qui contient une
+# de ces expressions. Les phrases étiquetées sont données au LLM comme indices : ce sont des pistes à
+# vérifier, pas des certitudes ("il faut dire que..." contient "il faut" sans être une tâche).
+#
+# Chaque catégorie a :
+#   nom          libellé court affiché dans les indices
+#   consigne     ce que le LLM doit faire d'une phrase de cette catégorie
+#   expressions  texte cherché tel quel, en mots entiers, sans tenir compte des majuscules,
+#                des accents ni du type d'apostrophe (’ ou ')
+#   motifs       expressions régulières, appliquées au texte en minuscules et sans accents
+#                (écrire "decide" et non "décidé" dans un motif)
+#   exclut       (facultatif) catégories retirées de la phrase quand celle-ci est trouvée
+#                ("on verra qui s'en occupe" contient "s'en occupe" mais ne désigne personne)
+#   hors_question (facultatif) true : la catégorie est ignorée dans une phrase qui finit par "?"
+#
+# Règle pour enrichir ce fichier : ajouter des formulations générales, jamais des phrases recopiées
+# des réunions du corpus. Sinon l'évaluation mesure le lexique plutôt que le système.
+
+[decision]
+nom = "décision"
+consigne = "Mettre dans decisions si la décision est réellement prise, pas seulement proposée."
+hors_question = true
+expressions = [
+    "c'est décidé", "on a décidé", "nous avons décidé", "j'ai décidé", "on décide", "décision",
+    "on valide", "c'est validé", "on a validé", "validé", "on approuve", "approuvé",
+    "on part sur", "on part là-dessus", "on retient", "on garde", "on choisit", "on a choisi",
+    "on opte pour", "on adopte", "adopté", "c'est acté", "on acte", "acté",
+    "tout le monde est d'accord", "on est d'accord", "on est tous d'accord", "d'accord pour",
+    "c'est convenu", "on a convenu", "c'est entendu", "c'est tranché", "on tranche",
+    "on fait comme ça", "on confirme", "c'est confirmé", "on maintient", "feu vert",
+    "c'est bon pour moi", "ça me va", "marché conclu",
+]
+motifs = [
+    '\bon passe (a|sur|en) (?!la suite|autre chose|l.ordre)',
+]
+
+[rejet]
+nom = "proposition rejetée"
+consigne = "Une proposition écartée n'est ni une tâche ni une décision : la mentionner dans points_discutes."
+expressions = [
+    "on abandonne", "abandonné", "on laisse tomber", "on oublie", "on ne garde pas",
+    "on ne retient pas", "pas retenu", "non retenu", "on refuse", "refusé", "on rejette", "rejeté",
+    "on écarte", "écarté", "on renonce", "on ne fera pas", "on ne le fait pas", "on ne va pas",
+    "hors de question", "pas question", "on annule", "annulé", "trop cher", "pas prioritaire",
+    "ce n'est pas une bonne idée", "je ne suis pas d'accord", "pas d'accord",
+]
+
+[en_suspens]
+nom = "non tranché"
+consigne = "Sujet discuté mais pas décidé : le citer dans points_discutes, pas dans decisions."
+expressions = [
+    "on verra", "à voir", "on en reparle", "on en reparlera", "on y reviendra", "à revoir",
+    "à rediscuter", "on reporte", "reporté", "on remet à plus tard", "à trancher",
+    "pas encore décidé", "rien n'est décidé", "on n'a pas décidé", "en attente", "en suspens",
+    "à confirmer", "on attend", "point ouvert", "question ouverte", "je ne sais pas encore",
+    "on ne sait pas encore", "il faut qu'on en discute", "à réfléchir", "on réfléchit",
+]
+
+[tache]
+nom = "tâche"
+consigne = "Action à faire après la réunion : une entrée dans taches, avec la phrase dans extrait_source."
+expressions = [
+    "il faut", "il faudrait", "il faudra", "faudrait", "on doit", "on devrait", "on devra",
+    "tu dois", "vous devez", "tu devras", "tu peux", "tu pourrais", "pourrais-tu", "peux-tu",
+    "est-ce que tu peux", "est-ce que tu pourrais", "pouvez-vous", "vous pouvez", "vous pourriez",
+    "je vais", "je dois", "je vais m'occuper", "je peux le faire", "je le fais", "je la fais",
+    "je les fais", "à faire", "action", "actions", "prochaine étape", "prochaines étapes",
+    "n'oublie pas", "n'oubliez pas", "pense à", "pensez à", "merci de", "il reste à",
+    "il nous reste à", "reste à faire",
+]
+
+[attribution]
+nom = "responsable désigné"
+consigne = "Si un nom de personne est dit dans la phrase ou juste avant, c'est le responsable. Sans nom, responsable = null."
+expressions = [
+    "je m'en charge", "je m'en occupe", "je m'occupe", "je me charge", "je prends",
+    "c'est moi qui", "c'est toi qui", "c'est lui qui", "c'est elle qui", "c'est vous qui",
+    "tu t'en charges", "tu t'en occupes", "tu t'occupes", "tu te charges",
+    "s'en charge", "s'en occupe", "s'occupe de", "se charge de", "s'en chargera", "s'en occupera",
+    "est responsable", "sera responsable", "responsable de", "confié à", "on confie",
+    "je te laisse", "je vous laisse", "je délègue", "volontaire", "je veux bien",
+]
+
+[sans_responsable]
+nom = "aucun responsable"
+consigne = "Personne n'a été désigné : responsable = null, ne jamais deviner un nom."
+exclut = ["attribution"]
+expressions = [
+    "on verra qui", "qui s'en occupe", "qui s'en charge", "qui veut", "quelqu'un",
+    "personne ne", "pas encore attribué", "à attribuer", "à répartir", "on se répartira",
+    "on décidera qui", "il faudra trouver quelqu'un", "un volontaire",
+]
+
+[reattribution]
+nom = "changement de responsable"
+consigne = "La tâche change de main : garder seulement le dernier responsable nommé."
+expressions = [
+    "finalement c'est", "finalement", "plutôt toi", "plutôt moi", "c'est plutôt", "à la place",
+    "à sa place", "à ta place", "au lieu de", "je te passe", "je te le passe", "je te la passe",
+    "tu reprends", "tu peux reprendre", "je reprends", "je laisse ça à",
+    "je n'aurai pas le temps", "je ne pourrai pas", "il n'aura pas le temps",
+    "elle n'aura pas le temps", "je ne peux pas m'en occuper",
+]
+
+[echeance]
+nom = "échéance"
+consigne = "Recopier l'expression dans echeance_texte. Remplir echeance (AAAA-MM-JJ) seulement si la date se déduit sans ambiguïté de la date de la réunion."
+expressions = [
+    "aujourd'hui", "ce soir", "ce matin", "cet après-midi", "dans la journée", "demain",
+    "après-demain", "cette semaine", "la semaine prochaine", "semaine prochaine",
+    "fin de semaine", "en fin de semaine", "d'ici la fin de la semaine", "fin du mois",
+    "la fin du mois", "le mois prochain", "fin d'année", "au plus tard", "date limite",
+    "deadline", "échéance", "délai", "la prochaine réunion", "prochaine réunion",
+]
+motifs = [
+    '\b(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\b',
+    '\b(d.ici|avant|pour|jusqu.a|au plus tard) (le |la |lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|demain|ce soir|fin)',
+    '\bdans (\d+|un|une|deux|trois|quatre|cinq|six|sept|huit|dix|quinze) (jours?|semaines?|mois)\b',
+    '\b\d{1,2}(er)? (janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)\b',
+    '\b\d{1,2}/\d{1,2}(/\d{2,4})?\b',
+]
+
+[echeance_vague]
+nom = "échéance floue"
+consigne = "Délai sans date précise : echeance_texte = l'expression, echeance = null."
+expressions = [
+    "dès que possible", "asap", "au plus vite", "le plus vite possible", "rapidement",
+    "bientôt", "prochainement", "sous peu", "quand tu peux", "quand tu auras le temps",
+    "quand vous pourrez", "plus tard", "un de ces jours", "à terme",
+    "dans les prochains jours", "dans les jours qui viennent", "dans les semaines qui viennent",
+]
+
+[proposition]
+nom = "proposition"
+consigne = "Idée avancée, pas encore acceptée : ce n'est une décision que si quelqu'un la valide ensuite."
+expressions = [
+    "je propose", "je suggère", "on pourrait", "vous pourriez", "et si on", "pourquoi pas",
+    "proposition", "idée", "il serait bien", "ce serait bien", "ça serait bien", "à envisager",
+    "on envisage", "éventuellement", "peut-être", "une option", "hypothèse",
+]
+
+[sujet]
+nom = "nouveau sujet"
+consigne = "Début d'un sujet : chaque sujet distinct donne un élément de points_discutes."
+expressions = [
+    "ordre du jour", "premier point", "deuxième point", "troisième point", "dernier point",
+    "point suivant", "autre point", "un autre sujet", "on passe au", "passons à", "passons au",
+    "concernant", "en ce qui concerne", "au sujet de", "à propos de", "pour ce qui est de",
+    "parlons de", "on commence par", "pour commencer", "pour finir", "pour conclure",
+    "en conclusion", "pour résumer", "récapitulons", "si je résume", "côté",
+]
+
+[probleme]
+nom = "problème ou risque"
+consigne = "Problème, retard ou risque signalé : à mentionner dans points_discutes."
+expressions = [
+    "problème", "souci", "bloquant", "bloqué", "blocage", "risque", "retard", "en retard",
+    "difficulté", "bug", "panne", "urgent", "urgence", "inquiet", "inquiète", "il manque",
+    "pas suffisant", "dépassement", "hors budget", "ça ne marche pas", "ça ne fonctionne pas",
+]
+
+[chiffre]
+nom = "chiffre"
+consigne = "Montant, quantité ou pourcentage : le reprendre exactement, sans l'arrondir ni le modifier."
+expressions = ["budget", "coût", "devis", "prix", "tarif", "facture"]
+motifs = [
+    '\b\d+([.,]\d+)? ?(%|k?€|\$|(euros?|ariary|ar|mga|pour ?cent|dollars?)\b)',
+    '\b\d+([.,]\d+)? ?(k|m|millions?|milliers?|mille)\b',
+]

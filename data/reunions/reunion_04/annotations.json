@@ -1,0 +1,68 @@
+{
+  "id": "reunion_04",
+  "titre": "Comité informatique après la panne du serveur de fichiers",
+  "date_reunion": "2026-12-10",
+  "participants": [
+    { "nom": "Voahangy", "role": "Responsable informatique" },
+    { "nom": "Mamy", "role": "Administrateur système" },
+    { "nom": "Haingo", "role": "Responsable RH" }
+  ],
+  "compte_rendu": {
+    "contexte": "Comité informatique après la panne du serveur de fichiers du mardi 8 décembre, avec un point sur les sauvegardes et sur la migration de la paie vers le logiciel Karama.",
+    "points_discutes": [
+      "Panne du serveur de fichiers mardi de 9 h à 14 h : disque plein à 100 % après la copie de 2 To de vidéos de formation, RAID en défaut, environ 40 personnes touchées",
+      "Pendant la panne, les utilisateurs ont été prévenus un par un par téléphone (presque une heure) et les RH ont envoyé les bulletins de paie par mail depuis un autre poste",
+      "Panne réglée : place libérée et disque défectueux remplacé mercredi",
+      "Proposition de Mamy de tout passer sur Google Drive, écartée : les données RH et la paie restent sur les serveurs internes",
+      "Sauvegardes : elles tournent toutes les nuits, mais aucune restauration n'a été testée depuis six mois",
+      "Procédure en cas de panne à rédiger, rédacteur à désigner au prochain comité",
+      "Migration de la paie vers Karama : bascule en janvier ou février, date pas encore fixée",
+      "Liste des 42 salariés à vérifier avant l'import dans Karama",
+      "Formation de l'équipe RH sur Karama : Mamy est en congé mardi, Sitraka la fera",
+      "Accès à Karama par VPN depuis la maison : question ouverte, à voir avec le fournisseur"
+    ],
+    "decisions": [
+      {
+        "description": "Une alerte est mise en place dès que le disque dépasse 80 %",
+        "extrait_source": "On met en place une alerte dès que le disque dépasse quatre-vingts pour cent. C'est décidé."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Configurer l'alerte de remplissage du disque à 80 %",
+        "responsable": "Mamy",
+        "echeance": "2026-12-11",
+        "echeance_texte": "demain matin",
+        "extrait_source": "Mamy, tu configures l'alerte pour demain matin ?"
+      },
+      {
+        "description": "Faire un test de restauration complet des sauvegardes",
+        "responsable": "Voahangy",
+        "echeance": "2026-12-31",
+        "echeance_texte": "d'ici la fin du mois",
+        "extrait_source": "Il faut faire un test de restauration complet d'ici la fin du mois. Je m'en occupe."
+      },
+      {
+        "description": "Rédiger une procédure en cas de panne",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Et il faudrait aussi rédiger une procédure en cas de panne, pour que tout le monde sache qui appeler."
+      },
+      {
+        "description": "Envoyer la liste des 42 salariés à vérifier avant l'import",
+        "responsable": "Haingo",
+        "echeance": null,
+        "echeance_texte": "dès que possible",
+        "extrait_source": "Oui, je vous l'envoie dès que possible."
+      },
+      {
+        "description": "Former Haingo et son équipe sur le logiciel Karama",
+        "responsable": "Sitraka",
+        "echeance": "2026-12-15",
+        "echeance_texte": "mardi après-midi",
+        "extrait_source": "D'accord, alors c'est Sitraka qui forme Haingo, mardi."
+      }
+    ]
+  }
+}

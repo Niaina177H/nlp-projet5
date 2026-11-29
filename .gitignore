@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Configuration locale (chemins machine)
+.env
+.claude/settings.local.json
+
+# Données générées et binaires lourds
+data/db/
+data/sorties/
+data/reunions/*/audio.*
+data/reelles/*/audio.*
+data/reelles/*/enregistrement_complet.*
+# Échantillons de voix : données biométriques, jamais versionnées
+data/reunions/*/voix/
+data/reelles/*/voix/
+models/
+*.sqlite
+*.sqlite3
+
+# Données internes de n8n (base, identifiants)
+n8n/.n8n/
+n8n/.cache
+
+# Système
+Thumbs.db
+desktop.ini

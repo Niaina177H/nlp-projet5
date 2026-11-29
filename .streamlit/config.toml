@@ -1,0 +1,9 @@
+[browser]
+# Pas de statistiques d'usage envoyées à Streamlit.
+gatherUsageStats = false
+
+[server]
+# L'interface n'écoute que sur la machine locale.
+address = "localhost"
+port = 8501
+maxUploadSize = 200
