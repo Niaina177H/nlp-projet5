@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" role="img" aria-labelledby="title desc">
+  <title id="title">FastAPI</title>
+  <desc id="desc">Badge de technologie FastAPI</desc>
+  <rect width="160" height="48" rx="8" fill="#ffffff" stroke="#d8dee4"/>
+  <circle cx="24" cy="24" r="15" fill="#009688"/>
+  <path d="M25 10l-9 16h7l-2 12 11-18h-7z" fill="#ffffff"/>
+  <text x="50" y="31" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#24292f">FastAPI</text>
+</svg>

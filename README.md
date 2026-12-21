@@ -2,7 +2,19 @@
 
 Projet de fin d'année (Projet 5, énoncé dans [docs/projet5.txt](docs/projet5.txt)). L'application transforme l'enregistrement audio d'une réunion en compte rendu structuré (contexte, points discutés, décisions, actions) et en liste de tâches suivies.
 
-Tout tourne sur la machine : transcription avec faster-whisper, LLM avec Ollama, automatisation avec n8n, base SQLite, interface Streamlit. Aucun audio, aucune transcription et aucun compte rendu n'est envoyé à un service en ligne. La configuration refuse toute adresse Ollama, n8n ou API qui n'est pas locale.
+## Technologies
+
+<p align="center">
+  <img src="docs/assets/tech/python.svg" alt="Python" width="150" />
+  <img src="docs/assets/tech/faster-whisper.svg" alt="faster-whisper" width="150" />
+  <img src="docs/assets/tech/ollama.svg" alt="Ollama" width="150" />
+  <br />
+  <img src="docs/assets/tech/n8n.svg" alt="n8n" width="150" />
+  <img src="docs/assets/tech/sqlite.svg" alt="SQLite" width="150" />
+  <img src="docs/assets/tech/streamlit.svg" alt="Streamlit" width="150" />
+</p>
+
+La chaîne est conçue pour rester entièrement locale : Python orchestre la transcription, le LLM, l'interface et les exports ; n8n automatise les tâches ; SQLite conserve les données. Aucun audio, aucune transcription et aucun compte rendu n'est envoyé à un service en ligne. La configuration refuse toute adresse Ollama, n8n ou API qui n'est pas locale.
 
 ## Prérequis
 

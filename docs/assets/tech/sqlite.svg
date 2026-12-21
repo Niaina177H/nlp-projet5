@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" role="img" aria-labelledby="title desc">
+  <title id="title">SQLite</title>
+  <desc id="desc">Badge de technologie SQLite</desc>
+  <rect width="160" height="48" rx="8" fill="#ffffff" stroke="#d8dee4"/>
+  <path d="M10 11h24v25H10z" fill="#003b57"/>
+  <path d="M14 15h16v4H14zm0 7h16v4H14zm0 7h10v4H14z" fill="#ffffff"/>
+  <path d="M30 29l7 7" fill="none" stroke="#7fbb42" stroke-width="4" stroke-linecap="round"/>
+  <text x="50" y="31" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#24292f">SQLite</text>
+</svg>
