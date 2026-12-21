@@ -7,7 +7,7 @@ from html import escape
 
 import streamlit as st
 
-from compte_rendu.config import RACINE, get_settings
+from compte_rendu.config import get_settings
 from compte_rendu.formats import date_courte, date_longue
 from compte_rendu.stockage import (
     OUVERTS,
@@ -107,17 +107,9 @@ def afficher() -> None:
     try:
         lignes = lister_taches(conn)
         reunions = {x["reunion"] for x in lignes}
-        try:
-            base = s.db_path.relative_to(RACINE).as_posix()
-        except ValueError:
-            base = s.db_path.name
         st.html(
             f'<p class="cr-infos">{len(lignes)} tâches issues de {len(reunions)} réunions'
             f" &nbsp;·&nbsp; {escape(date_longue(aujourd_hui))}</p>"
-            f'<p class="cr-provenance">Tâches enregistrées par le workflow n8n dans {base}. '
-            "Les responsables et échéances non précisés pendant la réunion restent vides. "
-            "Chaque matin, n8n signale une fois les échéances proches ou dépassées."
-            "</p>"
         )
         if not lignes:
             st.info("Aucune tâche pour l'instant. Elles arrivent ici quand un compte rendu "

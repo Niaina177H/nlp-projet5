@@ -11,7 +11,7 @@ import streamlit as st
 from compte_rendu import diagnostic
 from compte_rendu.config import RACINE, get_settings
 from compte_rendu.exemple import charger_exemple, reunions_corpus
-from compte_rendu.export import citations, provenance, vers_markdown, vers_pdf
+from compte_rendu.export import citations, vers_markdown, vers_pdf
 from compte_rendu.formats import date_longue, duree, horodatage
 from compte_rendu.schemas import Decision, Reunion, Tache
 from compte_rendu.stockage import fichiers
@@ -67,7 +67,6 @@ def panneau_etat() -> None:
         for c in _controles()
     )
     st.html(f'<ul class="cr-etat">{lignes}</ul>')
-    st.caption("Audio, transcriptions et comptes rendus ne quittent pas cette machine.")
 
 
 def _etat_reunion(r: Reunion) -> str:
@@ -105,11 +104,6 @@ def panneau_exemples() -> None:
     if not corpus:
         return
     st.subheader("Exemples du corpus")
-    st.caption(
-        "Réunions fictives ouvertes sans audio : dialogue du scénario et compte rendu écrit à la "
-        "main. Pour découvrir l'interface ou tester le LLM sur un texte sans erreur de "
-        "transcription."
-    )
     choix, bouton = st.columns([5, 1.3], vertical_alignment="bottom")
     identifiant = choix.selectbox(
         "Réunion du corpus",
@@ -130,10 +124,6 @@ def panneau_exemples() -> None:
 def accueil() -> None:
     st.html('<p class="cr-surtitre">Comptes rendus de réunion</p>')
     st.title("Nouvelle réunion")
-    st.html(
-        '<p class="cr-infos">De l\'enregistrement audio au compte rendu validé et aux tâches '
-        "suivies, sans rien envoyer hors de cet ordinateur.</p>"
-    )
     gauche, droite = st.columns([3, 2], gap="large")
     with gauche:
         formulaire()
@@ -168,10 +158,6 @@ def formulaire() -> None:
         envoye = st.form_submit_button(
             "Transcrire", type="primary", icon=":material/graphic_eq:", width="stretch"
         )
-    st.caption(
-        "La transcription tourne sur le processeur : compter plusieurs minutes pour une réunion "
-        "de 5 minutes. Chaque étape est enregistrée, la page peut être fermée ou rafraîchie."
-    )
     if not envoye:
         return
     if not audio or not titre.strip():
@@ -254,7 +240,6 @@ def entete(r: Reunion, courante: int) -> None:
             infos.append(", ".join(r.participants))
         st.html(
             f'<p class="cr-infos">{escape("  ·  ".join(infos))}</p>'
-            f'<p class="cr-provenance">{escape(provenance(r))}</p>'
         )
     with actions, st.container(horizontal=True, horizontal_alignment="right"):
         if st.button("Modifier", icon=":material/edit:", type="tertiary"):
@@ -419,22 +404,10 @@ def etape_transcription(r: Reunion) -> None:
         return
     gauche, droite = st.columns([2, 3], gap="large")
     with gauche:
-        mesures = [f"audio de {duree(t.duree_audio)}"]
-        if t.duree_traitement:
-            mesures.append(f"transcrit en {duree(t.duree_traitement)} (Whisper « {t.modele} »)")
-        if t.duree_diarisation:
-            mesures.append(f"locuteurs en {duree(t.duree_diarisation)}")
-        if t.corrections:
-            s_ = "s" if t.corrections > 1 else ""
-            mesures.append(f"{t.corrections} phrase{s_} corrigée{s_} à la main")
-        if not r.exemple:
-            st.caption(" · ".join(mesures).capitalize())
         _formulaire_prenoms(r)
 
-        s = get_settings()
         st.subheader("Compte rendu")
         if r.compte_rendu:
-            st.caption(provenance(r))
             if st.button("Voir le compte rendu", type="primary", icon=":material/arrow_forward:"):
                 etat.aller(3)
                 st.rerun()
@@ -443,8 +416,6 @@ def etape_transcription(r: Reunion) -> None:
                 if st.button("Remplacer", type="primary"):
                     rediger(r)
         else:
-            st.caption(f"Rédigé par {s.ollama_model} sur cet ordinateur, à partir de la "
-                       "transcription et des phrases repérées par le lexique.")
             if st.button("Rédiger le compte rendu", type="primary", icon=":material/edit_note:"):
                 rediger(r)
     with droite:
@@ -608,8 +579,6 @@ def _controles_html(r: Reunion, cites) -> str:
         f"Passages retrouvés : {passages}"
         f" &nbsp;·&nbsp; Responsables non précisés : {sans_resp}"
         f" &nbsp;·&nbsp; Échéances non précisées : {sans_date}</p>"
-        '<p class="cr-provenance">« Non précisé » est la bonne réponse quand rien n\'a été dit '
-        "pendant la réunion ; à corriger seulement si l'information a été donnée.</p>"
     )
 
 
