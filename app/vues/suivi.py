@@ -47,6 +47,7 @@ def _echeance_html(ligne, aujourd_hui: date) -> str:
 
 
 def _groupes(lignes, aujourd_hui: date) -> list[tuple[str, list]]:
+    # Les tâches fermées sont affichées séparément dans un repli.
     limite = (aujourd_hui + timedelta(days=HORIZON)).isoformat()
     jour = aujourd_hui.isoformat()
     ouvertes = [x for x in lignes if x["statut"] in OUVERTES]

@@ -32,6 +32,7 @@ _FIN_DU_MOIS = re.compile(r"\bfin (du|de) mois\b")
 
 
 def _annee_suivante_si_passee(jour: int, mois: int, reunion: date) -> date | None:
+    # Une date sans année est interprétée comme la prochaine occurrence.
     try:
         candidate = date(reunion.year, mois, jour)
         if candidate < reunion:

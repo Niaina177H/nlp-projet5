@@ -90,6 +90,7 @@ def diariser_audio(audio, s: Settings, nb_locuteurs: int | None = None) -> list[
         ),
         embedding=_config_empreinte(s),
         clustering=sherpa_onnx.FastClusteringConfig(
+            # -1 demande à sherpa-onnx d'estimer le nombre de locuteurs.
             num_clusters=nb_locuteurs or -1, threshold=s.diarisation_seuil
         ),
     )

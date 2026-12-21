@@ -38,6 +38,7 @@ def traiter(
     nom_audio = f"audio{audio.suffix.lower()}"
     if audio.resolve() != (dossier / nom_audio).resolve():
         shutil.copyfile(audio, dossier / nom_audio)
+    # La réunion est enregistrée après chaque étape pour pouvoir reprendre la relecture.
     r = Reunion(identifiant=identifiant, titre=titre, date_reunion=date_reunion,
                 participants=list(participants), fichier_audio=nom_audio)
     fichiers.enregistrer(r, s)
