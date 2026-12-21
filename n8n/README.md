@@ -3,13 +3,13 @@
 ## Technologies
 
 <p align="center">
-  <img src="../docs/assets/tech/n8n.svg" alt="n8n" width="150" />
-  <img src="../docs/assets/tech/python.svg" alt="Python" width="150" />
-  <img src="../docs/assets/tech/fastapi.svg" alt="FastAPI" width="150" />
-  <img src="../docs/assets/tech/sqlite.svg" alt="SQLite" width="150" />
+  <img src="../docs/assets/tech/n8n.svg" alt="n8n" width="64" />
+  <img src="../docs/assets/tech/python.svg" alt="Python" width="64" />
+  <img src="../docs/assets/tech/fastapi.svg" alt="FastAPI" width="64" />
+  <img src="../docs/assets/tech/sqlite.svg" alt="SQLite" width="64" />
 </p>
 
-n8n orchestre les déclencheurs et les appels HTTP. Une API Python FastAPI valide les données, puis SQLite les conserve. Toute la chaîne reste sur la machine locale.
+n8n orchestre les déclencheurs et les appels HTTP. Une API Python FastAPI valide les données, puis SQLite les conserve. Toute la chaîne reste sur la machine locale. Les logos sont les SVG officiels issus de [Simple Icons](https://github.com/simple-icons/simple-icons).
 
 Deux workflows, exportés en JSON dans [workflows/](workflows/) :
 
