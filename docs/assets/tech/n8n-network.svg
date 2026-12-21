@@ -1,0 +1,10 @@
+<svg role="img" viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg">
+  <title>n8n</title>
+  <g fill="none" stroke="#EA4B71" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 180H280M280 180H430M430 180L510 80H670M430 180L510 300H600"/>
+    <circle cx="80" cy="180" r="54" fill="none"/>
+    <circle cx="280" cy="180" r="54" fill="none"/>
+    <circle cx="670" cy="80" r="54" fill="none"/>
+    <circle cx="600" cy="300" r="54" fill="none"/>
+  </g>
+</svg>

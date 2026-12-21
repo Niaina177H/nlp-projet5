@@ -1,0 +1,5 @@
+<svg role="img" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <title>FastAPI</title>
+  <circle cx="64" cy="64" r="64" fill="#009688"/>
+  <path fill="#FFFFFF" d="M70 18 40 78h26l-8 32 42-68H72z"/>
+</svg>

@@ -5,17 +5,15 @@ Projet de fin d'année (Projet 5, énoncé dans [docs/projet5.txt](docs/projet5.
 ## Technologies
 
 <p align="center">
-  <img src="docs/assets/tech/python.svg" alt="Python" width="64" />
-  <img src="docs/assets/tech/faster-whisper.svg" alt="Whisper OpenAI" width="64" />
+  <img src="docs/assets/tech/python-colored.svg" alt="Python" width="64" />
+  <img src="docs/assets/tech/gpt-white.svg" alt="GPT OpenAI" width="64" />
   <img src="docs/assets/tech/ollama.svg" alt="Ollama" width="64" />
   <img src="docs/assets/tech/qwen.svg" alt="Qwen" width="64" />
   <br />
-  <img src="docs/assets/tech/n8n.svg" alt="n8n" width="64" />
-  <img src="docs/assets/tech/sqlite.svg" alt="SQLite" width="64" />
+  <img src="docs/assets/tech/n8n-network.svg" alt="n8n" width="64" />
+  <img src="docs/assets/tech/sqlite-dark-blue.svg" alt="SQLite" width="64" />
   <img src="docs/assets/tech/streamlit.svg" alt="Streamlit" width="64" />
 </p>
-
-Les logos proviennent de [Simple Icons](https://github.com/simple-icons/simple-icons) et du [logomark OpenAI](https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/deployment_manager/frontend/src/openai-logomark.svg). `faster-whisper` n'a pas de logo officiel distinct : son icône représente le modèle Whisper d'OpenAI sur lequel il repose.
 
 La chaîne est conçue pour rester entièrement locale : Python orchestre la transcription, le LLM, l'interface et les exports ; Ollama exécute le modèle local Qwen `qwen2.5:3b` ; n8n automatise les tâches ; SQLite conserve les données. Aucun audio, aucune transcription et aucun compte rendu n'est envoyé à un service en ligne. La configuration refuse toute adresse Ollama, n8n ou API qui n'est pas locale.
 
