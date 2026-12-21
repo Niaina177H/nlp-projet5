@@ -98,3 +98,5 @@ Les tests automatiques de l'API et de la base sont dans `tests/test_api.py` et `
 ## Modifier un workflow
 
 Le modifier dans l'interface de n8n, puis l'exporter (menu du workflow, Download) à la place du fichier de `workflows/`, sans identifiants enregistrés. Garder les `id` `CRenregistrement` et `CRrappelEcheance`, utilisés par le script d'import.
+
+Niaina Mamihasina
