@@ -1,0 +1,13 @@
+{
+  "reunion": "reelle_04",
+  "modele": "qwen2.5:3b",
+  "indices": false,
+  "transcription": "Whisper small",
+  "duree_s": 1259.6,
+  "genere_le": "2026-12-19T00:10:38",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": "Le LLM a renvoyé un compte rendu invalide : 1 validation error for CompteRendu\n  Invalid JSON: EOF while parsing a string at line 218 column 29 [type=json_invalid, input_value='{\\n  \"contexte\": \"Discus...scussion sur l\\'ajout d', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid\nDébut : {\n  \"contexte\": \"Discussion sur la sélection des films et des sujets pour une exposition cinématographique\",\n  \"points_discutes\": [\n    \"Proposition de mettre en al",
+  "compte_rendu": null
+}

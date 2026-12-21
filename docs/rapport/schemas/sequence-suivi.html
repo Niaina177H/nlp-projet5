@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Séquence : valider et suivre les tâches</title>
+<style>
+  @font-face { font-family: "plex-sans"; src: url("../../../app/static/polices/IBMPlexSans-Regular.ttf"); }
+  @font-face { font-family: "plex-sans"; font-weight: 600; src: url("../../../app/static/polices/IBMPlexSans-SemiBold.ttf"); }
+  @font-face { font-family: "plex-serif"; src: url("../../../app/static/polices/IBMPlexSerif-Regular.ttf"); }
+  body { margin: 0; background: white; }
+  #schema { position: relative; width: 1500px; background: white; font-family: "plex-sans", sans-serif; color: #1B2330; }
+  .titre { position: absolute; left: 30px; top: 22px; font-family: "plex-serif", serif; font-size: 30px; }
+  svg text { font-family: "plex-sans", sans-serif; }
+  svg text.msg { paint-order: stroke; stroke: white; stroke-width: 6px; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<div id="schema">
+  <div class="titre">Séquence « Valider et suivre les tâches »</div>
+  <svg id="dessin" width="1500"></svg>
+</div>
+<script>
+const acteurs = ["Utilisateur", "Application (Streamlit)", "n8n", "API locale (FastAPI)", "SQLite"];
+// [de, vers, texte, réponse ?] ; de === vers : action interne ; [texte] seul : séparateur
+const messages = [
+  [0, 1, "1. Relire, corriger et valider le compte rendu"],
+  [1, 1, "2. Enregistrer reunion.json (validé), exporter en PDF ou Markdown"],
+  [1, 2, "3. POST /webhook/taches : réunion et tâches validées"],
+  [2, 3, "4. POST /reunions"],
+  [3, 4, "5. Réunion et tâches (une seule fois)"],
+  [3, 2, "6. 201 (ou 409 si déjà envoyée)", true],
+  [2, 1, "7. Réponse de l'API", true],
+  [1, 0, "8. Tâches envoyées au suivi", true],
+  ["Chaque jour à 8 h"],
+  [2, 3, "9. GET /echeances?jours=2"],
+  [3, 4, "10. Tâches ouvertes proches ou en retard"],
+  [3, 2, "11. Tâches pas encore signalées pour ce motif", true],
+  [2, 3, "12. POST /signalements (tâche, motif)"],
+  [0, 1, "13. Ouvrir le suivi des tâches"],
+  [1, 4, "14. Tâches, statuts et signalements"],
+  [1, 0, "15. « rappelée par n8n le … »", true],
+];
+const NS = "http://www.w3.org/2000/svg", svg = document.getElementById("dessin");
+const x0 = 120, pas = (1500 - 2 * x0) / (acteurs.length - 1), haut = 90, ligne = 62;
+const h = haut + 70 + messages.length * ligne + 40;
+svg.setAttribute("height", h); document.getElementById("schema").style.height = h + "px";
+function el(nom, att, texte) { const e = document.createElementNS(NS, nom);
+  for (const k in att) e.setAttribute(k, att[k]); if (texte) e.textContent = texte; svg.appendChild(e); return e; }
+const defs = el("defs", {}); defs.innerHTML = '<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1B2330"/></marker>';
+acteurs.forEach((a, i) => {
+  const x = x0 + i * pas, w = Math.max(150, a.length * 9.5 + 30);
+  el("rect", {x: x - w / 2, y: haut, width: w, height: 44, rx: 8, fill: i === 0 ? "#FFF4C2" : "#EEF1F8", stroke: "#1B2330", "stroke-width": 1.5});
+  el("text", {x: x, y: haut + 28, "text-anchor": "middle", "font-size": 16, "font-weight": 600}, a);
+  el("line", {x1: x, y1: haut + 44, x2: x, y2: h - 20, stroke: "#8B95A3", "stroke-dasharray": "6 6", "stroke-width": 1.4});
+});
+messages.forEach(([de, vers, texte, reponse], k) => {
+  const y = haut + 44 + 40 + k * ligne, xa = x0 + de * pas, xb = x0 + vers * pas;
+  if (vers === undefined) {
+    el("line", {x1: 30, y1: y + 10, x2: 1470, y2: y + 10, stroke: "#2443A6", "stroke-width": 1.4, "stroke-dasharray": "3 5"});
+    el("rect", {x: 600, y: y - 6, width: 300, height: 32, rx: 6, fill: "#E3F7E7", stroke: "#A9D9B3"});
+    el("text", {x: 750, y: y + 16, "text-anchor": "middle", "font-size": 15, "font-weight": 600}, de);
+    return;
+  }
+  if (de === vers) {
+    el("path", {d: `M${xa},${y - 8} h46 v26 h-40`, fill: "none", stroke: "#1B2330", "stroke-width": 1.8, "marker-end": "url(#f)"});
+    el("text", {x: xa + 58, y: y + 8, "font-size": 15, fill: "#1B2330", class: "msg"}, texte);
+    return;
+  }
+  const dx = xb > xa ? -4 : 4;
+  el("line", {x1: xa, y1: y + 14, x2: xb + dx, y2: y + 14, stroke: "#1B2330", "stroke-width": 1.8,
+              "stroke-dasharray": reponse ? "7 5" : "", "marker-end": "url(#f)"});
+  el("text", {x: (xa + xb) / 2, y: y + 4, "text-anchor": "middle", "font-size": 15, fill: "#1B2330", class: "msg"}, texte);
+});
+</script>
+</body>
+</html>

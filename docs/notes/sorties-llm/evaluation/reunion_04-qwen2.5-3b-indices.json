@@ -1,0 +1,65 @@
+{
+  "reunion": "reunion_04",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "dialogue du scénario",
+  "duree_s": 354.4,
+  "genere_le": "2026-12-18T19:17:39",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "réunion de gestion",
+    "points_discutes": [
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque",
+      "problème ou risque"
+    ],
+    "decisions": [
+      {
+        "description": "Mamy configure l'alerte à quatre-vingts pour cent demain matin.",
+        "extrait_source": "Mamy, tu configures l'alerte pour demain matin ?"
+      },
+      {
+        "description": "Je fais le test de restauration d'ici la fin du mois.",
+        "extrait_source": "Je fais le test de restauration d'ici la fin du mois."
+      },
+      {
+        "description": "Haingo envoie la liste des salariés dès que possible, et Sitraka forme Haingo mardi après-midi.",
+        "extrait_source": "Haingo, tu peux nous envoyer cette liste ?\nSitraka, tu peux former Haingo mardi après-midi."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Mamy configurer l'alerte à quatre-vingts pour cent.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Mamy, tu configures l'alerte pour demain matin ?"
+      },
+      {
+        "description": "Mamy rédiger une procédure en cas de panne.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Et il faudrait aussi rédiger une procédure en cas de panne, pour que tout le monde sache qui appeler."
+      },
+      {
+        "description": "Haingo vérifier la liste des salariés.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Par contre, il faut vérifier la liste des salariés avant l'import."
+      }
+    ]
+  }
+}

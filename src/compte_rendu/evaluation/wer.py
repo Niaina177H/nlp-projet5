@@ -1,8 +1,13 @@
 """Taux d'erreur de mots (WER) entre une transcription de référence et une hypothèse.
 
-Normalisation appliquée aux deux textes : minuscules, apostrophes unifiées, ponctuation
-retirée. Les accents sont conservés (ils changent le sens en français). Limite connue :
-« 15 » et « quinze » comptent comme une erreur ; à signaler dans le rapport.
+Normalisation appliquée aux deux textes : minuscules, ponctuation retirée, apostrophes et traits
+d'union remplacés par une espace. Les accents sont conservés (ils changent le sens en français).
+
+Apostrophes et traits d'union : les transcriptions manuelles ne les écrivent pas toutes de la même
+façon (« qu on » chez le LPL pour SUMM-RE, « qu'on » chez Whisper ; « vingt deux » ou
+« vingt-deux »). Les séparer évite de compter ces écarts d'écriture comme des erreurs de
+reconnaissance. Limite connue : « 15 » et « quinze » comptent comme une erreur ; à signaler
+dans le rapport.
 """
 
 from __future__ import annotations
@@ -11,7 +16,7 @@ import re
 
 import jiwer
 
-_PONCTUATION = re.compile(r"[^\w\s'-]")
+_PONCTUATION = re.compile(r"[^\w\s]|_")
 _ESPACES = re.compile(r"\s+")
 
 

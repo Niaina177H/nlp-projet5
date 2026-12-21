@@ -1,0 +1,80 @@
+{
+  "reunion": "reunion_05",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "dialogue du scénario",
+  "duree_s": 322.9,
+  "genere_le": "2026-12-18T19:27:57",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "La réunion a été consacrée à l'organisation du recrutement d'un stagiaire en comptabilité.",
+    "points_discutes": [
+      "La proposition de faire passer un test écrit aux candidats avant l'entretien",
+      "La décision de faire les entretiens en présentiel",
+      "La proposition de faire le directeur présenter ses salutations à la fin des entretiens",
+      "La décision de faire appel à Faly pour préparer les questions d'entretien",
+      "La décision de Faly de préparer les questions d'entretien pour lundi prochain",
+      "La décision de maintenir l'indemnité mensuelle à 300 000 Ariary pendant six mois",
+      "La décision de maintenir les horaires de travail de lundi à vendredi de 8h à 16h",
+      "La décision de Faly d'être le tuteur du stagiaire",
+      "La décision de réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier",
+      "La décision de préparer la convention de stage avec l'université",
+      "La décision de repasser un point après les entretiens le vendredi 11 décembre"
+    ],
+    "decisions": [
+      {
+        "description": "On retient les trois candidats pour les entretiens.",
+        "extrait_source": "[17] (décision) Oui, on retient ces trois-là pour les entretiens."
+      },
+      {
+        "description": "On fait les entretiens en présentiel.",
+        "extrait_source": "[26] (échéance) On les fait en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi."
+      },
+      {
+        "description": "Faly prépare les questions d'entretien pour lundi prochain.",
+        "extrait_source": "[40] (échéance) Oui, je les prépare pour lundi prochain."
+      },
+      {
+        "description": "La décision de maintenir l'indemnité mensuelle à 300 000 Ariary pendant six mois.",
+        "extrait_source": "[43] (décision) C'est validé avec la direction."
+      },
+      {
+        "description": "La décision de maintenir les horaires de travail de lundi à vendredi de 8h à 16h.",
+        "extrait_source": "[45] (échéance) Oui, du lundi au vendredi, de huit heures à seize heures."
+      },
+      {
+        "description": "Faly est le tuteur du stagiaire.",
+        "extrait_source": "[48] (responsable désigné) Oui, c'est moi qui serai son tuteur."
+      },
+      {
+        "description": "La réunion est repassée après les entretiens le vendredi 11 décembre.",
+        "extrait_source": "[63] (échéance) On refait un point après les entretiens, vendredi 11 ?"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Nomena appelle les trois candidats pour fixer les heures.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "[37] (tâche, échéance) Nomena, tu peux appeler les trois candidats demain pour fixer les heures ?"
+      },
+      {
+        "description": "Nomena réserve un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "[56] (tâche, échéance) Nomena, tu peux réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier ?"
+      },
+      {
+        "description": "Nomena prépare la convention de stage avec l'université.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "[58] (tâche) Il faudra aussi préparer la convention de stage avec l'université."
+      }
+    ]
+  }
+}

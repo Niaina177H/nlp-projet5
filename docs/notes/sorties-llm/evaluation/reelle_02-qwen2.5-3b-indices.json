@@ -1,0 +1,66 @@
+{
+  "reunion": "reelle_02",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "Whisper small",
+  "duree_s": 250.6,
+  "genere_le": "2026-12-18T23:36:44",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Planification d'un événement",
+    "points_discutes": [
+      "Définir la date définitive de l'événement",
+      "Eviter la date de la Lycée",
+      "Réserver la salle au Palais des congrès",
+      "Contacter les invités en premier",
+      "Faire des sondages pour pré-réservations"
+    ],
+    "decisions": [
+      {
+        "description": "Réserver la salle au Palais des congrès",
+        "extrait_source": "Réservation d'une salle. Donc, on avait dit la salle, c'était quoi, l'exemple que tu avais donné ? Palais des congrès. Palais des congrès, c'est pas mal, je pense. Ouais, c'est bien, oui. Donc, salle... Palais des congrès."
+      },
+      {
+        "description": "Contacter les invités en premier",
+        "extrait_source": "Si on part du principe qu'on est sûr d'avoir les invités, parce que ce serait dommage de réserver la salle et qu'on puisse peut-être avoir les invités en premier."
+      },
+      {
+        "description": "Faire des sondages pour pré-réservations",
+        "extrait_source": "On peut voudrait faire des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Lister les tâches",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Ce que je pourrais suggérer c'est peut-être déjà de lister les tâches."
+      },
+      {
+        "description": "Réserver la salle",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business."
+      },
+      {
+        "description": "Contacter les invités",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Choc, contact des invités. La date approximative de début et la personne qui sera en charge. Donc les invités ça va être les 3, les 3 personnes seront contactées par le même membre de cette organisation."
+      },
+      {
+        "description": "Faire des sondages pour pré-réservations",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "On peut voudrait faire des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir."
+      }
+    ]
+  }
+}

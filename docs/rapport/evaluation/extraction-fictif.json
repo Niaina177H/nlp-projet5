@@ -1,0 +1,297 @@
+{
+  "corpus": "fictif",
+  "modele": "qwen2.5:3b",
+  "genere_le": "2026-12-18",
+  "systemes": {
+    "lexique": {
+      "libelle": "Lexique seul (baseline, sans LLM)",
+      "taches": {
+        "attendues": 23,
+        "produites": 26,
+        "appariees": 15,
+        "precision": 0.5769230769230769,
+        "rappel": 0.6521739130434783,
+        "f1": 0.6122448979591837
+      },
+      "decisions": {
+        "precision": 0.45454545454545453,
+        "rappel": 0.45454545454545453,
+        "f1": 0.45454545454545453
+      },
+      "responsable": {
+        "exact": 8,
+        "juste_vide": 4,
+        "manquant": 3,
+        "faux": 0,
+        "invente": 0
+      },
+      "echeance": {
+        "exact": 5,
+        "juste_vide": 7,
+        "manquant": 3,
+        "faux": 0,
+        "invente": 0
+      },
+      "fidelite": 1.0,
+      "par_reunion": {
+        "reunion_01": {
+          "f1": 0.6666666666666666,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reunion_02": {
+          "f1": 0.3076923076923077,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reunion_03": {
+          "f1": 0.7272727272727272,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reunion_04": {
+          "f1": 0.6666666666666666,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reunion_05": {
+          "f1": 0.8571428571428571,
+          "duree_s": null,
+          "erreur": null
+        }
+      }
+    },
+    "llm-sans-indices": {
+      "libelle": "LLM, transcription seule",
+      "taches": {
+        "attendues": 23,
+        "produites": 19,
+        "appariees": 15,
+        "precision": 0.7894736842105263,
+        "rappel": 0.6521739130434783,
+        "f1": 0.7142857142857143
+      },
+      "decisions": {
+        "precision": 0.27586206896551724,
+        "rappel": 0.7272727272727273,
+        "f1": 0.4
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 1,
+        "manquant": 14,
+        "faux": 0,
+        "invente": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 5,
+        "manquant": 10,
+        "faux": 0,
+        "invente": 0
+      },
+      "fidelite": 0.8125,
+      "par_reunion": {
+        "reunion_01": {
+          "f1": 0.28571428571428575,
+          "duree_s": 400.4,
+          "erreur": null
+        },
+        "reunion_02": {
+          "f1": 0.6666666666666665,
+          "duree_s": 447.8,
+          "erreur": null
+        },
+        "reunion_03": {
+          "f1": 0.888888888888889,
+          "duree_s": 335.2,
+          "erreur": null
+        },
+        "reunion_04": {
+          "f1": 0.8000000000000002,
+          "duree_s": 472.9,
+          "erreur": null
+        },
+        "reunion_05": {
+          "f1": 0.8571428571428571,
+          "duree_s": 294.3,
+          "erreur": null
+        }
+      }
+    },
+    "llm-sans-indices+completion": {
+      "libelle": "LLM, transcription seule + complétion",
+      "taches": {
+        "attendues": 23,
+        "produites": 19,
+        "appariees": 15,
+        "precision": 0.7894736842105263,
+        "rappel": 0.6521739130434783,
+        "f1": 0.7142857142857143
+      },
+      "decisions": {
+        "precision": 0.27586206896551724,
+        "rappel": 0.7272727272727273,
+        "f1": 0.4
+      },
+      "responsable": {
+        "exact": 5,
+        "juste_vide": 1,
+        "manquant": 9,
+        "faux": 0,
+        "invente": 0
+      },
+      "echeance": {
+        "exact": 7,
+        "juste_vide": 5,
+        "manquant": 3,
+        "faux": 0,
+        "invente": 0
+      },
+      "fidelite": 0.8125,
+      "par_reunion": {
+        "reunion_01": {
+          "f1": 0.28571428571428575,
+          "duree_s": 400.4,
+          "erreur": null
+        },
+        "reunion_02": {
+          "f1": 0.6666666666666665,
+          "duree_s": 447.8,
+          "erreur": null
+        },
+        "reunion_03": {
+          "f1": 0.888888888888889,
+          "duree_s": 335.2,
+          "erreur": null
+        },
+        "reunion_04": {
+          "f1": 0.8000000000000002,
+          "duree_s": 472.9,
+          "erreur": null
+        },
+        "reunion_05": {
+          "f1": 0.8571428571428571,
+          "duree_s": 294.3,
+          "erreur": null
+        }
+      }
+    },
+    "llm": {
+      "libelle": "LLM + indices du lexique",
+      "taches": {
+        "attendues": 23,
+        "produites": 16,
+        "appariees": 16,
+        "precision": 1.0,
+        "rappel": 0.6956521739130435,
+        "f1": 0.8205128205128205
+      },
+      "decisions": {
+        "precision": 0.3076923076923077,
+        "rappel": 0.7272727272727273,
+        "f1": 0.43243243243243246
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 3,
+        "manquant": 13,
+        "faux": 0,
+        "invente": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 7,
+        "manquant": 9,
+        "faux": 0,
+        "invente": 0
+      },
+      "fidelite": 0.9761904761904762,
+      "par_reunion": {
+        "reunion_01": {
+          "f1": 0.6666666666666666,
+          "duree_s": 335.1,
+          "erreur": null
+        },
+        "reunion_02": {
+          "f1": 0.888888888888889,
+          "duree_s": 406.3,
+          "erreur": null
+        },
+        "reunion_03": {
+          "f1": 0.888888888888889,
+          "duree_s": 582.2,
+          "erreur": null
+        },
+        "reunion_04": {
+          "f1": 0.7499999999999999,
+          "duree_s": 354.4,
+          "erreur": null
+        },
+        "reunion_05": {
+          "f1": 0.8571428571428571,
+          "duree_s": 322.9,
+          "erreur": null
+        }
+      }
+    },
+    "llm+completion": {
+      "libelle": "LLM + indices + complétion",
+      "taches": {
+        "attendues": 23,
+        "produites": 16,
+        "appariees": 16,
+        "precision": 1.0,
+        "rappel": 0.6956521739130435,
+        "f1": 0.8205128205128205
+      },
+      "decisions": {
+        "precision": 0.3076923076923077,
+        "rappel": 0.7272727272727273,
+        "f1": 0.43243243243243246
+      },
+      "responsable": {
+        "exact": 10,
+        "juste_vide": 3,
+        "manquant": 3,
+        "faux": 0,
+        "invente": 0
+      },
+      "echeance": {
+        "exact": 7,
+        "juste_vide": 7,
+        "manquant": 2,
+        "faux": 0,
+        "invente": 0
+      },
+      "fidelite": 0.9761904761904762,
+      "par_reunion": {
+        "reunion_01": {
+          "f1": 0.6666666666666666,
+          "duree_s": 335.1,
+          "erreur": null
+        },
+        "reunion_02": {
+          "f1": 0.888888888888889,
+          "duree_s": 406.3,
+          "erreur": null
+        },
+        "reunion_03": {
+          "f1": 0.888888888888889,
+          "duree_s": 582.2,
+          "erreur": null
+        },
+        "reunion_04": {
+          "f1": 0.7499999999999999,
+          "duree_s": 354.4,
+          "erreur": null
+        },
+        "reunion_05": {
+          "f1": 0.8571428571428571,
+          "duree_s": 322.9,
+          "erreur": null
+        }
+      }
+    }
+  }
+}

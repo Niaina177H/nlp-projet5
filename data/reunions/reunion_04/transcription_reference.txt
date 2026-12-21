@@ -1,3 +1,41 @@
-Remplacer ce texte par la transcription exacte de audio.wav, faite à l'écoute.
-Écrire ce qui est dit, hésitations comprises (« euh » inclus ou exclus, mais de la même façon pour toutes les réunions).
-Ne pas indiquer les noms des locuteurs ni d'horodatage : le WER se calcule sur le texte seul.
+Bon, on peut commencer. Merci d'être là. Ordre du jour : on revient sur la panne de mardi, ensuite les sauvegardes, puis la migration de la paie avec Haingo. Mamy, tu nous racontes ce qui s'est passé mardi ?
+Oui. Alors mardi matin, vers neuf heures, le serveur de fichiers est tombé. Le disque principal était plein, à cent pour cent. Plus personne ne pouvait enregistrer ses documents. Ça a duré jusqu'à quatorze heures, donc cinq heures de coupure, et à peu près quarante personnes touchées.
+Ah oui, chez nous aux RH, on ne pouvait plus rien ouvrir. On a dû…
+Oui, je sais, désolée pour ça. Et les utilisateurs, on les a prévenus comment ?
+Par téléphone, un par un. Ça m'a pris presque une heure, pendant que j'essayais de réparer.
+Et nous, on a dû envoyer les bulletins de paie par mail, un par un, depuis un autre poste.
+D'accord. Mamy, c'était quoi, la cause ?
+Des vidéos. Quelqu'un avait copié deux téraoctets de vidéos de formation sur le partage commun. Le RAID n'a pas supporté, et un des disques était déjà fatigué.
+Et aujourd'hui, c'est réglé ?
+Oui, j'ai déjà libéré de la place et remplacé le disque défectueux mercredi. Tout fonctionne normalement.
+Bien. Mais il ne faut pas que ça se reproduise. Je veux qu'on soit prévenus avant que le disque soit plein. On met en place une alerte dès que le disque dépasse quatre-vingts pour cent. C'est décidé.
+D'accord.
+Mamy, tu configures l'alerte pour demain matin ?
+Oui, demain matin, c'est faisable. Euh, sinon, j'avais une proposition. On pourrait tout passer sur Google Drive, dans le cloud. Plus de problème de disque.
+Non. Les données RH et la paie ne sortent pas de nos serveurs. C'est hors de question.
+Oui, pour nous, ce n'est pas possible. Il y a les salaires, les dossiers médicaux…
+OK, OK, c'était une idée.
+Deuxième point, les sauvegardes. Mamy, la dernière fois qu'on a testé une restauration, c'était quand ?
+Euh… honnêtement, il y a six mois. Les sauvegardes tournent toutes les nuits, mais on ne vérifie pas qu'on peut vraiment les restaurer.
+Ça, ça m'inquiète. Il faut faire un test de restauration complet d'ici la fin du mois. Je m'en occupe.
+Je peux t'aider, si tu veux.
+Merci. Et il faudrait aussi rédiger une procédure en cas de panne, pour que tout le monde sache qui appeler.
+Ah oui, mardi, personne ne savait qui contacter.
+On verra qui la rédige au prochain comité. Troisième point, la migration de la paie. Haingo ?
+Oui. Alors, on change de logiciel de paie, on passe sur Karama. Le fournisseur nous propose janvier ou février pour la bascule.
+Janvier ou février ?
+On ne sait pas encore. Ça dépend de leur planning, ils doivent nous répondre.
+Bon, la date reste ouverte pour l'instant.
+Par contre, il faut vérifier la liste des salariés avant l'import. On en a quarante-deux.
+Haingo, tu peux nous envoyer cette liste ?
+Oui, je vous l'envoie dès que possible.
+Et il faudra former Haingo et son équipe sur Karama. Mamy, tu peux la former mardi ?
+Mardi, je suis en congé. Mais Sitraka connaît bien le logiciel, il l'a utilisé dans son ancien poste.
+D'accord, alors c'est Sitraka qui forme Haingo, mardi.
+Mardi après-midi, si possible. Le matin, on a la clôture.
+Mardi après-midi, c'est noté.
+Pardon, juste une question… Pour le VPN, on aura aussi accès à Karama depuis la maison ?
+Euh… je ne sais pas encore. Il faut voir avec le fournisseur.
+On note la question. Bon, je résume. La panne est réglée. Mamy configure l'alerte à quatre-vingts pour cent demain matin. Je fais le test de restauration d'ici la fin du mois. Pas de cloud pour les données RH. Haingo envoie la liste des salariés dès que possible, et Sitraka forme Haingo mardi après-midi. La date de bascule et la procédure en cas de panne, on les reverra.
+Ça marche.
+Merci.

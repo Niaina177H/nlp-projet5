@@ -1,0 +1,328 @@
+{
+  "corpus": "reelles",
+  "modele": "qwen2.5:3b",
+  "genere_le": "2026-12-19",
+  "systemes": {
+    "lexique": {
+      "libelle": "Lexique seul (baseline, sans LLM)",
+      "taches": {
+        "attendues": 16,
+        "produites": 33,
+        "appariees": 4,
+        "precision": 0.12121212121212122,
+        "rappel": 0.25,
+        "f1": 0.163265306122449
+      },
+      "decisions": {
+        "attendues": 18,
+        "produites": 7,
+        "appariees": 2,
+        "precision": 0.2857142857142857,
+        "rappel": 0.1111111111111111,
+        "f1": 0.16
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 1.0,
+      "echecs": 0,
+      "relu": {
+        "taches": {
+          "attendues": 16,
+          "produites": 33,
+          "appariees": 7,
+          "precision": 0.21212121212121213,
+          "rappel": 0.4375,
+          "f1": 0.2857142857142857
+        },
+        "decisions": {
+          "attendues": 18,
+          "produites": 7,
+          "appariees": 2,
+          "precision": 0.2857142857142857,
+          "rappel": 0.1111111111111111,
+          "f1": 0.16
+        },
+        "responsable": {
+          "exact": 0,
+          "juste_vide": 4,
+          "manquant": 3,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 0,
+          "juste_vide": 7,
+          "manquant": 0,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reelle_02": {
+          "f1": 0.0,
+          "f1_relu": 0.5454545454545454,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reelle_03": {
+          "f1": 0.33333333333333337,
+          "f1_relu": 0.33333333333333337,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reelle_04": {
+          "f1": 0.0,
+          "f1_relu": 0.0,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reelle_05": {
+          "f1": 0.4,
+          "f1_relu": 0.4,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reelle_06": {
+          "f1": 0.11764705882352941,
+          "f1_relu": 0.11764705882352941,
+          "duree_s": null,
+          "erreur": null
+        }
+      }
+    },
+    "llm": {
+      "libelle": "LLM + indices du lexique",
+      "taches": {
+        "attendues": 16,
+        "produites": 13,
+        "appariees": 4,
+        "precision": 0.3076923076923077,
+        "rappel": 0.25,
+        "f1": 0.27586206896551724
+      },
+      "decisions": {
+        "attendues": 18,
+        "produites": 19,
+        "appariees": 3,
+        "precision": 0.15789473684210525,
+        "rappel": 0.16666666666666666,
+        "f1": 0.16216216216216214
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 3,
+        "manquant": 1,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 0.90625,
+      "echecs": 1,
+      "relu": {
+        "taches": {
+          "attendues": 16,
+          "produites": 13,
+          "appariees": 7,
+          "precision": 0.5384615384615384,
+          "rappel": 0.4375,
+          "f1": 0.4827586206896552
+        },
+        "decisions": {
+          "attendues": 18,
+          "produites": 19,
+          "appariees": 3,
+          "precision": 0.15789473684210525,
+          "rappel": 0.16666666666666666,
+          "f1": 0.16216216216216214
+        },
+        "responsable": {
+          "exact": 0,
+          "juste_vide": 4,
+          "manquant": 3,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 0,
+          "juste_vide": 7,
+          "manquant": 0,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reelle_02": {
+          "f1": 0.25,
+          "f1_relu": 0.7499999999999999,
+          "duree_s": 660.3,
+          "erreur": null
+        },
+        "reelle_03": {
+          "f1": 0.0,
+          "f1_relu": 0.0,
+          "duree_s": 620.7,
+          "erreur": null
+        },
+        "reelle_04": {
+          "f1": null,
+          "f1_relu": null,
+          "duree_s": 1684.2,
+          "erreur": "Le LLM a renvoyé un compte rendu invalide : 1 validation error for CompteRendu\n  Invalid JSON: EOF while parsing a string at line 245 column 42 [type=json_invalid, input_value='{\\n  \"contexte\": \"\",\\n  ...r un événement histor', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid\nDébut : {\n  \"contexte\": \"\",\n  \"points_discutes\": [\n    \"on fait le choix des femmes après les mettre d'affilée deux sur les femmes\",\n    \"on peut faire alterné ou non\",\n    \""
+        },
+        "reelle_05": {
+          "f1": 0.5,
+          "f1_relu": 0.5,
+          "duree_s": 392.7,
+          "erreur": null
+        },
+        "reelle_06": {
+          "f1": 0.20000000000000004,
+          "f1_relu": 0.4000000000000001,
+          "duree_s": 615.3,
+          "erreur": null
+        }
+      }
+    },
+    "llm+completion": {
+      "libelle": "LLM + indices + complétion",
+      "taches": {
+        "attendues": 16,
+        "produites": 13,
+        "appariees": 4,
+        "precision": 0.3076923076923077,
+        "rappel": 0.25,
+        "f1": 0.27586206896551724
+      },
+      "decisions": {
+        "attendues": 18,
+        "produites": 19,
+        "appariees": 3,
+        "precision": 0.15789473684210525,
+        "rappel": 0.16666666666666666,
+        "f1": 0.16216216216216214
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 3,
+        "manquant": 1,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 0.90625,
+      "echecs": 1,
+      "relu": {
+        "taches": {
+          "attendues": 16,
+          "produites": 13,
+          "appariees": 7,
+          "precision": 0.5384615384615384,
+          "rappel": 0.4375,
+          "f1": 0.4827586206896552
+        },
+        "decisions": {
+          "attendues": 18,
+          "produites": 19,
+          "appariees": 3,
+          "precision": 0.15789473684210525,
+          "rappel": 0.16666666666666666,
+          "f1": 0.16216216216216214
+        },
+        "responsable": {
+          "exact": 0,
+          "juste_vide": 4,
+          "manquant": 3,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 0,
+          "juste_vide": 7,
+          "manquant": 0,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reelle_02": {
+          "f1": 0.25,
+          "f1_relu": 0.7499999999999999,
+          "duree_s": 660.3,
+          "erreur": null
+        },
+        "reelle_03": {
+          "f1": 0.0,
+          "f1_relu": 0.0,
+          "duree_s": 620.7,
+          "erreur": null
+        },
+        "reelle_04": {
+          "f1": null,
+          "f1_relu": null,
+          "duree_s": 1684.2,
+          "erreur": "Le LLM a renvoyé un compte rendu invalide : 1 validation error for CompteRendu\n  Invalid JSON: EOF while parsing a string at line 245 column 42 [type=json_invalid, input_value='{\\n  \"contexte\": \"\",\\n  ...r un événement histor', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid\nDébut : {\n  \"contexte\": \"\",\n  \"points_discutes\": [\n    \"on fait le choix des femmes après les mettre d'affilée deux sur les femmes\",\n    \"on peut faire alterné ou non\",\n    \""
+        },
+        "reelle_05": {
+          "f1": 0.5,
+          "f1_relu": 0.5,
+          "duree_s": 392.7,
+          "erreur": null
+        },
+        "reelle_06": {
+          "f1": 0.20000000000000004,
+          "f1_relu": 0.4000000000000001,
+          "duree_s": 615.3,
+          "erreur": null
+        }
+      }
+    }
+  }
+}

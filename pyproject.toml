@@ -17,12 +17,20 @@ dependencies = [
     "jiwer>=4.0",
     "fpdf2>=2.9",
     "sherpa-onnx>=2.0.3",
+    # API locale entre n8n et SQLite (automatisation/api.py)
+    "fastapi>=0.168",
+    "uvicorn>=0.54",
 ]
 
 [project.optional-dependencies]
 dev = [
     "pytest>=9.2",
     "ruff>=0.17",
+]
+# Captures d'écran de l'interface pour le rapport (scripts/captures.py), avec le navigateur Edge
+# déjà installé : aucun navigateur n'est téléchargé.
+captures = [
+    "playwright>=1.58",
 ]
 
 [project.scripts]
@@ -36,8 +44,12 @@ compte_rendu = ["stockage/*.sql", "extraction/*.toml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# app/ : les modules de l'interface (interface, vues), importés comme le fait Streamlit.
+pythonpath = ["app"]
 
 [tool.ruff]
+# app/ : modules de l'interface (interface, vues), du projet comme src/.
+src = ["src", "app"]
 line-length = 100
 target-version = "py311"
 

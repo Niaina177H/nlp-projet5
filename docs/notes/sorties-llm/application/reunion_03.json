@@ -1,0 +1,3436 @@
+{
+  "identifiant": "2026-12-08-refonte-du-site-de-vanille-mazava",
+  "titre": "Refonte du site de Vanille Mazava",
+  "date_reunion": "2026-12-08",
+  "participants": [
+    "Julie",
+    "Nirina",
+    "Toky"
+  ],
+  "fichier_audio": "audio.wav",
+  "transcription": {
+    "fichier_audio": "C:\\Users\\Niaina Mamihasina\\my folder\\self\\nlp-arato\\data\\sorties\\2026-12-08-refonte-du-site-de-vanille-mazava\\audio.wav",
+    "modele": "small",
+    "langue": "fr",
+    "duree_audio": 229.0303125,
+    "duree_traitement": 194.0905218999833,
+    "duree_diarisation": 92.61704859999008,
+    "segments": [
+      {
+        "debut": 0.24,
+        "fin": 5.68,
+        "texte": "Bonjour Julie, merci de nous recevoir. Je vous présente qui qui va développer votre site.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 0.24,
+            "fin": 0.92,
+            "texte": " Bonjour"
+          },
+          {
+            "debut": 0.92,
+            "fin": 1.24,
+            "texte": " Julie,"
+          },
+          {
+            "debut": 1.42,
+            "fin": 1.56,
+            "texte": " merci"
+          },
+          {
+            "debut": 1.56,
+            "fin": 1.98,
+            "texte": " de"
+          },
+          {
+            "debut": 1.98,
+            "fin": 2.16,
+            "texte": " nous"
+          },
+          {
+            "debut": 2.16,
+            "fin": 2.78,
+            "texte": " recevoir."
+          },
+          {
+            "debut": 3.08,
+            "fin": 3.16,
+            "texte": " Je"
+          },
+          {
+            "debut": 3.16,
+            "fin": 3.32,
+            "texte": " vous"
+          },
+          {
+            "debut": 3.32,
+            "fin": 3.8,
+            "texte": " présente"
+          },
+          {
+            "debut": 3.8,
+            "fin": 4.18,
+            "texte": " qui"
+          },
+          {
+            "debut": 4.18,
+            "fin": 4.42,
+            "texte": " qui"
+          },
+          {
+            "debut": 4.42,
+            "fin": 4.58,
+            "texte": " va"
+          },
+          {
+            "debut": 4.58,
+            "fin": 5.02,
+            "texte": " développer"
+          },
+          {
+            "debut": 5.02,
+            "fin": 5.3,
+            "texte": " votre"
+          },
+          {
+            "debut": 5.3,
+            "fin": 5.68,
+            "texte": " site."
+          }
+        ]
+      },
+      {
+        "debut": 6.14,
+        "fin": 11.58,
+        "texte": "Aujourd'hui, on voudrait faire le point sur vos besoins, vous présentez le devis et fixez les prochaines étapes.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 6.14,
+            "fin": 6.34,
+            "texte": " Aujourd"
+          },
+          {
+            "debut": 6.34,
+            "fin": 6.7,
+            "texte": "'hui,"
+          },
+          {
+            "debut": 6.78,
+            "fin": 6.86,
+            "texte": " on"
+          },
+          {
+            "debut": 6.86,
+            "fin": 7.2,
+            "texte": " voudrait"
+          },
+          {
+            "debut": 7.2,
+            "fin": 7.46,
+            "texte": " faire"
+          },
+          {
+            "debut": 7.46,
+            "fin": 7.64,
+            "texte": " le"
+          },
+          {
+            "debut": 7.64,
+            "fin": 7.8,
+            "texte": " point"
+          },
+          {
+            "debut": 7.8,
+            "fin": 7.98,
+            "texte": " sur"
+          },
+          {
+            "debut": 7.98,
+            "fin": 8.14,
+            "texte": " vos"
+          },
+          {
+            "debut": 8.14,
+            "fin": 8.48,
+            "texte": " besoins,"
+          },
+          {
+            "debut": 8.7,
+            "fin": 8.74,
+            "texte": " vous"
+          },
+          {
+            "debut": 8.74,
+            "fin": 9.34,
+            "texte": " présentez"
+          },
+          {
+            "debut": 9.34,
+            "fin": 9.46,
+            "texte": " le"
+          },
+          {
+            "debut": 9.46,
+            "fin": 9.8,
+            "texte": " devis"
+          },
+          {
+            "debut": 9.8,
+            "fin": 10.02,
+            "texte": " et"
+          },
+          {
+            "debut": 10.02,
+            "fin": 10.38,
+            "texte": " fixez"
+          },
+          {
+            "debut": 10.38,
+            "fin": 10.56,
+            "texte": " les"
+          },
+          {
+            "debut": 10.56,
+            "fin": 11.04,
+            "texte": " prochaines"
+          },
+          {
+            "debut": 11.04,
+            "fin": 11.58,
+            "texte": " étapes."
+          }
+        ]
+      },
+      {
+        "debut": 12.32,
+        "fin": 14.88,
+        "texte": "Bonjour, oui. Alors, notre site",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 12.32,
+            "fin": 12.84,
+            "texte": " Bonjour,"
+          },
+          {
+            "debut": 13.32,
+            "fin": 13.48,
+            "texte": " oui."
+          },
+          {
+            "debut": 13.76,
+            "fin": 13.98,
+            "texte": " Alors,"
+          },
+          {
+            "debut": 14.38,
+            "fin": 14.6,
+            "texte": " notre"
+          },
+          {
+            "debut": 14.6,
+            "fin": 14.88,
+            "texte": " site"
+          }
+        ]
+      },
+      {
+        "debut": 14.88,
+        "fin": 20.52,
+        "texte": "actuel a presque 10 ans. Il n'est pas en HTTPS, il s'affiche mal sur les téléphones",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 14.88,
+            "fin": 15.3,
+            "texte": " actuel"
+          },
+          {
+            "debut": 15.3,
+            "fin": 15.5,
+            "texte": " a"
+          },
+          {
+            "debut": 15.5,
+            "fin": 15.7,
+            "texte": " presque"
+          },
+          {
+            "debut": 15.7,
+            "fin": 16.12,
+            "texte": " 10"
+          },
+          {
+            "debut": 16.12,
+            "fin": 16.3,
+            "texte": " ans."
+          },
+          {
+            "debut": 16.58,
+            "fin": 16.7,
+            "texte": " Il"
+          },
+          {
+            "debut": 16.7,
+            "fin": 16.84,
+            "texte": " n"
+          },
+          {
+            "debut": 16.84,
+            "fin": 16.9,
+            "texte": "'est"
+          },
+          {
+            "debut": 16.9,
+            "fin": 17.08,
+            "texte": " pas"
+          },
+          {
+            "debut": 17.08,
+            "fin": 17.2,
+            "texte": " en"
+          },
+          {
+            "debut": 17.2,
+            "fin": 18.22,
+            "texte": " HTTPS,"
+          },
+          {
+            "debut": 18.66,
+            "fin": 18.82,
+            "texte": " il"
+          },
+          {
+            "debut": 18.82,
+            "fin": 19.02,
+            "texte": " s"
+          },
+          {
+            "debut": 19.02,
+            "fin": 19.26,
+            "texte": "'affiche"
+          },
+          {
+            "debut": 19.26,
+            "fin": 19.56,
+            "texte": " mal"
+          },
+          {
+            "debut": 19.56,
+            "fin": 19.78,
+            "texte": " sur"
+          },
+          {
+            "debut": 19.78,
+            "fin": 19.92,
+            "texte": " les"
+          },
+          {
+            "debut": 19.92,
+            "fin": 20.52,
+            "texte": " téléphones"
+          }
+        ]
+      },
+      {
+        "debut": 20.52,
+        "fin": 28.08,
+        "texte": "et surtout, on ne peut pas vendre en ligne. Aujourd'hui, la moitié de nos clients nous écrivent sur WhatsApp pour commander de la vanille.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 20.52,
+            "fin": 20.9,
+            "texte": " et"
+          },
+          {
+            "debut": 20.9,
+            "fin": 21.32,
+            "texte": " surtout,"
+          },
+          {
+            "debut": 21.54,
+            "fin": 21.64,
+            "texte": " on"
+          },
+          {
+            "debut": 21.64,
+            "fin": 21.78,
+            "texte": " ne"
+          },
+          {
+            "debut": 21.78,
+            "fin": 21.88,
+            "texte": " peut"
+          },
+          {
+            "debut": 21.88,
+            "fin": 22.04,
+            "texte": " pas"
+          },
+          {
+            "debut": 22.04,
+            "fin": 22.32,
+            "texte": " vendre"
+          },
+          {
+            "debut": 22.32,
+            "fin": 22.46,
+            "texte": " en"
+          },
+          {
+            "debut": 22.46,
+            "fin": 22.8,
+            "texte": " ligne."
+          },
+          {
+            "debut": 23.2,
+            "fin": 23.46,
+            "texte": " Aujourd"
+          },
+          {
+            "debut": 23.46,
+            "fin": 23.84,
+            "texte": "'hui,"
+          },
+          {
+            "debut": 23.94,
+            "fin": 24.06,
+            "texte": " la"
+          },
+          {
+            "debut": 24.06,
+            "fin": 24.4,
+            "texte": " moitié"
+          },
+          {
+            "debut": 24.4,
+            "fin": 24.54,
+            "texte": " de"
+          },
+          {
+            "debut": 24.54,
+            "fin": 24.68,
+            "texte": " nos"
+          },
+          {
+            "debut": 24.68,
+            "fin": 25.06,
+            "texte": " clients"
+          },
+          {
+            "debut": 25.06,
+            "fin": 25.38,
+            "texte": " nous"
+          },
+          {
+            "debut": 25.38,
+            "fin": 25.88,
+            "texte": " écrivent"
+          },
+          {
+            "debut": 25.88,
+            "fin": 26.12,
+            "texte": " sur"
+          },
+          {
+            "debut": 26.12,
+            "fin": 26.52,
+            "texte": " WhatsApp"
+          },
+          {
+            "debut": 26.52,
+            "fin": 26.9,
+            "texte": " pour"
+          },
+          {
+            "debut": 26.9,
+            "fin": 27.28,
+            "texte": " commander"
+          },
+          {
+            "debut": 27.28,
+            "fin": 27.48,
+            "texte": " de"
+          },
+          {
+            "debut": 27.48,
+            "fin": 27.58,
+            "texte": " la"
+          },
+          {
+            "debut": 27.58,
+            "fin": 28.08,
+            "texte": " vanille."
+          }
+        ]
+      },
+      {
+        "debut": 28.95,
+        "fin": 32.1,
+        "texte": "D'accord. Et vous vendez à l'étranger aussi.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 28.95,
+            "fin": 29.24,
+            "texte": " D"
+          },
+          {
+            "debut": 29.24,
+            "fin": 29.6,
+            "texte": "'accord."
+          },
+          {
+            "debut": 29.96,
+            "fin": 30.1,
+            "texte": " Et"
+          },
+          {
+            "debut": 30.1,
+            "fin": 30.34,
+            "texte": " vous"
+          },
+          {
+            "debut": 30.34,
+            "fin": 30.82,
+            "texte": " vendez"
+          },
+          {
+            "debut": 30.82,
+            "fin": 31.04,
+            "texte": " à"
+          },
+          {
+            "debut": 31.04,
+            "fin": 31.14,
+            "texte": " l"
+          },
+          {
+            "debut": 31.14,
+            "fin": 31.62,
+            "texte": "'étranger"
+          },
+          {
+            "debut": 31.62,
+            "fin": 32.1,
+            "texte": " aussi."
+          }
+        ]
+      },
+      {
+        "debut": 32.92,
+        "fin": 36.9,
+        "texte": "Oui, de plus en plus. En France, surtout et un peu au Canada.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 32.92,
+            "fin": 33.16,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 33.42,
+            "fin": 33.46,
+            "texte": " de"
+          },
+          {
+            "debut": 33.46,
+            "fin": 33.7,
+            "texte": " plus"
+          },
+          {
+            "debut": 33.7,
+            "fin": 33.9,
+            "texte": " en"
+          },
+          {
+            "debut": 33.9,
+            "fin": 34.16,
+            "texte": " plus."
+          },
+          {
+            "debut": 34.56,
+            "fin": 34.74,
+            "texte": " En"
+          },
+          {
+            "debut": 34.74,
+            "fin": 35.08,
+            "texte": " France,"
+          },
+          {
+            "debut": 35.24,
+            "fin": 35.7,
+            "texte": " surtout"
+          },
+          {
+            "debut": 35.7,
+            "fin": 36.06,
+            "texte": " et"
+          },
+          {
+            "debut": 36.06,
+            "fin": 36.22,
+            "texte": " un"
+          },
+          {
+            "debut": 36.22,
+            "fin": 36.46,
+            "texte": " peu"
+          },
+          {
+            "debut": 36.46,
+            "fin": 36.64,
+            "texte": " au"
+          },
+          {
+            "debut": 36.64,
+            "fin": 36.9,
+            "texte": " Canada."
+          }
+        ]
+      },
+      {
+        "debut": 37.76,
+        "fin": 44.36,
+        "texte": "Alors, on a préparé deux options. Option ma, un site Wood Press, avec ou commerce pour la boutique.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 37.76,
+            "fin": 38.06,
+            "texte": " Alors,"
+          },
+          {
+            "debut": 38.42,
+            "fin": 38.54,
+            "texte": " on"
+          },
+          {
+            "debut": 38.54,
+            "fin": 38.66,
+            "texte": " a"
+          },
+          {
+            "debut": 38.66,
+            "fin": 39.32,
+            "texte": " préparé"
+          },
+          {
+            "debut": 39.32,
+            "fin": 39.66,
+            "texte": " deux"
+          },
+          {
+            "debut": 39.66,
+            "fin": 40.02,
+            "texte": " options."
+          },
+          {
+            "debut": 40.34,
+            "fin": 40.72,
+            "texte": " Option"
+          },
+          {
+            "debut": 40.72,
+            "fin": 40.98,
+            "texte": " ma,"
+          },
+          {
+            "debut": 41.08,
+            "fin": 41.22,
+            "texte": " un"
+          },
+          {
+            "debut": 41.22,
+            "fin": 41.38,
+            "texte": " site"
+          },
+          {
+            "debut": 41.38,
+            "fin": 41.8,
+            "texte": " Wood"
+          },
+          {
+            "debut": 41.8,
+            "fin": 42.32,
+            "texte": " Press,"
+          },
+          {
+            "debut": 42.52,
+            "fin": 42.62,
+            "texte": " avec"
+          },
+          {
+            "debut": 42.62,
+            "fin": 42.88,
+            "texte": " ou"
+          },
+          {
+            "debut": 42.88,
+            "fin": 43.38,
+            "texte": " commerce"
+          },
+          {
+            "debut": 43.38,
+            "fin": 43.68,
+            "texte": " pour"
+          },
+          {
+            "debut": 43.68,
+            "fin": 43.82,
+            "texte": " la"
+          },
+          {
+            "debut": 43.82,
+            "fin": 44.36,
+            "texte": " boutique."
+          }
+        ]
+      },
+      {
+        "debut": 44.56,
+        "fin": 53.3,
+        "texte": "4 millions, 800 mille ailleries, livrées en six semaines. Option b, un développement sur mesure, 9 millions, 500 mille ailleries et environ trois mois.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 44.56,
+            "fin": 44.78,
+            "texte": " 4"
+          },
+          {
+            "debut": 44.78,
+            "fin": 45.18,
+            "texte": " millions,"
+          },
+          {
+            "debut": 45.46,
+            "fin": 45.76,
+            "texte": " 800"
+          },
+          {
+            "debut": 45.76,
+            "fin": 46.12,
+            "texte": " mille"
+          },
+          {
+            "debut": 46.12,
+            "fin": 46.66,
+            "texte": " ailleries,"
+          },
+          {
+            "debut": 46.82,
+            "fin": 47.26,
+            "texte": " livrées"
+          },
+          {
+            "debut": 47.26,
+            "fin": 47.52,
+            "texte": " en"
+          },
+          {
+            "debut": 47.52,
+            "fin": 47.68,
+            "texte": " six"
+          },
+          {
+            "debut": 47.68,
+            "fin": 48.08,
+            "texte": " semaines."
+          },
+          {
+            "debut": 48.4,
+            "fin": 48.72,
+            "texte": " Option"
+          },
+          {
+            "debut": 48.72,
+            "fin": 48.92,
+            "texte": " b,"
+          },
+          {
+            "debut": 49.08,
+            "fin": 49.16,
+            "texte": " un"
+          },
+          {
+            "debut": 49.16,
+            "fin": 49.58,
+            "texte": " développement"
+          },
+          {
+            "debut": 49.58,
+            "fin": 49.98,
+            "texte": " sur"
+          },
+          {
+            "debut": 49.98,
+            "fin": 50.3,
+            "texte": " mesure,"
+          },
+          {
+            "debut": 50.58,
+            "fin": 50.72,
+            "texte": " 9"
+          },
+          {
+            "debut": 50.72,
+            "fin": 51.02,
+            "texte": " millions,"
+          },
+          {
+            "debut": 51.18,
+            "fin": 51.28,
+            "texte": " 500"
+          },
+          {
+            "debut": 51.28,
+            "fin": 51.7,
+            "texte": " mille"
+          },
+          {
+            "debut": 51.7,
+            "fin": 52.18,
+            "texte": " ailleries"
+          },
+          {
+            "debut": 52.18,
+            "fin": 52.34,
+            "texte": " et"
+          },
+          {
+            "debut": 52.34,
+            "fin": 52.74,
+            "texte": " environ"
+          },
+          {
+            "debut": 52.74,
+            "fin": 53.04,
+            "texte": " trois"
+          },
+          {
+            "debut": 53.04,
+            "fin": 53.3,
+            "texte": " mois."
+          }
+        ]
+      },
+      {
+        "debut": 53.3,
+        "fin": 57.86,
+        "texte": "9 millions et 2000 sur mesure, c'est trop cher pour nous. On",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 53.3,
+            "fin": 54.34,
+            "texte": " 9"
+          },
+          {
+            "debut": 54.34,
+            "fin": 54.76,
+            "texte": " millions"
+          },
+          {
+            "debut": 54.76,
+            "fin": 54.94,
+            "texte": " et"
+          },
+          {
+            "debut": 54.94,
+            "fin": 55.08,
+            "texte": " 2000"
+          },
+          {
+            "debut": 55.08,
+            "fin": 55.46,
+            "texte": " sur"
+          },
+          {
+            "debut": 55.46,
+            "fin": 55.94,
+            "texte": " mesure,"
+          },
+          {
+            "debut": 56.26,
+            "fin": 56.42,
+            "texte": " c"
+          },
+          {
+            "debut": 56.42,
+            "fin": 56.48,
+            "texte": "'est"
+          },
+          {
+            "debut": 56.48,
+            "fin": 56.72,
+            "texte": " trop"
+          },
+          {
+            "debut": 56.72,
+            "fin": 56.98,
+            "texte": " cher"
+          },
+          {
+            "debut": 56.98,
+            "fin": 57.26,
+            "texte": " pour"
+          },
+          {
+            "debut": 57.26,
+            "fin": 57.52,
+            "texte": " nous."
+          },
+          {
+            "debut": 57.74,
+            "fin": 57.86,
+            "texte": " On"
+          }
+        ]
+      },
+      {
+        "debut": 57.86,
+        "fin": 58.92,
+        "texte": "oublie l'option b.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 57.86,
+            "fin": 58.18,
+            "texte": " oublie"
+          },
+          {
+            "debut": 58.18,
+            "fin": 58.32,
+            "texte": " l"
+          },
+          {
+            "debut": 58.32,
+            "fin": 58.66,
+            "texte": "'option"
+          },
+          {
+            "debut": 58.66,
+            "fin": 58.92,
+            "texte": " b."
+          }
+        ]
+      },
+      {
+        "debut": 59.86,
+        "fin": 66.24,
+        "texte": "L'option a suffi largement pour votre catalogue. Vous avez combien de produits ?",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 59.86,
+            "fin": 60.12,
+            "texte": " L"
+          },
+          {
+            "debut": 60.12,
+            "fin": 60.58,
+            "texte": "'option"
+          },
+          {
+            "debut": 60.58,
+            "fin": 60.82,
+            "texte": " a"
+          },
+          {
+            "debut": 60.82,
+            "fin": 61.3,
+            "texte": " suffi"
+          },
+          {
+            "debut": 61.3,
+            "fin": 62.04,
+            "texte": " largement"
+          },
+          {
+            "debut": 62.04,
+            "fin": 62.34,
+            "texte": " pour"
+          },
+          {
+            "debut": 62.34,
+            "fin": 62.7,
+            "texte": " votre"
+          },
+          {
+            "debut": 62.7,
+            "fin": 63.5,
+            "texte": " catalogue."
+          },
+          {
+            "debut": 63.8,
+            "fin": 63.94,
+            "texte": " Vous"
+          },
+          {
+            "debut": 63.94,
+            "fin": 64.34,
+            "texte": " avez"
+          },
+          {
+            "debut": 64.34,
+            "fin": 64.82,
+            "texte": " combien"
+          },
+          {
+            "debut": 64.82,
+            "fin": 65.02,
+            "texte": " de"
+          },
+          {
+            "debut": 65.02,
+            "fin": 65.42,
+            "texte": " produits"
+          },
+          {
+            "debut": 65.42,
+            "fin": 66.24,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 66.24,
+        "fin": 68.16,
+        "texte": "Une quarantaine, la vanille",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 66.24,
+            "fin": 66.44,
+            "texte": " Une"
+          },
+          {
+            "debut": 66.44,
+            "fin": 67.28,
+            "texte": " quarantaine,"
+          },
+          {
+            "debut": 67.62,
+            "fin": 67.74,
+            "texte": " la"
+          },
+          {
+            "debut": 67.74,
+            "fin": 68.16,
+            "texte": " vanille"
+          }
+        ]
+      },
+      {
+        "debut": 68.16,
+        "fin": 71.2,
+        "texte": "en gousse, en poudre, l'extrait, les coffrets.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 68.16,
+            "fin": 68.36,
+            "texte": " en"
+          },
+          {
+            "debut": 68.36,
+            "fin": 68.66,
+            "texte": " gousse,"
+          },
+          {
+            "debut": 68.92,
+            "fin": 69.0,
+            "texte": " en"
+          },
+          {
+            "debut": 69.0,
+            "fin": 69.56,
+            "texte": " poudre,"
+          },
+          {
+            "debut": 69.86,
+            "fin": 70.0,
+            "texte": " l"
+          },
+          {
+            "debut": 70.0,
+            "fin": 70.48,
+            "texte": "'extrait,"
+          },
+          {
+            "debut": 70.7,
+            "fin": 70.82,
+            "texte": " les"
+          },
+          {
+            "debut": 70.82,
+            "fin": 71.2,
+            "texte": " coffrets."
+          }
+        ]
+      },
+      {
+        "debut": 71.92,
+        "fin": 76.04,
+        "texte": "Alors, c'est parfait pour Wood Press. Donc, on part sur l'option a.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 71.92,
+            "fin": 72.22,
+            "texte": " Alors,"
+          },
+          {
+            "debut": 72.3,
+            "fin": 72.42,
+            "texte": " c"
+          },
+          {
+            "debut": 72.42,
+            "fin": 72.5,
+            "texte": "'est"
+          },
+          {
+            "debut": 72.5,
+            "fin": 72.82,
+            "texte": " parfait"
+          },
+          {
+            "debut": 72.82,
+            "fin": 73.16,
+            "texte": " pour"
+          },
+          {
+            "debut": 73.16,
+            "fin": 73.36,
+            "texte": " Wood"
+          },
+          {
+            "debut": 73.36,
+            "fin": 73.76,
+            "texte": " Press."
+          },
+          {
+            "debut": 74.12,
+            "fin": 74.34,
+            "texte": " Donc,"
+          },
+          {
+            "debut": 74.62,
+            "fin": 74.7,
+            "texte": " on"
+          },
+          {
+            "debut": 74.7,
+            "fin": 75.02,
+            "texte": " part"
+          },
+          {
+            "debut": 75.02,
+            "fin": 75.28,
+            "texte": " sur"
+          },
+          {
+            "debut": 75.28,
+            "fin": 75.44,
+            "texte": " l"
+          },
+          {
+            "debut": 75.44,
+            "fin": 75.76,
+            "texte": "'option"
+          },
+          {
+            "debut": 75.76,
+            "fin": 76.04,
+            "texte": " a."
+          }
+        ]
+      },
+      {
+        "debut": 76.72,
+        "fin": 78.4,
+        "texte": "Oui, on part sur l'option a.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 76.72,
+            "fin": 76.98,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 77.08,
+            "fin": 77.2,
+            "texte": " on"
+          },
+          {
+            "debut": 77.2,
+            "fin": 77.4,
+            "texte": " part"
+          },
+          {
+            "debut": 77.4,
+            "fin": 77.64,
+            "texte": " sur"
+          },
+          {
+            "debut": 77.64,
+            "fin": 77.78,
+            "texte": " l"
+          },
+          {
+            "debut": 77.78,
+            "fin": 78.02,
+            "texte": "'option"
+          },
+          {
+            "debut": 78.02,
+            "fin": 78.4,
+            "texte": " a."
+          }
+        ]
+      },
+      {
+        "debut": 78.4,
+        "fin": 81.92,
+        "texte": "Avec six semaines, le site serait en ligne vers la fin",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 78.4,
+            "fin": 79.28,
+            "texte": " Avec"
+          },
+          {
+            "debut": 79.28,
+            "fin": 79.56,
+            "texte": " six"
+          },
+          {
+            "debut": 79.56,
+            "fin": 79.92,
+            "texte": " semaines,"
+          },
+          {
+            "debut": 80.16,
+            "fin": 80.26,
+            "texte": " le"
+          },
+          {
+            "debut": 80.26,
+            "fin": 80.48,
+            "texte": " site"
+          },
+          {
+            "debut": 80.48,
+            "fin": 80.86,
+            "texte": " serait"
+          },
+          {
+            "debut": 80.86,
+            "fin": 81.04,
+            "texte": " en"
+          },
+          {
+            "debut": 81.04,
+            "fin": 81.24,
+            "texte": " ligne"
+          },
+          {
+            "debut": 81.24,
+            "fin": 81.56,
+            "texte": " vers"
+          },
+          {
+            "debut": 81.56,
+            "fin": 81.76,
+            "texte": " la"
+          },
+          {
+            "debut": 81.76,
+            "fin": 81.92,
+            "texte": " fin"
+          }
+        ]
+      },
+      {
+        "debut": 81.92,
+        "fin": 82.36,
+        "texte": "janvier.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 81.92,
+            "fin": 82.36,
+            "texte": " janvier."
+          }
+        ]
+      },
+      {
+        "debut": 83.02,
+        "fin": 87.5,
+        "texte": "Fin janvier, c'est bien. C'est juste avant les commandes de la Saint-Valentin.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 83.02,
+            "fin": 83.38,
+            "texte": " Fin"
+          },
+          {
+            "debut": 83.38,
+            "fin": 83.9,
+            "texte": " janvier,"
+          },
+          {
+            "debut": 84.14,
+            "fin": 84.22,
+            "texte": " c"
+          },
+          {
+            "debut": 84.22,
+            "fin": 84.26,
+            "texte": "'est"
+          },
+          {
+            "debut": 84.26,
+            "fin": 84.5,
+            "texte": " bien."
+          },
+          {
+            "debut": 84.86,
+            "fin": 84.92,
+            "texte": " C"
+          },
+          {
+            "debut": 84.92,
+            "fin": 84.98,
+            "texte": "'est"
+          },
+          {
+            "debut": 84.98,
+            "fin": 85.4,
+            "texte": " juste"
+          },
+          {
+            "debut": 85.4,
+            "fin": 85.86,
+            "texte": " avant"
+          },
+          {
+            "debut": 85.86,
+            "fin": 86.06,
+            "texte": " les"
+          },
+          {
+            "debut": 86.06,
+            "fin": 86.5,
+            "texte": " commandes"
+          },
+          {
+            "debut": 86.5,
+            "fin": 86.62,
+            "texte": " de"
+          },
+          {
+            "debut": 86.62,
+            "fin": 86.74,
+            "texte": " la"
+          },
+          {
+            "debut": 86.74,
+            "fin": 86.92,
+            "texte": " Saint"
+          },
+          {
+            "debut": 86.92,
+            "fin": 87.5,
+            "texte": "-Valentin."
+          }
+        ]
+      },
+      {
+        "debut": 88.12,
+        "fin": 94.02,
+        "texte": "Pour le paiement en ligne, vous voulez la carte bancaire, le mobile monnaie ou les deux ?",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 88.12,
+            "fin": 88.4,
+            "texte": " Pour"
+          },
+          {
+            "debut": 88.4,
+            "fin": 88.62,
+            "texte": " le"
+          },
+          {
+            "debut": 88.62,
+            "fin": 88.96,
+            "texte": " paiement"
+          },
+          {
+            "debut": 88.96,
+            "fin": 89.2,
+            "texte": " en"
+          },
+          {
+            "debut": 89.2,
+            "fin": 89.5,
+            "texte": " ligne,"
+          },
+          {
+            "debut": 89.8,
+            "fin": 89.9,
+            "texte": " vous"
+          },
+          {
+            "debut": 89.9,
+            "fin": 90.18,
+            "texte": " voulez"
+          },
+          {
+            "debut": 90.18,
+            "fin": 90.4,
+            "texte": " la"
+          },
+          {
+            "debut": 90.4,
+            "fin": 90.7,
+            "texte": " carte"
+          },
+          {
+            "debut": 90.7,
+            "fin": 91.54,
+            "texte": " bancaire,"
+          },
+          {
+            "debut": 91.74,
+            "fin": 91.82,
+            "texte": " le"
+          },
+          {
+            "debut": 91.82,
+            "fin": 92.18,
+            "texte": " mobile"
+          },
+          {
+            "debut": 92.18,
+            "fin": 92.76,
+            "texte": " monnaie"
+          },
+          {
+            "debut": 92.76,
+            "fin": 93.0,
+            "texte": " ou"
+          },
+          {
+            "debut": 93.0,
+            "fin": 93.18,
+            "texte": " les"
+          },
+          {
+            "debut": 93.18,
+            "fin": 93.4,
+            "texte": " deux"
+          },
+          {
+            "debut": 93.4,
+            "fin": 94.02,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 94.02,
+        "fin": 99.14,
+        "texte": "Les deux, la carte surtout pour l'étranger et le mobile monnaie pour les clients d'ici.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 94.02,
+            "fin": 94.28,
+            "texte": " Les"
+          },
+          {
+            "debut": 94.28,
+            "fin": 94.6,
+            "texte": " deux,"
+          },
+          {
+            "debut": 94.9,
+            "fin": 95.02,
+            "texte": " la"
+          },
+          {
+            "debut": 95.02,
+            "fin": 95.42,
+            "texte": " carte"
+          },
+          {
+            "debut": 95.42,
+            "fin": 95.84,
+            "texte": " surtout"
+          },
+          {
+            "debut": 95.84,
+            "fin": 96.22,
+            "texte": " pour"
+          },
+          {
+            "debut": 96.22,
+            "fin": 96.36,
+            "texte": " l"
+          },
+          {
+            "debut": 96.36,
+            "fin": 96.84,
+            "texte": "'étranger"
+          },
+          {
+            "debut": 96.84,
+            "fin": 97.18,
+            "texte": " et"
+          },
+          {
+            "debut": 97.18,
+            "fin": 97.36,
+            "texte": " le"
+          },
+          {
+            "debut": 97.36,
+            "fin": 97.6,
+            "texte": " mobile"
+          },
+          {
+            "debut": 97.6,
+            "fin": 98.1,
+            "texte": " monnaie"
+          },
+          {
+            "debut": 98.1,
+            "fin": 98.32,
+            "texte": " pour"
+          },
+          {
+            "debut": 98.32,
+            "fin": 98.46,
+            "texte": " les"
+          },
+          {
+            "debut": 98.46,
+            "fin": 98.72,
+            "texte": " clients"
+          },
+          {
+            "debut": 98.72,
+            "fin": 98.92,
+            "texte": " d"
+          },
+          {
+            "debut": 98.92,
+            "fin": 99.14,
+            "texte": "'ici."
+          }
+        ]
+      },
+      {
+        "debut": 99.88,
+        "fin": 104.5,
+        "texte": "Où commerce gère les deux ? Pas de problème. On active les deux, alors.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 99.88,
+            "fin": 100.26,
+            "texte": " Où"
+          },
+          {
+            "debut": 100.26,
+            "fin": 100.8,
+            "texte": " commerce"
+          },
+          {
+            "debut": 100.8,
+            "fin": 101.22,
+            "texte": " gère"
+          },
+          {
+            "debut": 101.22,
+            "fin": 101.4,
+            "texte": " les"
+          },
+          {
+            "debut": 101.4,
+            "fin": 101.64,
+            "texte": " deux"
+          },
+          {
+            "debut": 101.64,
+            "fin": 101.78,
+            "texte": " ?"
+          },
+          {
+            "debut": 101.78,
+            "fin": 101.86,
+            "texte": " Pas"
+          },
+          {
+            "debut": 101.86,
+            "fin": 102.02,
+            "texte": " de"
+          },
+          {
+            "debut": 102.02,
+            "fin": 102.5,
+            "texte": " problème."
+          },
+          {
+            "debut": 102.72,
+            "fin": 102.84,
+            "texte": " On"
+          },
+          {
+            "debut": 102.84,
+            "fin": 103.44,
+            "texte": " active"
+          },
+          {
+            "debut": 103.44,
+            "fin": 103.84,
+            "texte": " les"
+          },
+          {
+            "debut": 103.84,
+            "fin": 104.1,
+            "texte": " deux,"
+          },
+          {
+            "debut": 104.16,
+            "fin": 104.5,
+            "texte": " alors."
+          }
+        ]
+      },
+      {
+        "debut": 105.16,
+        "fin": 109.42,
+        "texte": "Pour les langues, vous voulez le site en français seulement ?",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 105.16,
+            "fin": 105.64,
+            "texte": " Pour"
+          },
+          {
+            "debut": 105.64,
+            "fin": 105.88,
+            "texte": " les"
+          },
+          {
+            "debut": 105.88,
+            "fin": 106.32,
+            "texte": " langues,"
+          },
+          {
+            "debut": 106.5,
+            "fin": 106.68,
+            "texte": " vous"
+          },
+          {
+            "debut": 106.68,
+            "fin": 107.0,
+            "texte": " voulez"
+          },
+          {
+            "debut": 107.0,
+            "fin": 107.16,
+            "texte": " le"
+          },
+          {
+            "debut": 107.16,
+            "fin": 107.5,
+            "texte": " site"
+          },
+          {
+            "debut": 107.5,
+            "fin": 107.72,
+            "texte": " en"
+          },
+          {
+            "debut": 107.72,
+            "fin": 108.2,
+            "texte": " français"
+          },
+          {
+            "debut": 108.2,
+            "fin": 108.74,
+            "texte": " seulement"
+          },
+          {
+            "debut": 108.74,
+            "fin": 109.42,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 109.42,
+        "fin": 115.9,
+        "texte": "Français et anglais, c'est indispensable pour l'export. Le malgâche, j'aimerais bien aussi, mais je ne sais pas",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 109.42,
+            "fin": 109.86,
+            "texte": " Français"
+          },
+          {
+            "debut": 109.86,
+            "fin": 110.38,
+            "texte": " et"
+          },
+          {
+            "debut": 110.38,
+            "fin": 110.78,
+            "texte": " anglais,"
+          },
+          {
+            "debut": 111.0,
+            "fin": 111.1,
+            "texte": " c"
+          },
+          {
+            "debut": 111.1,
+            "fin": 111.18,
+            "texte": "'est"
+          },
+          {
+            "debut": 111.18,
+            "fin": 111.88,
+            "texte": " indispensable"
+          },
+          {
+            "debut": 111.88,
+            "fin": 112.32,
+            "texte": " pour"
+          },
+          {
+            "debut": 112.32,
+            "fin": 112.42,
+            "texte": " l"
+          },
+          {
+            "debut": 112.42,
+            "fin": 112.86,
+            "texte": "'export."
+          },
+          {
+            "debut": 113.16,
+            "fin": 113.28,
+            "texte": " Le"
+          },
+          {
+            "debut": 113.28,
+            "fin": 113.98,
+            "texte": " malgâche,"
+          },
+          {
+            "debut": 114.1,
+            "fin": 114.22,
+            "texte": " j"
+          },
+          {
+            "debut": 114.22,
+            "fin": 114.46,
+            "texte": "'aimerais"
+          },
+          {
+            "debut": 114.46,
+            "fin": 114.68,
+            "texte": " bien"
+          },
+          {
+            "debut": 114.68,
+            "fin": 115.06,
+            "texte": " aussi,"
+          },
+          {
+            "debut": 115.24,
+            "fin": 115.36,
+            "texte": " mais"
+          },
+          {
+            "debut": 115.36,
+            "fin": 115.5,
+            "texte": " je"
+          },
+          {
+            "debut": 115.5,
+            "fin": 115.58,
+            "texte": " ne"
+          },
+          {
+            "debut": 115.58,
+            "fin": 115.72,
+            "texte": " sais"
+          },
+          {
+            "debut": 115.72,
+            "fin": 115.9,
+            "texte": " pas"
+          }
+        ]
+      },
+      {
+        "debut": 115.9,
+        "fin": 117.1,
+        "texte": "encore si ça vaut le coup.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 115.9,
+            "fin": 116.3,
+            "texte": " encore"
+          },
+          {
+            "debut": 116.3,
+            "fin": 116.44,
+            "texte": " si"
+          },
+          {
+            "debut": 116.44,
+            "fin": 116.6,
+            "texte": " ça"
+          },
+          {
+            "debut": 116.6,
+            "fin": 116.76,
+            "texte": " vaut"
+          },
+          {
+            "debut": 116.76,
+            "fin": 116.88,
+            "texte": " le"
+          },
+          {
+            "debut": 116.88,
+            "fin": 117.1,
+            "texte": " coup."
+          }
+        ]
+      },
+      {
+        "debut": 117.86,
+        "fin": 124.14,
+        "texte": "D'accord, donc français et anglais pour le lancement. Le malgâche, on le garde en question ouverte.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 117.86,
+            "fin": 118.08,
+            "texte": " D"
+          },
+          {
+            "debut": 118.08,
+            "fin": 118.38,
+            "texte": "'accord,"
+          },
+          {
+            "debut": 118.66,
+            "fin": 118.86,
+            "texte": " donc"
+          },
+          {
+            "debut": 118.86,
+            "fin": 119.38,
+            "texte": " français"
+          },
+          {
+            "debut": 119.38,
+            "fin": 119.82,
+            "texte": " et"
+          },
+          {
+            "debut": 119.82,
+            "fin": 120.16,
+            "texte": " anglais"
+          },
+          {
+            "debut": 120.16,
+            "fin": 120.4,
+            "texte": " pour"
+          },
+          {
+            "debut": 120.4,
+            "fin": 120.54,
+            "texte": " le"
+          },
+          {
+            "debut": 120.54,
+            "fin": 120.98,
+            "texte": " lancement."
+          },
+          {
+            "debut": 121.3,
+            "fin": 121.4,
+            "texte": " Le"
+          },
+          {
+            "debut": 121.4,
+            "fin": 122.06,
+            "texte": " malgâche,"
+          },
+          {
+            "debut": 122.16,
+            "fin": 122.28,
+            "texte": " on"
+          },
+          {
+            "debut": 122.28,
+            "fin": 122.46,
+            "texte": " le"
+          },
+          {
+            "debut": 122.46,
+            "fin": 122.7,
+            "texte": " garde"
+          },
+          {
+            "debut": 122.7,
+            "fin": 122.94,
+            "texte": " en"
+          },
+          {
+            "debut": 122.94,
+            "fin": 123.28,
+            "texte": " question"
+          },
+          {
+            "debut": 123.28,
+            "fin": 124.14,
+            "texte": " ouverte."
+          }
+        ]
+      },
+      {
+        "debut": 124.56,
+        "fin": 130.84,
+        "texte": "Pour le référencement, le SEO, il nous faudra de bons textes et de bonnes photos pour chaque produit.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 124.56,
+            "fin": 125.02,
+            "texte": " Pour"
+          },
+          {
+            "debut": 125.02,
+            "fin": 125.22,
+            "texte": " le"
+          },
+          {
+            "debut": 125.22,
+            "fin": 126.04,
+            "texte": " référencement,"
+          },
+          {
+            "debut": 126.28,
+            "fin": 126.38,
+            "texte": " le"
+          },
+          {
+            "debut": 126.38,
+            "fin": 127.18,
+            "texte": " SEO,"
+          },
+          {
+            "debut": 127.32,
+            "fin": 127.4,
+            "texte": " il"
+          },
+          {
+            "debut": 127.4,
+            "fin": 127.56,
+            "texte": " nous"
+          },
+          {
+            "debut": 127.56,
+            "fin": 127.92,
+            "texte": " faudra"
+          },
+          {
+            "debut": 127.92,
+            "fin": 128.18,
+            "texte": " de"
+          },
+          {
+            "debut": 128.18,
+            "fin": 128.36,
+            "texte": " bons"
+          },
+          {
+            "debut": 128.36,
+            "fin": 128.86,
+            "texte": " textes"
+          },
+          {
+            "debut": 128.86,
+            "fin": 128.96,
+            "texte": " et"
+          },
+          {
+            "debut": 128.96,
+            "fin": 129.14,
+            "texte": " de"
+          },
+          {
+            "debut": 129.14,
+            "fin": 129.54,
+            "texte": " bonnes"
+          },
+          {
+            "debut": 129.54,
+            "fin": 129.82,
+            "texte": " photos"
+          },
+          {
+            "debut": 129.82,
+            "fin": 130.1,
+            "texte": " pour"
+          },
+          {
+            "debut": 130.1,
+            "fin": 130.36,
+            "texte": " chaque"
+          },
+          {
+            "debut": 130.36,
+            "fin": 130.84,
+            "texte": " produit."
+          }
+        ]
+      },
+      {
+        "debut": 130.84,
+        "fin": 134.84,
+        "texte": "Julie, vous pouvez nous envoyer les photos des produits et les textes.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 130.84,
+            "fin": 131.82,
+            "texte": " Julie,"
+          },
+          {
+            "debut": 132.2,
+            "fin": 132.32,
+            "texte": " vous"
+          },
+          {
+            "debut": 132.32,
+            "fin": 132.58,
+            "texte": " pouvez"
+          },
+          {
+            "debut": 132.58,
+            "fin": 132.74,
+            "texte": " nous"
+          },
+          {
+            "debut": 132.74,
+            "fin": 133.22,
+            "texte": " envoyer"
+          },
+          {
+            "debut": 133.22,
+            "fin": 133.32,
+            "texte": " les"
+          },
+          {
+            "debut": 133.32,
+            "fin": 133.54,
+            "texte": " photos"
+          },
+          {
+            "debut": 133.54,
+            "fin": 133.72,
+            "texte": " des"
+          },
+          {
+            "debut": 133.72,
+            "fin": 134.08,
+            "texte": " produits"
+          },
+          {
+            "debut": 134.08,
+            "fin": 134.38,
+            "texte": " et"
+          },
+          {
+            "debut": 134.38,
+            "fin": 134.52,
+            "texte": " les"
+          },
+          {
+            "debut": 134.52,
+            "fin": 134.84,
+            "texte": " textes."
+          }
+        ]
+      },
+      {
+        "debut": 135.76,
+        "fin": 137.9,
+        "texte": "Oui, je vous les envoie vendredi prochain.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 135.76,
+            "fin": 136.1,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 136.34,
+            "fin": 136.46,
+            "texte": " je"
+          },
+          {
+            "debut": 136.46,
+            "fin": 136.6,
+            "texte": " vous"
+          },
+          {
+            "debut": 136.6,
+            "fin": 136.7,
+            "texte": " les"
+          },
+          {
+            "debut": 136.7,
+            "fin": 137.06,
+            "texte": " envoie"
+          },
+          {
+            "debut": 137.06,
+            "fin": 137.46,
+            "texte": " vendredi"
+          },
+          {
+            "debut": 137.46,
+            "fin": 137.9,
+            "texte": " prochain."
+          }
+        ]
+      },
+      {
+        "debut": 138.74,
+        "fin": 142.18,
+        "texte": "Nirina, tu lui envoies le devis détaillé ?",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 138.74,
+            "fin": 139.34,
+            "texte": " Nirina,"
+          },
+          {
+            "debut": 139.48,
+            "fin": 139.62,
+            "texte": " tu"
+          },
+          {
+            "debut": 139.62,
+            "fin": 139.88,
+            "texte": " lui"
+          },
+          {
+            "debut": 139.88,
+            "fin": 140.38,
+            "texte": " envoies"
+          },
+          {
+            "debut": 140.38,
+            "fin": 140.56,
+            "texte": " le"
+          },
+          {
+            "debut": 140.56,
+            "fin": 140.9,
+            "texte": " devis"
+          },
+          {
+            "debut": 140.9,
+            "fin": 141.52,
+            "texte": " détaillé"
+          },
+          {
+            "debut": 141.52,
+            "fin": 142.18,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 142.18,
+        "fin": 144.28,
+        "texte": "Oui, je vous l'envoie demain pour signature.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 142.18,
+            "fin": 142.46,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 142.7,
+            "fin": 142.78,
+            "texte": " je"
+          },
+          {
+            "debut": 142.78,
+            "fin": 142.98,
+            "texte": " vous"
+          },
+          {
+            "debut": 142.98,
+            "fin": 143.1,
+            "texte": " l"
+          },
+          {
+            "debut": 143.1,
+            "fin": 143.32,
+            "texte": "'envoie"
+          },
+          {
+            "debut": 143.32,
+            "fin": 143.6,
+            "texte": " demain"
+          },
+          {
+            "debut": 143.6,
+            "fin": 143.94,
+            "texte": " pour"
+          },
+          {
+            "debut": 143.94,
+            "fin": 144.28,
+            "texte": " signature."
+          }
+        ]
+      },
+      {
+        "debut": 145.44,
+        "fin": 146.04,
+        "texte": "Parfait.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 145.44,
+            "fin": 146.04,
+            "texte": " Parfait."
+          }
+        ]
+      },
+      {
+        "debut": 146.78,
+        "fin": 151.94,
+        "texte": "Et pour les statistiques de visite, vous avez déjà quelque chose ?",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 146.78,
+            "fin": 146.96,
+            "texte": " Et"
+          },
+          {
+            "debut": 146.96,
+            "fin": 147.18,
+            "texte": " pour"
+          },
+          {
+            "debut": 147.18,
+            "fin": 147.34,
+            "texte": " les"
+          },
+          {
+            "debut": 147.34,
+            "fin": 148.12,
+            "texte": " statistiques"
+          },
+          {
+            "debut": 148.12,
+            "fin": 148.36,
+            "texte": " de"
+          },
+          {
+            "debut": 148.36,
+            "fin": 148.94,
+            "texte": " visite,"
+          },
+          {
+            "debut": 149.1,
+            "fin": 149.38,
+            "texte": " vous"
+          },
+          {
+            "debut": 149.38,
+            "fin": 149.72,
+            "texte": " avez"
+          },
+          {
+            "debut": 149.72,
+            "fin": 150.16,
+            "texte": " déjà"
+          },
+          {
+            "debut": 150.16,
+            "fin": 150.4,
+            "texte": " quelque"
+          },
+          {
+            "debut": 150.4,
+            "fin": 151.06,
+            "texte": " chose"
+          },
+          {
+            "debut": 151.06,
+            "fin": 151.94,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 151.94,
+        "fin": 155.44,
+        "texte": "Oui, j'ai déjà créé un compte Google Analytics la semaine dernière.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 151.94,
+            "fin": 152.28,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 152.6,
+            "fin": 152.7,
+            "texte": " j"
+          },
+          {
+            "debut": 152.7,
+            "fin": 152.74,
+            "texte": "'ai"
+          },
+          {
+            "debut": 152.74,
+            "fin": 153.04,
+            "texte": " déjà"
+          },
+          {
+            "debut": 153.04,
+            "fin": 153.36,
+            "texte": " créé"
+          },
+          {
+            "debut": 153.36,
+            "fin": 153.54,
+            "texte": " un"
+          },
+          {
+            "debut": 153.54,
+            "fin": 153.72,
+            "texte": " compte"
+          },
+          {
+            "debut": 153.72,
+            "fin": 154.02,
+            "texte": " Google"
+          },
+          {
+            "debut": 154.02,
+            "fin": 154.52,
+            "texte": " Analytics"
+          },
+          {
+            "debut": 154.52,
+            "fin": 154.76,
+            "texte": " la"
+          },
+          {
+            "debut": 154.76,
+            "fin": 154.96,
+            "texte": " semaine"
+          },
+          {
+            "debut": 154.96,
+            "fin": 155.44,
+            "texte": " dernière."
+          }
+        ]
+      },
+      {
+        "debut": 156.22,
+        "fin": 162.76,
+        "texte": "Super, autre chose, il faudra acheter le nom de domaine vanimazava.mg.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 156.22,
+            "fin": 156.84,
+            "texte": " Super,"
+          },
+          {
+            "debut": 157.42,
+            "fin": 157.64,
+            "texte": " autre"
+          },
+          {
+            "debut": 157.64,
+            "fin": 158.1,
+            "texte": " chose,"
+          },
+          {
+            "debut": 158.38,
+            "fin": 158.46,
+            "texte": " il"
+          },
+          {
+            "debut": 158.46,
+            "fin": 158.98,
+            "texte": " faudra"
+          },
+          {
+            "debut": 158.98,
+            "fin": 159.58,
+            "texte": " acheter"
+          },
+          {
+            "debut": 159.58,
+            "fin": 159.76,
+            "texte": " le"
+          },
+          {
+            "debut": 159.76,
+            "fin": 159.98,
+            "texte": " nom"
+          },
+          {
+            "debut": 159.98,
+            "fin": 160.14,
+            "texte": " de"
+          },
+          {
+            "debut": 160.14,
+            "fin": 160.66,
+            "texte": " domaine"
+          },
+          {
+            "debut": 160.66,
+            "fin": 161.8,
+            "texte": " vanimazava"
+          },
+          {
+            "debut": 161.8,
+            "fin": 162.76,
+            "texte": ".mg."
+          }
+        ]
+      },
+      {
+        "debut": 163.38,
+        "fin": 165.44,
+        "texte": "C'est vous qui le prenez, ou sinon ?",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 163.38,
+            "fin": 163.6,
+            "texte": " C"
+          },
+          {
+            "debut": 163.6,
+            "fin": 163.66,
+            "texte": "'est"
+          },
+          {
+            "debut": 163.66,
+            "fin": 163.8,
+            "texte": " vous"
+          },
+          {
+            "debut": 163.8,
+            "fin": 163.96,
+            "texte": " qui"
+          },
+          {
+            "debut": 163.96,
+            "fin": 164.1,
+            "texte": " le"
+          },
+          {
+            "debut": 164.1,
+            "fin": 164.42,
+            "texte": " prenez,"
+          },
+          {
+            "debut": 164.68,
+            "fin": 164.76,
+            "texte": " ou"
+          },
+          {
+            "debut": 164.76,
+            "fin": 165.06,
+            "texte": " sinon"
+          },
+          {
+            "debut": 165.06,
+            "fin": 165.44,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 166.0,
+        "fin": 168.28,
+        "texte": "Ça dépend des contrats, on regardera.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 166.0,
+            "fin": 166.2,
+            "texte": " Ça"
+          },
+          {
+            "debut": 166.2,
+            "fin": 166.66,
+            "texte": " dépend"
+          },
+          {
+            "debut": 166.66,
+            "fin": 166.98,
+            "texte": " des"
+          },
+          {
+            "debut": 166.98,
+            "fin": 167.4,
+            "texte": " contrats,"
+          },
+          {
+            "debut": 167.54,
+            "fin": 167.64,
+            "texte": " on"
+          },
+          {
+            "debut": 167.64,
+            "fin": 168.28,
+            "texte": " regardera."
+          }
+        ]
+      },
+      {
+        "debut": 172.38,
+        "fin": 173.62,
+        "texte": "C'est",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 172.38,
+            "fin": 173.0,
+            "texte": " C"
+          },
+          {
+            "debut": 173.0,
+            "fin": 173.62,
+            "texte": "'est"
+          }
+        ]
+      },
+      {
+        "debut": 173.62,
+        "fin": 174.82,
+        "texte": "mon neveu qu'il avait fait.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 173.62,
+            "fin": 173.76,
+            "texte": " mon"
+          },
+          {
+            "debut": 173.76,
+            "fin": 174.12,
+            "texte": " neveu"
+          },
+          {
+            "debut": 174.12,
+            "fin": 174.26,
+            "texte": " qu"
+          },
+          {
+            "debut": 174.26,
+            "fin": 174.32,
+            "texte": "'il"
+          },
+          {
+            "debut": 174.32,
+            "fin": 174.52,
+            "texte": " avait"
+          },
+          {
+            "debut": 174.52,
+            "fin": 174.82,
+            "texte": " fait."
+          }
+        ]
+      },
+      {
+        "debut": 179.24,
+        "fin": 181.84,
+        "texte": "Oui, je lui demande.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 179.24,
+            "fin": 179.86,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 181.2,
+            "fin": 181.28,
+            "texte": " je"
+          },
+          {
+            "debut": 181.28,
+            "fin": 181.42,
+            "texte": " lui"
+          },
+          {
+            "debut": 181.42,
+            "fin": 181.84,
+            "texte": " demande."
+          }
+        ]
+      },
+      {
+        "debut": 185.44,
+        "fin": 187.38,
+        "texte": "Je vous pose le jeudi 17 décembre.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 185.44,
+            "fin": 185.44,
+            "texte": " Je"
+          },
+          {
+            "debut": 185.44,
+            "fin": 185.44,
+            "texte": " vous"
+          },
+          {
+            "debut": 185.44,
+            "fin": 185.62,
+            "texte": " pose"
+          },
+          {
+            "debut": 185.62,
+            "fin": 185.9,
+            "texte": " le"
+          },
+          {
+            "debut": 185.9,
+            "fin": 186.2,
+            "texte": " jeudi"
+          },
+          {
+            "debut": 186.2,
+            "fin": 186.6,
+            "texte": " 17"
+          },
+          {
+            "debut": 186.6,
+            "fin": 187.38,
+            "texte": " décembre."
+          }
+        ]
+      },
+      {
+        "debut": 188.0,
+        "fin": 191.4,
+        "texte": "Jeudi 17, ça me va, le matin, plus tôt.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 188.0,
+            "fin": 188.56,
+            "texte": " Jeudi"
+          },
+          {
+            "debut": 188.56,
+            "fin": 189.12,
+            "texte": " 17,"
+          },
+          {
+            "debut": 189.28,
+            "fin": 189.44,
+            "texte": " ça"
+          },
+          {
+            "debut": 189.44,
+            "fin": 189.58,
+            "texte": " me"
+          },
+          {
+            "debut": 189.58,
+            "fin": 189.86,
+            "texte": " va,"
+          },
+          {
+            "debut": 190.16,
+            "fin": 190.34,
+            "texte": " le"
+          },
+          {
+            "debut": 190.34,
+            "fin": 190.7,
+            "texte": " matin,"
+          },
+          {
+            "debut": 190.86,
+            "fin": 191.1,
+            "texte": " plus"
+          },
+          {
+            "debut": 191.1,
+            "fin": 191.4,
+            "texte": " tôt."
+          }
+        ]
+      },
+      {
+        "debut": 192.1,
+        "fin": 194.54,
+        "texte": "Jeudi 17 au matin, c'est noté.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 192.1,
+            "fin": 192.56,
+            "texte": " Jeudi"
+          },
+          {
+            "debut": 192.56,
+            "fin": 193.08,
+            "texte": " 17"
+          },
+          {
+            "debut": 193.08,
+            "fin": 193.4,
+            "texte": " au"
+          },
+          {
+            "debut": 193.4,
+            "fin": 193.72,
+            "texte": " matin,"
+          },
+          {
+            "debut": 193.88,
+            "fin": 194.06,
+            "texte": " c"
+          },
+          {
+            "debut": 194.06,
+            "fin": 194.1,
+            "texte": "'est"
+          },
+          {
+            "debut": 194.1,
+            "fin": 194.54,
+            "texte": " noté."
+          }
+        ]
+      },
+      {
+        "debut": 194.68,
+        "fin": 199.84,
+        "texte": "Toi qui, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ?",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 194.68,
+            "fin": 194.94,
+            "texte": " Toi"
+          },
+          {
+            "debut": 194.94,
+            "fin": 195.08,
+            "texte": " qui,"
+          },
+          {
+            "debut": 195.3,
+            "fin": 195.3,
+            "texte": " tu"
+          },
+          {
+            "debut": 195.3,
+            "fin": 195.44,
+            "texte": " peux"
+          },
+          {
+            "debut": 195.44,
+            "fin": 196.0,
+            "texte": " préparer"
+          },
+          {
+            "debut": 196.0,
+            "fin": 196.22,
+            "texte": " une"
+          },
+          {
+            "debut": 196.22,
+            "fin": 196.64,
+            "texte": " maquette"
+          },
+          {
+            "debut": 196.64,
+            "fin": 196.88,
+            "texte": " de"
+          },
+          {
+            "debut": 196.88,
+            "fin": 197.02,
+            "texte": " la"
+          },
+          {
+            "debut": 197.02,
+            "fin": 197.3,
+            "texte": " page"
+          },
+          {
+            "debut": 197.3,
+            "fin": 197.46,
+            "texte": " d"
+          },
+          {
+            "debut": 197.46,
+            "fin": 197.84,
+            "texte": "'accueil"
+          },
+          {
+            "debut": 197.84,
+            "fin": 198.08,
+            "texte": " pour"
+          },
+          {
+            "debut": 198.08,
+            "fin": 198.2,
+            "texte": " la"
+          },
+          {
+            "debut": 198.2,
+            "fin": 198.54,
+            "texte": " prochaine"
+          },
+          {
+            "debut": 198.54,
+            "fin": 199.08,
+            "texte": " réunion"
+          },
+          {
+            "debut": 199.08,
+            "fin": 199.84,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 199.84,
+        "fin": 205.24,
+        "texte": "Oui, je la prépare pour la prochaine réunion en français et en anglais.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 199.84,
+            "fin": 200.32,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 200.64,
+            "fin": 200.86,
+            "texte": " je"
+          },
+          {
+            "debut": 200.86,
+            "fin": 201.04,
+            "texte": " la"
+          },
+          {
+            "debut": 201.04,
+            "fin": 201.66,
+            "texte": " prépare"
+          },
+          {
+            "debut": 201.66,
+            "fin": 201.88,
+            "texte": " pour"
+          },
+          {
+            "debut": 201.88,
+            "fin": 202.08,
+            "texte": " la"
+          },
+          {
+            "debut": 202.08,
+            "fin": 202.6,
+            "texte": " prochaine"
+          },
+          {
+            "debut": 202.6,
+            "fin": 203.34,
+            "texte": " réunion"
+          },
+          {
+            "debut": 203.34,
+            "fin": 203.64,
+            "texte": " en"
+          },
+          {
+            "debut": 203.64,
+            "fin": 204.2,
+            "texte": " français"
+          },
+          {
+            "debut": 204.2,
+            "fin": 204.56,
+            "texte": " et"
+          },
+          {
+            "debut": 204.56,
+            "fin": 204.86,
+            "texte": " en"
+          },
+          {
+            "debut": 204.86,
+            "fin": 205.24,
+            "texte": " anglais."
+          }
+        ]
+      },
+      {
+        "debut": 205.94,
+        "fin": 207.22,
+        "texte": "J'ai l'âte de voir ça.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 205.94,
+            "fin": 206.24,
+            "texte": " J"
+          },
+          {
+            "debut": 206.24,
+            "fin": 206.28,
+            "texte": "'ai"
+          },
+          {
+            "debut": 206.28,
+            "fin": 206.4,
+            "texte": " l"
+          },
+          {
+            "debut": 206.4,
+            "fin": 206.5,
+            "texte": "'âte"
+          },
+          {
+            "debut": 206.5,
+            "fin": 206.68,
+            "texte": " de"
+          },
+          {
+            "debut": 206.68,
+            "fin": 206.86,
+            "texte": " voir"
+          },
+          {
+            "debut": 206.86,
+            "fin": 207.22,
+            "texte": " ça."
+          }
+        ]
+      },
+      {
+        "debut": 207.96,
+        "fin": 213.1,
+        "texte": "Alors je récapitule, on part sur l'option là, web, caisse, en français et en anglais.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 207.96,
+            "fin": 208.32,
+            "texte": " Alors"
+          },
+          {
+            "debut": 208.32,
+            "fin": 208.52,
+            "texte": " je"
+          },
+          {
+            "debut": 208.52,
+            "fin": 209.4,
+            "texte": " récapitule,"
+          },
+          {
+            "debut": 209.52,
+            "fin": 209.58,
+            "texte": " on"
+          },
+          {
+            "debut": 209.58,
+            "fin": 209.88,
+            "texte": " part"
+          },
+          {
+            "debut": 209.88,
+            "fin": 210.16,
+            "texte": " sur"
+          },
+          {
+            "debut": 210.16,
+            "fin": 210.28,
+            "texte": " l"
+          },
+          {
+            "debut": 210.28,
+            "fin": 210.56,
+            "texte": "'option"
+          },
+          {
+            "debut": 210.56,
+            "fin": 210.7,
+            "texte": " là,"
+          },
+          {
+            "debut": 211.0,
+            "fin": 211.22,
+            "texte": " web,"
+          },
+          {
+            "debut": 211.4,
+            "fin": 211.8,
+            "texte": " caisse,"
+          },
+          {
+            "debut": 211.92,
+            "fin": 211.98,
+            "texte": " en"
+          },
+          {
+            "debut": 211.98,
+            "fin": 212.4,
+            "texte": " français"
+          },
+          {
+            "debut": 212.4,
+            "fin": 212.72,
+            "texte": " et"
+          },
+          {
+            "debut": 212.72,
+            "fin": 212.84,
+            "texte": " en"
+          },
+          {
+            "debut": 212.84,
+            "fin": 213.1,
+            "texte": " anglais."
+          }
+        ]
+      },
+      {
+        "debut": 213.1,
+        "fin": 214.38,
+        "texte": "Je vous envoie le devis demain.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 213.1,
+            "fin": 213.32,
+            "texte": " Je"
+          },
+          {
+            "debut": 213.32,
+            "fin": 213.46,
+            "texte": " vous"
+          },
+          {
+            "debut": 213.46,
+            "fin": 213.76,
+            "texte": " envoie"
+          },
+          {
+            "debut": 213.76,
+            "fin": 213.84,
+            "texte": " le"
+          },
+          {
+            "debut": 213.84,
+            "fin": 214.16,
+            "texte": " devis"
+          },
+          {
+            "debut": 214.16,
+            "fin": 214.38,
+            "texte": " demain."
+          }
+        ]
+      },
+      {
+        "debut": 214.66,
+        "fin": 217.8,
+        "texte": "Vous nous envoyez les photos et les textes vendredis prochain",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 214.66,
+            "fin": 214.76,
+            "texte": " Vous"
+          },
+          {
+            "debut": 214.76,
+            "fin": 214.92,
+            "texte": " nous"
+          },
+          {
+            "debut": 214.92,
+            "fin": 215.4,
+            "texte": " envoyez"
+          },
+          {
+            "debut": 215.4,
+            "fin": 215.52,
+            "texte": " les"
+          },
+          {
+            "debut": 215.52,
+            "fin": 215.88,
+            "texte": " photos"
+          },
+          {
+            "debut": 215.88,
+            "fin": 216.28,
+            "texte": " et"
+          },
+          {
+            "debut": 216.28,
+            "fin": 216.4,
+            "texte": " les"
+          },
+          {
+            "debut": 216.4,
+            "fin": 216.88,
+            "texte": " textes"
+          },
+          {
+            "debut": 216.88,
+            "fin": 217.34,
+            "texte": " vendredis"
+          },
+          {
+            "debut": 217.34,
+            "fin": 217.8,
+            "texte": " prochain"
+          }
+        ]
+      },
+      {
+        "debut": 217.8,
+        "fin": 220.1,
+        "texte": "et vous récupérez les accès de l'ancien st.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 217.8,
+            "fin": 218.02,
+            "texte": " et"
+          },
+          {
+            "debut": 218.02,
+            "fin": 218.16,
+            "texte": " vous"
+          },
+          {
+            "debut": 218.16,
+            "fin": 218.68,
+            "texte": " récupérez"
+          },
+          {
+            "debut": 218.68,
+            "fin": 218.84,
+            "texte": " les"
+          },
+          {
+            "debut": 218.84,
+            "fin": 219.26,
+            "texte": " accès"
+          },
+          {
+            "debut": 219.26,
+            "fin": 219.42,
+            "texte": " de"
+          },
+          {
+            "debut": 219.42,
+            "fin": 219.54,
+            "texte": " l"
+          },
+          {
+            "debut": 219.54,
+            "fin": 219.94,
+            "texte": "'ancien"
+          },
+          {
+            "debut": 219.94,
+            "fin": 220.1,
+            "texte": " st."
+          }
+        ]
+      },
+      {
+        "debut": 220.34,
+        "fin": 222.52,
+        "texte": "Tout qui présente la maquette jeudi 17.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 220.34,
+            "fin": 220.46,
+            "texte": " Tout"
+          },
+          {
+            "debut": 220.46,
+            "fin": 220.64,
+            "texte": " qui"
+          },
+          {
+            "debut": 220.64,
+            "fin": 221.1,
+            "texte": " présente"
+          },
+          {
+            "debut": 221.1,
+            "fin": 221.24,
+            "texte": " la"
+          },
+          {
+            "debut": 221.24,
+            "fin": 221.66,
+            "texte": " maquette"
+          },
+          {
+            "debut": 221.66,
+            "fin": 222.08,
+            "texte": " jeudi"
+          },
+          {
+            "debut": 222.08,
+            "fin": 222.52,
+            "texte": " 17."
+          }
+        ]
+      },
+      {
+        "debut": 223.04,
+        "fin": 225.46,
+        "texte": "Le nom de domaine et le mal des haches, on les reverra.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 223.04,
+            "fin": 223.1,
+            "texte": " Le"
+          },
+          {
+            "debut": 223.1,
+            "fin": 223.28,
+            "texte": " nom"
+          },
+          {
+            "debut": 223.28,
+            "fin": 223.42,
+            "texte": " de"
+          },
+          {
+            "debut": 223.42,
+            "fin": 223.88,
+            "texte": " domaine"
+          },
+          {
+            "debut": 223.88,
+            "fin": 224.02,
+            "texte": " et"
+          },
+          {
+            "debut": 224.02,
+            "fin": 224.14,
+            "texte": " le"
+          },
+          {
+            "debut": 224.14,
+            "fin": 224.28,
+            "texte": " mal"
+          },
+          {
+            "debut": 224.28,
+            "fin": 224.44,
+            "texte": " des"
+          },
+          {
+            "debut": 224.44,
+            "fin": 224.7,
+            "texte": " haches,"
+          },
+          {
+            "debut": 224.78,
+            "fin": 224.86,
+            "texte": " on"
+          },
+          {
+            "debut": 224.86,
+            "fin": 225.0,
+            "texte": " les"
+          },
+          {
+            "debut": 225.0,
+            "fin": 225.46,
+            "texte": " reverra."
+          }
+        ]
+      },
+      {
+        "debut": 225.86,
+        "fin": 228.18,
+        "texte": "C'est parfait, merci à vous deux.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 225.86,
+            "fin": 226.3,
+            "texte": " C"
+          },
+          {
+            "debut": 226.3,
+            "fin": 226.44,
+            "texte": "'est"
+          },
+          {
+            "debut": 226.44,
+            "fin": 226.84,
+            "texte": " parfait,"
+          },
+          {
+            "debut": 227.2,
+            "fin": 227.58,
+            "texte": " merci"
+          },
+          {
+            "debut": 227.58,
+            "fin": 227.8,
+            "texte": " à"
+          },
+          {
+            "debut": 227.8,
+            "fin": 227.94,
+            "texte": " vous"
+          },
+          {
+            "debut": 227.94,
+            "fin": 228.18,
+            "texte": " deux."
+          }
+        ]
+      }
+    ],
+    "noms_locuteurs": {
+      "Locuteur 1": "Nirina",
+      "Locuteur 2": "Julie",
+      "Locuteur 3": "Toky"
+    },
+    "origine_noms": {
+      "Locuteur 1": "validation",
+      "Locuteur 2": "validation",
+      "Locuteur 3": "validation"
+    },
+    "corrections": 0
+  },
+  "compte_rendu": {
+    "contexte": "Règlement de compte de la réunion du mardi 8 décembre 2026",
+    "points_discutes": [
+      "Le site actuel de Julie nécessite des mises à jour pour être en HTTPS, plus adapté aux smartphones et capable de vendre en ligne. Ils décident de passer à l'option a, un site Wood Press, avec un devis détaillé à signer dans les prochains jours.",
+      "Il est décidé de vendre en ligne avec les deux méthodes de paiement : carte bancaire et mobile monnaie. Le site sera en français et en anglais pour l'export.",
+      "Il est convenu de préparer une maquette de la page d'accueil pour la prochaine réunion.",
+      "Il est convenu de créer un compte Google Analytics pour suivre les statistiques de visite.",
+      "Il est convenu d'acheter le nom de domaine vanimazava.mg. Le nom de domaine sera pris par Nirina, qui le demandera à son neveu le jeudi 17 décembre.",
+      "Il est convenu de préparer une maquette de la page d'accueil pour la prochaine réunion en français et en anglais."
+    ],
+    "decisions": [
+      {
+        "description": "Passer à l'option a, un site Wood Press, avec un devis détaillé à signer dans les prochains jours.",
+        "extrait_source": "Donc, on part sur l'option a. Oui, on part sur l'option a. Avec six semaines, le site serait en ligne vers la fin janvier. Fin janvier, c'est bien. C'est juste avant les commandes de la Saint-Valentin."
+      },
+      {
+        "description": "Vendre en ligne avec les deux méthodes de paiement : carte bancaire et mobile monnaie. Le site sera en français et en anglais pour l'export.",
+        "extrait_source": "Pour le paiement en ligne, vous voulez la carte bancaire, le mobile monnaie ou les deux ? Julie : Les deux, la carte surtout pour l'étranger et le mobile monnaie pour les clients d'ici. Tokyo : Où commerce gère les deux ? Pas de problème. On active les deux, alors. Pour les langues, vous voulez le site en français seulement ? Julie : Français et anglais, c'est indispensable pour l'export. Le malgâche, j'aimerais bien aussi, mais je ne sais pas."
+      },
+      {
+        "description": "Préparer une maquette de la page d'accueil pour la prochaine réunion.",
+        "extrait_source": "Toi qui, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ? Tokyo : Oui, je la prépare pour la prochaine réunion en français et en anglais."
+      },
+      {
+        "description": "Créer un compte Google Analytics pour suivre les statistiques de visite.",
+        "extrait_source": "Tokyo : Pour le référencement, le SEO, il nous faudra de bons textes et de bonnes photos pour chaque produit. Julie : Oui, j'ai déjà créé un compte Google Analytics la semaine dernière."
+      },
+      {
+        "description": "Acheter le nom de domaine vanimazava.mg.",
+        "extrait_source": "Tokyo : Pour le nom de domaine, il faudra acheter le nom de domaine vanimazava.mg. Nirina : C'est vous qui le prenez, ou sinon ? Ça dépend des contrats, on regardera. Tokyo : C'est mon neveu qu'il avait fait. Nirina : Je lui demande. Je vous pose le jeudi 17 décembre. Jeudi 17, ça me va, le matin, plus tôt. Jeudi 17 au matin, c'est noté."
+      },
+      {
+        "description": "Préparer une maquette de la page d'accueil pour la prochaine réunion.",
+        "extrait_source": "Tokyo : Toi qui, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ? Tokyo : Oui, je la prépare pour la prochaine réunion en français et en anglais."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Julie peut envoyer les photos et les textes pour le devis détaillé.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Julie : Oui, j'ai déjà créé un compte Google Analytics la semaine dernière. Tokyo : Pour le référencement, le SEO, il nous faudra de bons textes et de bonnes photos pour chaque produit. Julie : Oui, j'ai déjà créé un compte Google Analytics la semaine dernière. Nirina : Julie, vous pouvez nous envoyer les photos des produits et les textes. Tokyo : Nirina, tu lui envoies le devis détaillé ? Nirina : Oui, je vous l'envoie demain pour signature."
+      },
+      {
+        "description": "Nirina peut envoyer le devis détaillé à Julie.",
+        "responsable": "Nirina",
+        "echeance": "2026-12-09",
+        "echeance_texte": "demain",
+        "extrait_source": "Tokyo : Nirina, tu lui envoies le devis détaillé ? Nirina : Oui, je vous l'envoie demain pour signature."
+      },
+      {
+        "description": "Tokyo peut préparer une maquette de la page d'accueil pour la prochaine réunion.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Tokyo : Toi qui, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ? Tokyo : Oui, je la prépare pour la prochaine réunion en français et en anglais."
+      }
+    ]
+  },
+  "origine_compte_rendu": "modele",
+  "modele_llm": "qwen2.5:3b",
+  "duree_synthese": 458.7652894000057,
+  "exemple": false,
+  "valide": false
+}

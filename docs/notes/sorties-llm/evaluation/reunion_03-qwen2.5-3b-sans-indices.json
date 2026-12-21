@@ -1,0 +1,78 @@
+{
+  "reunion": "reunion_03",
+  "modele": "qwen2.5:3b",
+  "indices": false,
+  "transcription": "dialogue du scénario",
+  "duree_s": 335.2,
+  "genere_le": "2026-12-17T23:51:36",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "La réunion a été consacrée à l'analyse des besoins de la clientèle, la présentation des options de devis, et la définition des prochaines étapes de développement du site web de la clientèle.",
+    "points_discutes": [
+      "La clientèle souhaite un site web en HTTPS, compatible avec les smartphones, et capable de vendre en ligne.",
+      "La clientèle vend déjà à l'étranger, principalement en France.",
+      "Les deux options de devis ont été présentées : un site WordPress avec WooCommerce (9 500 000 Ariary, 6 semaines) et un développement sur mesure (9 800 000 Ariary, 3 mois).",
+      "La clientèle a choisi l'option A.",
+      "Le site sera en français et en anglais, avec la possibilité d'ajouter le malgache plus tard.",
+      "La clientèle souhaite utiliser les deux méthodes de paiement : carte bancaire pour l'export et mobile money pour les clients locaux.",
+      "La clientèle a déjà un compte Google Analytics.",
+      "Le nom de domaine 'vanillemazava.mg' devra être acheté.",
+      "La clientèle a besoin des accès de l'ancien site pour récupérer les codes d'accès de l'hébergement.",
+      "Toky a été chargé de préparer une maquette de la page d'accueil pour la prochaine réunion."
+    ],
+    "decisions": [
+      {
+        "description": "Choix de l'option A (site WordPress avec WooCommerce) pour un coût de 9 500 000 Ariary et une livraison en 6 semaines.",
+        "extrait_source": "Nirina : Alors c'est parfait pour WordPress. Donc, on part sur l'option A ?"
+      },
+      {
+        "description": "Définition des langues du site : français et anglais.",
+        "extrait_source": "Nirina : Le site sera en français et en anglais, avec la possibilité d'ajouter le malgache plus tard."
+      },
+      {
+        "description": "Demande de photos et de textes pour le site.",
+        "extrait_source": "Julie : Je vous envoie les photos des produits et les textes vendredi prochain."
+      },
+      {
+        "description": "Demande de récupération des accès de l'ancien site.",
+        "extrait_source": "Julie : C'est mon neveu qui l'avait fait. Nirina : Julie, vous pouvez récupérer les accès de l'ancien site auprès de lui ?"
+      },
+      {
+        "description": "Demande de préparation d'une maquette de la page d'accueil pour la prochaine réunion.",
+        "extrait_source": "Toky : Je la prépare pour la prochaine réunion, en français et en anglais."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Présenter le devis détaillé à la signature.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Nirina : Je vous l'envoie demain, pour signature."
+      },
+      {
+        "description": "Envoyer les photos et les textes pour le site.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Julie : Je vous envoie les photos des produits et les textes vendredi prochain."
+      },
+      {
+        "description": "Récupérer les accès de l'ancien site.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Julie : C'est mon neveu qui l'avait fait. Nirina : Julie, vous pouvez récupérer les accès de l'ancien site auprès de lui ?"
+      },
+      {
+        "description": "Préparer une maquette de la page d'accueil pour la prochaine réunion.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Toky : Je la prépare pour la prochaine réunion, en français et en anglais."
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Séquence : transcrire et analyser une réunion</title>
+<style>
+  @font-face { font-family: "plex-sans"; src: url("../../../app/static/polices/IBMPlexSans-Regular.ttf"); }
+  @font-face { font-family: "plex-sans"; font-weight: 600; src: url("../../../app/static/polices/IBMPlexSans-SemiBold.ttf"); }
+  @font-face { font-family: "plex-serif"; src: url("../../../app/static/polices/IBMPlexSerif-Regular.ttf"); }
+  body { margin: 0; background: white; }
+  #schema { position: relative; width: 1500px; background: white; font-family: "plex-sans", sans-serif; color: #1B2330; }
+  .titre { position: absolute; left: 30px; top: 22px; font-family: "plex-serif", serif; font-size: 30px; }
+  svg text { font-family: "plex-sans", sans-serif; }
+  svg text.msg { paint-order: stroke; stroke: white; stroke-width: 6px; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<div id="schema">
+  <div class="titre">Séquence « Transcrire et analyser une réunion »</div>
+  <svg id="dessin" width="1500"></svg>
+</div>
+<script>
+const acteurs = ["Utilisateur", "Application (Streamlit)", "faster-whisper", "sherpa-onnx", "Ollama (qwen2.5:3b)"];
+// [de, vers, texte, réponse ?]  ; de === vers : action interne ; null : séparateur
+const messages = [
+  [0, 1, "1. Importer l'audio (titre, date, participants)"],
+  [1, 2, "2. Transcrire en français, horodatage des mots"],
+  [2, 1, "3. Segments horodatés", true],
+  [1, 1, "4. Libérer Whisper de la mémoire"],
+  [1, 3, "5. Tours de parole (nombre de participants s'il est connu)"],
+  [3, 1, "6. Locuteur de chaque instant", true],
+  [1, 1, "7. Attribuer un locuteur à chaque mot, enregistrer reunion.json"],
+  [1, 0, "8. Transcription avec locuteurs à nommer", true],
+  [0, 1, "9. Nommer les locuteurs, corriger, lancer la rédaction"],
+  [1, 1, "10. Repérer les phrases clés avec le lexique (indices)"],
+  [1, 4, "11. Consigne + transcription + indices + date + schéma JSON"],
+  [4, 1, "12. Compte rendu en JSON, validé par Pydantic", true],
+  [1, 1, "13. Compléter responsables et dates d'après les passages cités"],
+  [1, 0, "14. Compte rendu proposé, passages surlignés", true],
+];
+const NS = "http://www.w3.org/2000/svg", svg = document.getElementById("dessin");
+const x0 = 120, pas = (1500 - 2 * x0) / (acteurs.length - 1), haut = 90, ligne = 62;
+const h = haut + 70 + messages.length * ligne + 40;
+svg.setAttribute("height", h); document.getElementById("schema").style.height = h + "px";
+function el(nom, att, texte) { const e = document.createElementNS(NS, nom);
+  for (const k in att) e.setAttribute(k, att[k]); if (texte) e.textContent = texte; svg.appendChild(e); return e; }
+const defs = el("defs", {}); defs.innerHTML = '<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1B2330"/></marker>';
+acteurs.forEach((a, i) => {
+  const x = x0 + i * pas, w = Math.max(150, a.length * 9.5 + 30);
+  el("rect", {x: x - w / 2, y: haut, width: w, height: 44, rx: 8, fill: i === 0 ? "#FFF4C2" : "#EEF1F8", stroke: "#1B2330", "stroke-width": 1.5});
+  el("text", {x: x, y: haut + 28, "text-anchor": "middle", "font-size": 16, "font-weight": 600}, a);
+  el("line", {x1: x, y1: haut + 44, x2: x, y2: h - 20, stroke: "#8B95A3", "stroke-dasharray": "6 6", "stroke-width": 1.4});
+});
+messages.forEach(([de, vers, texte, reponse], k) => {
+  const y = haut + 44 + 40 + k * ligne, xa = x0 + de * pas, xb = x0 + vers * pas;
+  if (de === vers) {
+    el("path", {d: `M${xa},${y - 8} h46 v26 h-40`, fill: "none", stroke: "#1B2330", "stroke-width": 1.8, "marker-end": "url(#f)"});
+    el("text", {x: xa + 58, y: y + 8, "font-size": 15, fill: "#1B2330", class: "msg"}, texte);
+    return;
+  }
+  const dx = xb > xa ? -4 : 4;
+  el("line", {x1: xa, y1: y + 14, x2: xb + dx, y2: y + 14, stroke: "#1B2330", "stroke-width": 1.8,
+              "stroke-dasharray": reponse ? "7 5" : "", "marker-end": "url(#f)"});
+  el("text", {x: (xa + xb) / 2, y: y + 4, "text-anchor": "middle", "font-size": 15, fill: "#1B2330", class: "msg"}, texte);
+});
+</script>
+</body>
+</html>

@@ -17,7 +17,7 @@ from functools import lru_cache
 from importlib import resources
 from pathlib import Path
 
-from compte_rendu.schemas import Indice, Transcription
+from compte_rendu.schemas import CompteRendu, Indice, Transcription
 
 _APOSTROPHES = str.maketrans({"’": "'", "‘": "'", "ʼ": "'", "´": "'"})
 _ESPACES = re.compile(r"\s+")
@@ -162,3 +162,34 @@ def formater_indices(indices: list[Indice], lexique: dict[str, Categorie] | None
         etiquettes = ", ".join(lexique[cle].nom for cle in indice.reperes)
         lignes.append(f"[{indice.numero}] ({etiquettes}) {indice.phrase}")
     return "\n".join(lignes)
+
+
+_RENVOI = re.compile(r"\[(\d+)\]\s*(?:\([^)\n]*\)\s*)?")
+
+
+def resoudre_renvois(compte_rendu: CompteRendu, source: str | Transcription) -> CompteRendu:
+    """Remet le texte des phrases que le LLM cite par leur numéro dans les indices.
+
+    Les indices sont numérotés (« [44] (Tâche) Rado, tu peux… ») et le LLM recopie parfois le
+    numéro au lieu de la phrase : `extrait_source` vaut alors « [44] » ou « [44], [48] ». Le
+    numéro est celui de `decouper_phrases`, on retrouve donc la phrase exacte. Un numéro recopié
+    devant la phrase est seulement retiré.
+    """
+    phrases = [phrase for phrase, _ in decouper_phrases(source)]
+
+    def resoudre(extrait: str | None) -> str | None:
+        if not extrait or not _RENVOI.search(extrait):
+            return extrait
+        reste = _RENVOI.sub("", extrait)
+        if re.search(r"\w", reste):
+            return reste.strip()
+        cites = [phrases[int(n) - 1] for n in re.findall(r"\[(\d+)\]", extrait)
+                 if 1 <= int(n) <= len(phrases)]
+        return " ".join(cites) or extrait
+
+    return compte_rendu.model_copy(update={
+        "decisions": [d.model_copy(update={"extrait_source": resoudre(d.extrait_source)})
+                      for d in compte_rendu.decisions],
+        "taches": [t.model_copy(update={"extrait_source": resoudre(t.extrait_source)})
+                   for t in compte_rendu.taches],
+    })

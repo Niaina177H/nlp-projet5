@@ -1,0 +1,86 @@
+{
+  "reunion": "reelle_03",
+  "modele": "qwen2.5:3b",
+  "indices": false,
+  "transcription": "Whisper small",
+  "duree_s": 415.1,
+  "genere_le": "2026-12-18T23:43:39",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Discussion sur la structure et la programmation d'un festival de musique",
+    "points_discutes": [
+      "Proposition de faire trois jours de jazz et trois jours de rock",
+      "Discussion sur la programmation des concerts (matin, après-midi, soir)",
+      "Discussion sur la programmation des artistes (connus, moins connus)",
+      "Discussion sur la durée des concerts (2 heures maximum)",
+      "Discussion sur la programmation des pauses (jazz de lunch, concerts de jazz)",
+      "Discussion sur la programmation des horaires (14h-1h du matin)",
+      "Discussion sur la programmation des artistes (groupe connus, moins connus)",
+      "Discussion sur la programmation des pauses (entre concerts, entre artistes)",
+      "Discussion sur la programmation des jours (2 jours, 4 jours)",
+      "Discussion sur la programmation des horaires (matin, après-midi, soir)"
+    ],
+    "decisions": [
+      {
+        "description": "Proposition de faire trois jours de jazz et trois jours de rock",
+        "extrait_source": "Locuteur 1 : Après rien ne nous empêche sur le festival de faire les trois premiers jours un genre et trois autres un genre c'est par exemple si on fait un festival sur six jours."
+      },
+      {
+        "description": "Discussion sur la programmation des concerts (matin, après-midi, soir)",
+        "extrait_source": "Locuteur 1 : Non mais ça trois jours c'est encore à débattre etc. Parce que pour trois jours il faut combler. Parce qu'un concert ça dure combien de temps. Soit peut-être deux heures en max. Du coup on ferait peut-être deux jours deux jours."
+      },
+      {
+        "description": "Discussion sur la programmation des artistes (groupe connus, moins connus)",
+        "extrait_source": "Locuteur 3 : Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement."
+      },
+      {
+        "description": "Discussion sur la programmation des horaires (14h-1h du matin)",
+        "extrait_source": "Locuteur 1 : Non mais pareil il y a différents types de concerts. Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement."
+      },
+      {
+        "description": "Discussion sur la programmation des jours (2 jours, 4 jours)",
+        "extrait_source": "Locuteur 3 : Comme ça le mat... Il dort. On va faire très long. Non mais pareil il y a différents types de concerts. Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Inviter les artistes (Spring Off)",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Locuteur 4 : Moi je pense que c'est une bonne idée jazz rock du coup. On partait sur jazz rock. Du coup mais qui reste quand même du rock avec du coup ce que tu disais un style un peu grune je sais pas quoi. Parce que moi c'est ce que je connais le mieux en soi."
+      },
+      {
+        "description": "Programmer les concerts (matin, après-midi, soir)",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Locuteur 1 : Non mais ça trois jours c'est encore à débattre etc. Parce que pour trois jours il faut combler. Parce qu'un concert ça dure combien de temps. Soit peut-être deux heures en max. Du coup on ferait peut-être deux jours deux jours."
+      },
+      {
+        "description": "Programmer les artistes (groupe connus, moins connus)",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Locuteur 3 : Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement."
+      },
+      {
+        "description": "Programmer les horaires (14h-1h du matin)",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Locuteur 1 : Non mais pareil il y a différents types de concerts. Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement."
+      },
+      {
+        "description": "Programmer les jours (2 jours, 4 jours)",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Locuteur 3 : Comme ça le mat... Il dort. On va faire très long. Non mais pareil il y a différents types de concerts. Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement."
+      }
+    ]
+  }
+}

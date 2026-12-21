@@ -1,0 +1,84 @@
+{
+  "reunion": "reelle_03",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "Whisper small",
+  "duree_s": 358.3,
+  "genere_le": "2026-12-18T23:49:37",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Discussion sur la programmation d'un festival de musique",
+    "points_discutes": [
+      "La proposition de mettre le rock à la fin du festival pour éviter les problèmes",
+      "La nécessité de définir une tranche d'âge pour le festival",
+      "La proposition de faire un festival de jazz et rock sur deux jours",
+      "La nécessité de combler les trois jours de festival",
+      "La proposition de faire deux jours de festival",
+      "La nécessité de compter une pause entre les concerts",
+      "La proposition de faire des concerts le matin",
+      "La nécessité de respecter les horaires de travail des étudiants",
+      "La proposition de faire un festival plus court mais plus intense"
+    ],
+    "decisions": [
+      {
+        "description": "La décision de faire un festival de jazz et rock sur deux jours",
+        "extrait_source": "Il y avait surtout en fait des jeunes entre peut-être 15 et 25 ans en fait."
+      },
+      {
+        "description": "La décision de faire un festival de jazz et rock sur deux jours",
+        "extrait_source": "Parce qu'on peut on doit inviter six artistes."
+      },
+      {
+        "description": "La décision de faire un festival de jazz et rock sur deux jours",
+        "extrait_source": "Je pense que la meilleure plage horaire pour les concerts serait peut-être 14h peut-être 1h du matin."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Inviter un groupe de jazz",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Moi je pense que c'est une bonne idée jazz rock du coup."
+      },
+      {
+        "description": "Inviter un groupe de jazz",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "En effet on peut peut-être..."
+      },
+      {
+        "description": "Inviter un groupe de jazz",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "En effet on peut peut-être..."
+      },
+      {
+        "description": "Inviter un groupe de jazz",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "C'est peut-être pas le concert le matin je sais pas."
+      },
+      {
+        "description": "Inviter un groupe de jazz",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "C'est peut-être le plus propice."
+      },
+      {
+        "description": "Inviter un groupe de jazz",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Je pense que la meilleure plage horaire pour les concerts serait peut-être 14h peut-être 1h du matin."
+      }
+    ]
+  }
+}

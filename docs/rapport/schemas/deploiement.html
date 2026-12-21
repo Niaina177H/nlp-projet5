@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Déploiement</title>
+<style>
+  @font-face { font-family: "plex-sans"; src: url("../../../app/static/polices/IBMPlexSans-Regular.ttf"); }
+  @font-face { font-family: "plex-sans"; font-weight: 600; src: url("../../../app/static/polices/IBMPlexSans-SemiBold.ttf"); }
+  @font-face { font-family: "plex-serif"; src: url("../../../app/static/polices/IBMPlexSerif-Regular.ttf"); }
+  :root {
+    --encre: #1B2330; --gris: #5A6575; --gris-clair: #8B95A3; --filet: #D9DEE6;
+    --bleu: #2443A6; --jaune: #FFF4C2; --vert: #E3F7E7; --rose: #FBE3EA; --rose-texte: #7A1235;
+    --fond: #F6F7F9;
+  }
+  body { margin: 0; background: white; }
+  #schema { position: relative; width: 1600px; height: 900px; background: white;
+            font-family: "plex-sans", sans-serif; color: var(--encre); }
+  .titre { position: absolute; left: 30px; top: 22px; font-family: "plex-serif", serif;
+           font-size: 30px; }
+  .sous-titre { position: absolute; left: 30px; top: 66px; font-size: 16px; color: var(--gris); }
+  .zone { position: absolute; border: 1.5px dashed var(--gris-clair); border-radius: 14px; }
+  .zone-nom { position: absolute; top: -12px; left: 18px; background: white; padding: 0 8px;
+              font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--gris); }
+  .boite { position: absolute; box-sizing: border-box; border: 1.5px solid var(--filet);
+           border-radius: 10px; background: white; padding: 12px 14px; }
+  .boite.processus { border-top: 5px solid var(--bleu); }
+  .boite.humain { background: var(--jaune); border-color: #EBD98A; }
+  .boite.automate { background: var(--vert); border-color: #A9D9B3; }
+  .boite.donnees { background: var(--fond); }
+  .boite.dehors { background: var(--rose); border-color: #E8B4C4; }
+  .adresse { display: inline-block; margin: 2px 0 6px; padding: 1px 7px; border-radius: 5px;
+             background: #EEF1F8; color: var(--bleu); font-size: 13.5px; font-weight: 600;
+             font-family: "plex-sans", monospace; }
+  h3 { margin: 0 0 4px; font-size: 18px; font-weight: 600; }
+  p { margin: 0; font-size: 14px; line-height: 1.38; color: var(--gris); }
+  p b { color: var(--encre); font-weight: 600; }
+  .dehors h3 { color: var(--rose-texte); }
+  svg { position: absolute; left: 0; top: 0; }
+  .etiquette { font-size: 13px; fill: var(--gris); font-family: "plex-sans", sans-serif; }
+</style>
+</head>
+<body>
+<div id="schema">
+  <div class="titre">Déploiement</div>
+  <div class="sous-titre">Un seul poste Windows 10 (Intel i3 2 cœurs / 4 threads, 8 Go de RAM, sans GPU). Chaque service n'écoute que sur la boucle locale.</div>
+
+  <div class="zone" style="left:16px; top:112px; width:1240px; height:768px;"><span class="zone-nom">Poste local</span></div>
+
+  <!-- Colonne 1 : utilisateur -->
+  <div class="boite humain" style="left:40px; top:150px; width:250px; height:130px;">
+    <h3>Navigateur</h3>
+    <p>L'utilisateur importe l'audio, relit et valide le compte rendu, suit les tâches.</p>
+  </div>
+
+  <!-- Colonne 2 : Streamlit -->
+  <div class="boite processus" style="left:360px; top:150px; width:400px; height:300px;">
+    <h3>Application Streamlit</h3>
+    <span class="adresse">localhost:8501</span>
+    <p>Processus Python 3.13 qui charge les modules du paquet <b>compte_rendu</b> :</p>
+    <p style="margin-top:6px">• <b>faster-whisper</b> (transcription, small int8, 3 threads)<br>
+       • <b>sherpa-onnx</b> (diarisation)<br>
+       • lexique, complétion, export PDF / Markdown</p>
+    <p style="margin-top:6px">Whisper est libéré de la mémoire avant la diarisation et avant l'appel au LLM.</p>
+  </div>
+
+  <!-- Colonne 3 : services -->
+  <div class="boite processus" style="left:840px; top:150px; width:390px; height:150px;">
+    <h3>Ollama</h3>
+    <span class="adresse">localhost:11434</span>
+    <p>Modèle <b>qwen2.5:3b</b> (Q4_K_M, 1,9 Go), 3 threads, contexte de 8 192 jetons, un seul modèle chargé à la fois.</p>
+  </div>
+  <div class="boite automate" style="left:840px; top:360px; width:390px; height:160px;">
+    <h3>n8n</h3>
+    <span class="adresse">127.0.0.1:5678</span>
+    <p>Workflows « Enregistrement des tâches » (webhook) et « Rappel des échéances » (chaque jour à 8 h). Télémétrie coupée.</p>
+  </div>
+  <div class="boite processus" style="left:840px; top:580px; width:390px; height:140px;">
+    <h3>API locale (FastAPI, uvicorn)</h3>
+    <span class="adresse">127.0.0.1:8765</span>
+    <p>Seule à écrire dans la base pour n8n ; valide le JSON avec les modèles Pydantic.</p>
+  </div>
+
+  <!-- Données -->
+  <div class="boite donnees" style="left:360px; top:520px; width:400px; height:110px;">
+    <h3>Fichiers de la réunion</h3>
+    <p>data/sorties/&lt;id&gt;/ : copie de l'audio, <b>reunion.json</b> enregistré à chaque étape, exports.</p>
+  </div>
+  <div class="boite donnees" style="left:360px; top:680px; width:400px; height:170px;">
+    <h3>Base SQLite</h3>
+    <p>data/db/compte_rendu.sqlite : tables <b>reunions</b>, <b>taches</b>, <b>signalements</b>. Lue par la page Suivi (statut modifiable), écrite par l'API.</p>
+  </div>
+  <div class="boite donnees" style="left:40px; top:520px; width:250px; height:200px;">
+    <h3>Modèles sur D:</h3>
+    <p>Poids de Whisper, de la diarisation et d'Ollama, téléchargés une fois puis utilisés hors ligne.</p>
+  </div>
+
+  <!-- Dehors -->
+  <div class="boite dehors" style="left:1290px; top:330px; width:290px; height:220px;">
+    <h3>Internet</h3>
+    <p>Aucun audio, aucune transcription, aucun compte rendu n'en sort. Adresses non locales et modèles « -cloud » refusés par <b>config.py</b> ; pas d'envoi de courriel : le rappel est affiché dans la page Suivi.</p>
+  </div>
+
+  <svg width="1600" height="900" viewBox="0 0 1600 900">
+    <defs>
+      <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="#1B2330"/>
+      </marker>
+    </defs>
+    <g stroke="#1B2330" stroke-width="2" fill="none" marker-end="url(#fleche)">
+      <!-- navigateur -> streamlit -->
+      <line x1="292" y1="215" x2="356" y2="215"/>
+      <!-- streamlit -> ollama -->
+      <line x1="762" y1="225" x2="836" y2="225"/>
+      <!-- streamlit -> n8n -->
+      <line x1="762" y1="420" x2="836" y2="420"/>
+      <!-- n8n -> api -->
+      <line x1="1035" y1="522" x2="1035" y2="576"/>
+      <!-- api -> sqlite -->
+      <polyline points="1035,722 1035,765 764,765"/>
+      <!-- streamlit -> fichiers -->
+      <line x1="560" y1="452" x2="560" y2="516"/>
+      <!-- streamlit -> sqlite (page Suivi) -->
+      <polyline points="380,452 380,490 330,490 330,800 356,800"/>
+      <!-- modeles -> streamlit -->
+      <polyline points="165,518 165,400 356,400"/>
+    </g>
+    <g stroke="#A3214B" stroke-width="2" stroke-dasharray="7 6" fill="none">
+      <line x1="1232" y1="440" x2="1286" y2="440"/>
+    </g>
+    <text class="etiquette" x="772" y="214">HTTP</text>
+    <text class="etiquette" x="772" y="244">JSON</text>
+    <text class="etiquette" x="770" y="409">webhook</text>
+    <text class="etiquette" x="1045" y="555">HTTP</text>
+    <text class="etiquette" x="186" y="392">chargement</text>
+    <text class="etiquette" x="250" y="790">page Suivi</text>
+  </svg>
+</div>
+</body>
+</html>

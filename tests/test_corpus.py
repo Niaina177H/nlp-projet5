@@ -38,10 +38,15 @@ def test_au_moins_cinq_reunions():
 @pytest.mark.parametrize("dossier", FICTIVES + REELLES, ids=lambda d: d.name)
 def test_annotations(dossier):
     annotations = json.loads((dossier / "annotations.json").read_text(encoding="utf-8"))
+    if annotations["id"].endswith("_NN"):
+        pytest.skip("annotations.json pas encore rempli (copie de _modele)")
     assert annotations["id"] == dossier.name
-    jour = date.fromisoformat(annotations["date_reunion"])
+    reelle = dossier in REELLES
+    # Une réunion prise en ligne peut n'avoir ni date déductible ni prénom prononcé.
+    jour = date.fromisoformat(annotations["date_reunion"]) if annotations["date_reunion"] else None
     participants = {p["nom"] for p in annotations["participants"]}
-    assert participants
+    assert participants or reelle
+    assert jour or reelle
 
     cr = CompteRendu.model_validate(annotations["compte_rendu"])
     assert cr.contexte and cr.points_discutes and cr.decisions and cr.taches
@@ -60,5 +65,6 @@ def test_annotations(dossier):
             # Un responsable absent de la réunion doit au moins être nommé pendant celle-ci.
             assert tache.responsable in participants or tache.responsable in source
         if tache.echeance:
-            assert tache.echeance >= jour, f"{tache.description} : échéance avant la réunion"
+            assert jour is None or tache.echeance >= jour, (
+                f"{tache.description} : échéance avant la réunion")
             assert tache.echeance_texte, f"{tache.description} : échéance sans formulation"

@@ -1,0 +1,4191 @@
+{
+  "identifiant": "2026-12-10-comite-informatique-apres-la-panne-du-serveur-de",
+  "titre": "Comité informatique après la panne du serveur de fichiers",
+  "date_reunion": "2026-12-10",
+  "participants": [
+    "Voahangy",
+    "Mamy",
+    "Haingo"
+  ],
+  "fichier_audio": "audio.wav",
+  "transcription": {
+    "fichier_audio": "C:\\Users\\Niaina Mamihasina\\my folder\\self\\nlp-arato\\data\\sorties\\2026-12-10-comite-informatique-apres-la-panne-du-serveur-de\\audio.wav",
+    "modele": "small",
+    "langue": "fr",
+    "duree_audio": 248.188,
+    "duree_traitement": 251.7196566000057,
+    "duree_diarisation": 91.04875240000547,
+    "segments": [
+      {
+        "debut": 0.24,
+        "fin": 5.52,
+        "texte": "On peut commencer, merci d'être là. Ordre du jour, on revient sur la panne de Mardi,",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 0.24,
+            "fin": 0.74,
+            "texte": " On"
+          },
+          {
+            "debut": 0.74,
+            "fin": 1.04,
+            "texte": " peut"
+          },
+          {
+            "debut": 1.04,
+            "fin": 1.58,
+            "texte": " commencer,"
+          },
+          {
+            "debut": 1.9,
+            "fin": 2.14,
+            "texte": " merci"
+          },
+          {
+            "debut": 2.14,
+            "fin": 2.34,
+            "texte": " d"
+          },
+          {
+            "debut": 2.34,
+            "fin": 2.5,
+            "texte": "'être"
+          },
+          {
+            "debut": 2.5,
+            "fin": 2.92,
+            "texte": " là."
+          },
+          {
+            "debut": 3.18,
+            "fin": 3.46,
+            "texte": " Ordre"
+          },
+          {
+            "debut": 3.46,
+            "fin": 3.62,
+            "texte": " du"
+          },
+          {
+            "debut": 3.62,
+            "fin": 3.9,
+            "texte": " jour,"
+          },
+          {
+            "debut": 4.06,
+            "fin": 4.14,
+            "texte": " on"
+          },
+          {
+            "debut": 4.14,
+            "fin": 4.46,
+            "texte": " revient"
+          },
+          {
+            "debut": 4.46,
+            "fin": 4.68,
+            "texte": " sur"
+          },
+          {
+            "debut": 4.68,
+            "fin": 4.86,
+            "texte": " la"
+          },
+          {
+            "debut": 4.86,
+            "fin": 5.1,
+            "texte": " panne"
+          },
+          {
+            "debut": 5.1,
+            "fin": 5.2,
+            "texte": " de"
+          },
+          {
+            "debut": 5.2,
+            "fin": 5.52,
+            "texte": " Mardi,"
+          }
+        ]
+      },
+      {
+        "debut": 5.7,
+        "fin": 9.14,
+        "texte": "ensuite il est sauvegarde, puis la migration de la paix avec un go.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 5.7,
+            "fin": 6.02,
+            "texte": " ensuite"
+          },
+          {
+            "debut": 6.02,
+            "fin": 6.22,
+            "texte": " il"
+          },
+          {
+            "debut": 6.22,
+            "fin": 6.34,
+            "texte": " est"
+          },
+          {
+            "debut": 6.34,
+            "fin": 6.82,
+            "texte": " sauvegarde,"
+          },
+          {
+            "debut": 7.0,
+            "fin": 7.06,
+            "texte": " puis"
+          },
+          {
+            "debut": 7.06,
+            "fin": 7.22,
+            "texte": " la"
+          },
+          {
+            "debut": 7.22,
+            "fin": 7.7,
+            "texte": " migration"
+          },
+          {
+            "debut": 7.7,
+            "fin": 7.96,
+            "texte": " de"
+          },
+          {
+            "debut": 7.96,
+            "fin": 8.08,
+            "texte": " la"
+          },
+          {
+            "debut": 8.08,
+            "fin": 8.34,
+            "texte": " paix"
+          },
+          {
+            "debut": 8.34,
+            "fin": 8.64,
+            "texte": " avec"
+          },
+          {
+            "debut": 8.64,
+            "fin": 8.92,
+            "texte": " un"
+          },
+          {
+            "debut": 8.92,
+            "fin": 9.14,
+            "texte": " go."
+          }
+        ]
+      },
+      {
+        "debut": 9.5,
+        "fin": 12.72,
+        "texte": "Mémis, tu ne racontes ce qui s'est passé Mardi ?",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 9.5,
+            "fin": 9.94,
+            "texte": " Mémis,"
+          },
+          {
+            "debut": 10.04,
+            "fin": 10.12,
+            "texte": " tu"
+          },
+          {
+            "debut": 10.12,
+            "fin": 10.22,
+            "texte": " ne"
+          },
+          {
+            "debut": 10.22,
+            "fin": 10.7,
+            "texte": " racontes"
+          },
+          {
+            "debut": 10.7,
+            "fin": 10.82,
+            "texte": " ce"
+          },
+          {
+            "debut": 10.82,
+            "fin": 11.02,
+            "texte": " qui"
+          },
+          {
+            "debut": 11.02,
+            "fin": 11.24,
+            "texte": " s"
+          },
+          {
+            "debut": 11.24,
+            "fin": 11.3,
+            "texte": "'est"
+          },
+          {
+            "debut": 11.3,
+            "fin": 11.48,
+            "texte": " passé"
+          },
+          {
+            "debut": 11.48,
+            "fin": 12.02,
+            "texte": " Mardi"
+          },
+          {
+            "debut": 12.02,
+            "fin": 12.72,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 12.72,
+        "fin": 16.9,
+        "texte": "Uuuh, alors Mardi matin, vers 9h, le serveur de fichiers est tombé.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 12.72,
+            "fin": 13.08,
+            "texte": " Uuuh,"
+          },
+          {
+            "debut": 13.32,
+            "fin": 13.56,
+            "texte": " alors"
+          },
+          {
+            "debut": 13.56,
+            "fin": 13.98,
+            "texte": " Mardi"
+          },
+          {
+            "debut": 13.98,
+            "fin": 14.28,
+            "texte": " matin,"
+          },
+          {
+            "debut": 14.62,
+            "fin": 14.8,
+            "texte": " vers"
+          },
+          {
+            "debut": 14.8,
+            "fin": 15.2,
+            "texte": " 9h,"
+          },
+          {
+            "debut": 15.4,
+            "fin": 15.54,
+            "texte": " le"
+          },
+          {
+            "debut": 15.54,
+            "fin": 15.96,
+            "texte": " serveur"
+          },
+          {
+            "debut": 15.96,
+            "fin": 16.08,
+            "texte": " de"
+          },
+          {
+            "debut": 16.08,
+            "fin": 16.48,
+            "texte": " fichiers"
+          },
+          {
+            "debut": 16.48,
+            "fin": 16.6,
+            "texte": " est"
+          },
+          {
+            "debut": 16.6,
+            "fin": 16.9,
+            "texte": " tombé."
+          }
+        ]
+      },
+      {
+        "debut": 17.16,
+        "fin": 22.98,
+        "texte": "Le disque principal était plein, à 100%. Plus personne ne pouvait enregistrer ces documents.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 17.16,
+            "fin": 17.26,
+            "texte": " Le"
+          },
+          {
+            "debut": 17.26,
+            "fin": 17.64,
+            "texte": " disque"
+          },
+          {
+            "debut": 17.64,
+            "fin": 18.16,
+            "texte": " principal"
+          },
+          {
+            "debut": 18.16,
+            "fin": 18.84,
+            "texte": " était"
+          },
+          {
+            "debut": 18.84,
+            "fin": 19.22,
+            "texte": " plein,"
+          },
+          {
+            "debut": 19.4,
+            "fin": 19.48,
+            "texte": " à"
+          },
+          {
+            "debut": 19.48,
+            "fin": 20.2,
+            "texte": " 100%."
+          },
+          {
+            "debut": 20.2,
+            "fin": 20.52,
+            "texte": " Plus"
+          },
+          {
+            "debut": 20.52,
+            "fin": 20.94,
+            "texte": " personne"
+          },
+          {
+            "debut": 20.94,
+            "fin": 21.24,
+            "texte": " ne"
+          },
+          {
+            "debut": 21.24,
+            "fin": 21.54,
+            "texte": " pouvait"
+          },
+          {
+            "debut": 21.54,
+            "fin": 22.34,
+            "texte": " enregistrer"
+          },
+          {
+            "debut": 22.34,
+            "fin": 22.54,
+            "texte": " ces"
+          },
+          {
+            "debut": 22.54,
+            "fin": 22.98,
+            "texte": " documents."
+          }
+        ]
+      },
+      {
+        "debut": 23.44,
+        "fin": 28.76,
+        "texte": "Ça a duré jusqu'à 14h, donc 5h de coups purs et peu près 40 personnes touchées.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 23.44,
+            "fin": 23.62,
+            "texte": " Ça"
+          },
+          {
+            "debut": 23.62,
+            "fin": 23.7,
+            "texte": " a"
+          },
+          {
+            "debut": 23.7,
+            "fin": 23.94,
+            "texte": " duré"
+          },
+          {
+            "debut": 23.94,
+            "fin": 24.18,
+            "texte": " jusqu"
+          },
+          {
+            "debut": 24.18,
+            "fin": 24.38,
+            "texte": "'à"
+          },
+          {
+            "debut": 24.38,
+            "fin": 25.02,
+            "texte": " 14h,"
+          },
+          {
+            "debut": 25.24,
+            "fin": 25.54,
+            "texte": " donc"
+          },
+          {
+            "debut": 25.54,
+            "fin": 26.08,
+            "texte": " 5h"
+          },
+          {
+            "debut": 26.08,
+            "fin": 26.24,
+            "texte": " de"
+          },
+          {
+            "debut": 26.24,
+            "fin": 26.78,
+            "texte": " coups"
+          },
+          {
+            "debut": 26.78,
+            "fin": 26.78,
+            "texte": " purs"
+          },
+          {
+            "debut": 26.78,
+            "fin": 27.04,
+            "texte": " et"
+          },
+          {
+            "debut": 27.04,
+            "fin": 27.28,
+            "texte": " peu"
+          },
+          {
+            "debut": 27.28,
+            "fin": 27.46,
+            "texte": " près"
+          },
+          {
+            "debut": 27.46,
+            "fin": 27.74,
+            "texte": " 40"
+          },
+          {
+            "debut": 27.74,
+            "fin": 28.2,
+            "texte": " personnes"
+          },
+          {
+            "debut": 28.2,
+            "fin": 28.76,
+            "texte": " touchées."
+          }
+        ]
+      },
+      {
+        "debut": 29.48,
+        "fin": 33.66,
+        "texte": "Ah oui, chez nos oeurs H, on ne pouvait plus rien ouvrir. On a dû...",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 29.48,
+            "fin": 29.88,
+            "texte": " Ah"
+          },
+          {
+            "debut": 29.88,
+            "fin": 30.2,
+            "texte": " oui,"
+          },
+          {
+            "debut": 30.38,
+            "fin": 30.48,
+            "texte": " chez"
+          },
+          {
+            "debut": 30.48,
+            "fin": 30.62,
+            "texte": " nos"
+          },
+          {
+            "debut": 30.62,
+            "fin": 30.94,
+            "texte": " oeurs"
+          },
+          {
+            "debut": 30.94,
+            "fin": 31.36,
+            "texte": " H,"
+          },
+          {
+            "debut": 31.56,
+            "fin": 31.64,
+            "texte": " on"
+          },
+          {
+            "debut": 31.64,
+            "fin": 31.76,
+            "texte": " ne"
+          },
+          {
+            "debut": 31.76,
+            "fin": 31.88,
+            "texte": " pouvait"
+          },
+          {
+            "debut": 31.88,
+            "fin": 32.14,
+            "texte": " plus"
+          },
+          {
+            "debut": 32.14,
+            "fin": 32.38,
+            "texte": " rien"
+          },
+          {
+            "debut": 32.38,
+            "fin": 32.68,
+            "texte": " ouvrir."
+          },
+          {
+            "debut": 33.18,
+            "fin": 33.3,
+            "texte": " On"
+          },
+          {
+            "debut": 33.3,
+            "fin": 33.46,
+            "texte": " a"
+          },
+          {
+            "debut": 33.46,
+            "fin": 33.66,
+            "texte": " dû..."
+          }
+        ]
+      },
+      {
+        "debut": 34.3,
+        "fin": 35.12,
+        "texte": "Oui, je sais.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 34.3,
+            "fin": 34.6,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 34.76,
+            "fin": 34.84,
+            "texte": " je"
+          },
+          {
+            "debut": 34.84,
+            "fin": 35.12,
+            "texte": " sais."
+          }
+        ]
+      },
+      {
+        "debut": 35.44,
+        "fin": 39.96,
+        "texte": "Désolé pour ça. Et les utilisateurs, on les a prévenus comment ?",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 35.44,
+            "fin": 35.84,
+            "texte": " Désolé"
+          },
+          {
+            "debut": 35.84,
+            "fin": 36.16,
+            "texte": " pour"
+          },
+          {
+            "debut": 36.16,
+            "fin": 36.44,
+            "texte": " ça."
+          },
+          {
+            "debut": 36.64,
+            "fin": 36.7,
+            "texte": " Et"
+          },
+          {
+            "debut": 36.7,
+            "fin": 36.84,
+            "texte": " les"
+          },
+          {
+            "debut": 36.84,
+            "fin": 37.72,
+            "texte": " utilisateurs,"
+          },
+          {
+            "debut": 38.04,
+            "fin": 38.16,
+            "texte": " on"
+          },
+          {
+            "debut": 38.16,
+            "fin": 38.3,
+            "texte": " les"
+          },
+          {
+            "debut": 38.3,
+            "fin": 38.48,
+            "texte": " a"
+          },
+          {
+            "debut": 38.48,
+            "fin": 38.88,
+            "texte": " prévenus"
+          },
+          {
+            "debut": 38.88,
+            "fin": 39.18,
+            "texte": " comment"
+          },
+          {
+            "debut": 39.18,
+            "fin": 39.96,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 39.96,
+        "fin": 44.62,
+        "texte": "Par téléphone, un par un. Ça m'a pris presque une heure, pendant que j'ai essayé de réparer.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 39.96,
+            "fin": 40.12,
+            "texte": " Par"
+          },
+          {
+            "debut": 40.12,
+            "fin": 40.52,
+            "texte": " téléphone,"
+          },
+          {
+            "debut": 40.98,
+            "fin": 41.08,
+            "texte": " un"
+          },
+          {
+            "debut": 41.08,
+            "fin": 41.24,
+            "texte": " par"
+          },
+          {
+            "debut": 41.24,
+            "fin": 41.42,
+            "texte": " un."
+          },
+          {
+            "debut": 41.6,
+            "fin": 41.7,
+            "texte": " Ça"
+          },
+          {
+            "debut": 41.7,
+            "fin": 41.86,
+            "texte": " m"
+          },
+          {
+            "debut": 41.86,
+            "fin": 41.88,
+            "texte": "'a"
+          },
+          {
+            "debut": 41.88,
+            "fin": 42.04,
+            "texte": " pris"
+          },
+          {
+            "debut": 42.04,
+            "fin": 42.28,
+            "texte": " presque"
+          },
+          {
+            "debut": 42.28,
+            "fin": 42.66,
+            "texte": " une"
+          },
+          {
+            "debut": 42.66,
+            "fin": 42.92,
+            "texte": " heure,"
+          },
+          {
+            "debut": 43.12,
+            "fin": 43.28,
+            "texte": " pendant"
+          },
+          {
+            "debut": 43.28,
+            "fin": 43.5,
+            "texte": " que"
+          },
+          {
+            "debut": 43.5,
+            "fin": 43.64,
+            "texte": " j"
+          },
+          {
+            "debut": 43.64,
+            "fin": 43.7,
+            "texte": "'ai"
+          },
+          {
+            "debut": 43.7,
+            "fin": 44.02,
+            "texte": " essayé"
+          },
+          {
+            "debut": 44.02,
+            "fin": 44.16,
+            "texte": " de"
+          },
+          {
+            "debut": 44.16,
+            "fin": 44.62,
+            "texte": " réparer."
+          }
+        ]
+      },
+      {
+        "debut": 45.36,
+        "fin": 50.04,
+        "texte": "Et nous, on a dû envoyer les bulletins de paix par mail, un par un, depuis un autre poste.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 45.36,
+            "fin": 45.5,
+            "texte": " Et"
+          },
+          {
+            "debut": 45.5,
+            "fin": 45.66,
+            "texte": " nous,"
+          },
+          {
+            "debut": 45.76,
+            "fin": 45.9,
+            "texte": " on"
+          },
+          {
+            "debut": 45.9,
+            "fin": 46.06,
+            "texte": " a"
+          },
+          {
+            "debut": 46.06,
+            "fin": 46.18,
+            "texte": " dû"
+          },
+          {
+            "debut": 46.18,
+            "fin": 46.62,
+            "texte": " envoyer"
+          },
+          {
+            "debut": 46.62,
+            "fin": 46.78,
+            "texte": " les"
+          },
+          {
+            "debut": 46.78,
+            "fin": 47.18,
+            "texte": " bulletins"
+          },
+          {
+            "debut": 47.18,
+            "fin": 47.32,
+            "texte": " de"
+          },
+          {
+            "debut": 47.32,
+            "fin": 47.44,
+            "texte": " paix"
+          },
+          {
+            "debut": 47.44,
+            "fin": 47.66,
+            "texte": " par"
+          },
+          {
+            "debut": 47.66,
+            "fin": 47.98,
+            "texte": " mail,"
+          },
+          {
+            "debut": 48.2,
+            "fin": 48.32,
+            "texte": " un"
+          },
+          {
+            "debut": 48.32,
+            "fin": 48.58,
+            "texte": " par"
+          },
+          {
+            "debut": 48.58,
+            "fin": 48.8,
+            "texte": " un,"
+          },
+          {
+            "debut": 48.92,
+            "fin": 49.1,
+            "texte": " depuis"
+          },
+          {
+            "debut": 49.1,
+            "fin": 49.38,
+            "texte": " un"
+          },
+          {
+            "debut": 49.38,
+            "fin": 49.66,
+            "texte": " autre"
+          },
+          {
+            "debut": 49.66,
+            "fin": 50.04,
+            "texte": " poste."
+          }
+        ]
+      },
+      {
+        "debut": 51.0,
+        "fin": 54.4,
+        "texte": "D'accord. Mémis, c'était quoi, la cause ?",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 51.0,
+            "fin": 51.24,
+            "texte": " D"
+          },
+          {
+            "debut": 51.24,
+            "fin": 51.42,
+            "texte": "'accord."
+          },
+          {
+            "debut": 51.86,
+            "fin": 52.26,
+            "texte": " Mémis,"
+          },
+          {
+            "debut": 52.32,
+            "fin": 52.4,
+            "texte": " c"
+          },
+          {
+            "debut": 52.4,
+            "fin": 52.5,
+            "texte": "'était"
+          },
+          {
+            "debut": 52.5,
+            "fin": 52.84,
+            "texte": " quoi,"
+          },
+          {
+            "debut": 53.14,
+            "fin": 53.26,
+            "texte": " la"
+          },
+          {
+            "debut": 53.26,
+            "fin": 53.54,
+            "texte": " cause"
+          },
+          {
+            "debut": 53.54,
+            "fin": 54.4,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 54.4,
+        "fin": 55.0,
+        "texte": "Des vidéos.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 54.4,
+            "fin": 54.72,
+            "texte": " Des"
+          },
+          {
+            "debut": 54.72,
+            "fin": 55.0,
+            "texte": " vidéos."
+          }
+        ]
+      },
+      {
+        "debut": 55.4,
+        "fin": 59.48,
+        "texte": "Quelqu'un avait copié deux théraptés de vidéos de formation sur le partage commun.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 55.4,
+            "fin": 55.74,
+            "texte": " Quelqu"
+          },
+          {
+            "debut": 55.74,
+            "fin": 55.86,
+            "texte": "'un"
+          },
+          {
+            "debut": 55.86,
+            "fin": 56.12,
+            "texte": " avait"
+          },
+          {
+            "debut": 56.12,
+            "fin": 56.48,
+            "texte": " copié"
+          },
+          {
+            "debut": 56.48,
+            "fin": 56.64,
+            "texte": " deux"
+          },
+          {
+            "debut": 56.64,
+            "fin": 57.14,
+            "texte": " théraptés"
+          },
+          {
+            "debut": 57.14,
+            "fin": 57.3,
+            "texte": " de"
+          },
+          {
+            "debut": 57.3,
+            "fin": 57.64,
+            "texte": " vidéos"
+          },
+          {
+            "debut": 57.64,
+            "fin": 57.82,
+            "texte": " de"
+          },
+          {
+            "debut": 57.82,
+            "fin": 58.22,
+            "texte": " formation"
+          },
+          {
+            "debut": 58.22,
+            "fin": 58.62,
+            "texte": " sur"
+          },
+          {
+            "debut": 58.62,
+            "fin": 58.74,
+            "texte": " le"
+          },
+          {
+            "debut": 58.74,
+            "fin": 59.18,
+            "texte": " partage"
+          },
+          {
+            "debut": 59.18,
+            "fin": 59.48,
+            "texte": " commun."
+          }
+        ]
+      },
+      {
+        "debut": 59.92,
+        "fin": 63.46,
+        "texte": "Leur aide n'a pas supporté et un des disques était déjà fatigué.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 59.92,
+            "fin": 60.2,
+            "texte": " Leur"
+          },
+          {
+            "debut": 60.2,
+            "fin": 60.34,
+            "texte": " aide"
+          },
+          {
+            "debut": 60.34,
+            "fin": 60.52,
+            "texte": " n"
+          },
+          {
+            "debut": 60.52,
+            "fin": 60.54,
+            "texte": "'a"
+          },
+          {
+            "debut": 60.54,
+            "fin": 60.7,
+            "texte": " pas"
+          },
+          {
+            "debut": 60.7,
+            "fin": 61.28,
+            "texte": " supporté"
+          },
+          {
+            "debut": 61.28,
+            "fin": 61.52,
+            "texte": " et"
+          },
+          {
+            "debut": 61.52,
+            "fin": 61.64,
+            "texte": " un"
+          },
+          {
+            "debut": 61.64,
+            "fin": 61.76,
+            "texte": " des"
+          },
+          {
+            "debut": 61.76,
+            "fin": 62.14,
+            "texte": " disques"
+          },
+          {
+            "debut": 62.14,
+            "fin": 62.5,
+            "texte": " était"
+          },
+          {
+            "debut": 62.5,
+            "fin": 62.84,
+            "texte": " déjà"
+          },
+          {
+            "debut": 62.84,
+            "fin": 63.46,
+            "texte": " fatigué."
+          }
+        ]
+      },
+      {
+        "debut": 64.24,
+        "fin": 66.64,
+        "texte": "Et aujourd'hui, c'est réglé ?",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 64.24,
+            "fin": 64.48,
+            "texte": " Et"
+          },
+          {
+            "debut": 64.48,
+            "fin": 64.7,
+            "texte": " aujourd"
+          },
+          {
+            "debut": 64.7,
+            "fin": 65.06,
+            "texte": "'hui,"
+          },
+          {
+            "debut": 65.24,
+            "fin": 65.32,
+            "texte": " c"
+          },
+          {
+            "debut": 65.32,
+            "fin": 65.36,
+            "texte": "'est"
+          },
+          {
+            "debut": 65.36,
+            "fin": 65.88,
+            "texte": " réglé"
+          },
+          {
+            "debut": 65.88,
+            "fin": 66.64,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 66.64,
+        "fin": 71.18,
+        "texte": "Oui, j'ai déjà libéré de la place et remplacé le disque d'effectus mercredi.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 66.64,
+            "fin": 66.96,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 67.36,
+            "fin": 67.44,
+            "texte": " j"
+          },
+          {
+            "debut": 67.44,
+            "fin": 67.5,
+            "texte": "'ai"
+          },
+          {
+            "debut": 67.5,
+            "fin": 67.84,
+            "texte": " déjà"
+          },
+          {
+            "debut": 67.84,
+            "fin": 68.3,
+            "texte": " libéré"
+          },
+          {
+            "debut": 68.3,
+            "fin": 68.48,
+            "texte": " de"
+          },
+          {
+            "debut": 68.48,
+            "fin": 68.62,
+            "texte": " la"
+          },
+          {
+            "debut": 68.62,
+            "fin": 68.9,
+            "texte": " place"
+          },
+          {
+            "debut": 68.9,
+            "fin": 69.14,
+            "texte": " et"
+          },
+          {
+            "debut": 69.14,
+            "fin": 69.64,
+            "texte": " remplacé"
+          },
+          {
+            "debut": 69.64,
+            "fin": 69.76,
+            "texte": " le"
+          },
+          {
+            "debut": 69.76,
+            "fin": 70.08,
+            "texte": " disque"
+          },
+          {
+            "debut": 70.08,
+            "fin": 70.24,
+            "texte": " d"
+          },
+          {
+            "debut": 70.24,
+            "fin": 70.68,
+            "texte": "'effectus"
+          },
+          {
+            "debut": 70.68,
+            "fin": 71.18,
+            "texte": " mercredi."
+          }
+        ]
+      },
+      {
+        "debut": 71.38,
+        "fin": 72.94,
+        "texte": "Tout fonctionne normalement.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 71.38,
+            "fin": 71.46,
+            "texte": " Tout"
+          },
+          {
+            "debut": 71.46,
+            "fin": 72.12,
+            "texte": " fonctionne"
+          },
+          {
+            "debut": 72.12,
+            "fin": 72.94,
+            "texte": " normalement."
+          }
+        ]
+      },
+      {
+        "debut": 73.64,
+        "fin": 76.32,
+        "texte": "Bien, mais il ne faut pas que ça se reproduise.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 73.64,
+            "fin": 73.96,
+            "texte": " Bien,"
+          },
+          {
+            "debut": 74.24,
+            "fin": 74.38,
+            "texte": " mais"
+          },
+          {
+            "debut": 74.38,
+            "fin": 74.56,
+            "texte": " il"
+          },
+          {
+            "debut": 74.56,
+            "fin": 74.76,
+            "texte": " ne"
+          },
+          {
+            "debut": 74.76,
+            "fin": 74.96,
+            "texte": " faut"
+          },
+          {
+            "debut": 74.96,
+            "fin": 75.18,
+            "texte": " pas"
+          },
+          {
+            "debut": 75.18,
+            "fin": 75.34,
+            "texte": " que"
+          },
+          {
+            "debut": 75.34,
+            "fin": 75.52,
+            "texte": " ça"
+          },
+          {
+            "debut": 75.52,
+            "fin": 75.72,
+            "texte": " se"
+          },
+          {
+            "debut": 75.72,
+            "fin": 76.32,
+            "texte": " reproduise."
+          }
+        ]
+      },
+      {
+        "debut": 76.54,
+        "fin": 79.72,
+        "texte": "Je veux qu'on soit prévenu avant que le disque soit plus un.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 76.54,
+            "fin": 76.68,
+            "texte": " Je"
+          },
+          {
+            "debut": 76.68,
+            "fin": 76.84,
+            "texte": " veux"
+          },
+          {
+            "debut": 76.84,
+            "fin": 77.04,
+            "texte": " qu"
+          },
+          {
+            "debut": 77.04,
+            "fin": 77.08,
+            "texte": "'on"
+          },
+          {
+            "debut": 77.08,
+            "fin": 77.36,
+            "texte": " soit"
+          },
+          {
+            "debut": 77.36,
+            "fin": 77.96,
+            "texte": " prévenu"
+          },
+          {
+            "debut": 77.96,
+            "fin": 78.3,
+            "texte": " avant"
+          },
+          {
+            "debut": 78.3,
+            "fin": 78.6,
+            "texte": " que"
+          },
+          {
+            "debut": 78.6,
+            "fin": 78.74,
+            "texte": " le"
+          },
+          {
+            "debut": 78.74,
+            "fin": 79.1,
+            "texte": " disque"
+          },
+          {
+            "debut": 79.1,
+            "fin": 79.36,
+            "texte": " soit"
+          },
+          {
+            "debut": 79.36,
+            "fin": 79.6,
+            "texte": " plus"
+          },
+          {
+            "debut": 79.6,
+            "fin": 79.72,
+            "texte": " un."
+          }
+        ]
+      },
+      {
+        "debut": 79.72,
+        "fin": 85.06,
+        "texte": "On met en place une alerte dès que le disque dépasse 80%. C'est décidé.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 79.72,
+            "fin": 79.98,
+            "texte": " On"
+          },
+          {
+            "debut": 79.98,
+            "fin": 80.16,
+            "texte": " met"
+          },
+          {
+            "debut": 80.16,
+            "fin": 80.46,
+            "texte": " en"
+          },
+          {
+            "debut": 80.46,
+            "fin": 80.78,
+            "texte": " place"
+          },
+          {
+            "debut": 80.78,
+            "fin": 81.18,
+            "texte": " une"
+          },
+          {
+            "debut": 81.18,
+            "fin": 81.66,
+            "texte": " alerte"
+          },
+          {
+            "debut": 81.66,
+            "fin": 81.84,
+            "texte": " dès"
+          },
+          {
+            "debut": 81.84,
+            "fin": 81.98,
+            "texte": " que"
+          },
+          {
+            "debut": 81.98,
+            "fin": 82.12,
+            "texte": " le"
+          },
+          {
+            "debut": 82.12,
+            "fin": 82.56,
+            "texte": " disque"
+          },
+          {
+            "debut": 82.56,
+            "fin": 83.04,
+            "texte": " dépasse"
+          },
+          {
+            "debut": 83.04,
+            "fin": 84.28,
+            "texte": " 80%."
+          },
+          {
+            "debut": 84.28,
+            "fin": 84.52,
+            "texte": " C"
+          },
+          {
+            "debut": 84.52,
+            "fin": 84.58,
+            "texte": "'est"
+          },
+          {
+            "debut": 84.58,
+            "fin": 85.06,
+            "texte": " décidé."
+          }
+        ]
+      },
+      {
+        "debut": 87.22,
+        "fin": 90.48,
+        "texte": "Mémis, tu configures l'alerte pour demain matin ?",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 87.22,
+            "fin": 87.7,
+            "texte": " Mémis,"
+          },
+          {
+            "debut": 87.86,
+            "fin": 87.94,
+            "texte": " tu"
+          },
+          {
+            "debut": 87.94,
+            "fin": 88.5,
+            "texte": " configures"
+          },
+          {
+            "debut": 88.5,
+            "fin": 88.66,
+            "texte": " l"
+          },
+          {
+            "debut": 88.66,
+            "fin": 88.96,
+            "texte": "'alerte"
+          },
+          {
+            "debut": 88.96,
+            "fin": 89.22,
+            "texte": " pour"
+          },
+          {
+            "debut": 89.22,
+            "fin": 89.4,
+            "texte": " demain"
+          },
+          {
+            "debut": 89.4,
+            "fin": 89.76,
+            "texte": " matin"
+          },
+          {
+            "debut": 89.76,
+            "fin": 90.48,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 90.48,
+        "fin": 92.54,
+        "texte": "Oui, demain matin, c'est faisable.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 90.48,
+            "fin": 90.76,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 91.12,
+            "fin": 91.26,
+            "texte": " demain"
+          },
+          {
+            "debut": 91.26,
+            "fin": 91.68,
+            "texte": " matin,"
+          },
+          {
+            "debut": 91.94,
+            "fin": 92.0,
+            "texte": " c"
+          },
+          {
+            "debut": 92.0,
+            "fin": 92.06,
+            "texte": "'est"
+          },
+          {
+            "debut": 92.06,
+            "fin": 92.54,
+            "texte": " faisable."
+          }
+        ]
+      },
+      {
+        "debut": 92.88,
+        "fin": 94.94,
+        "texte": "Euh, sinon, j'avais une proposition.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 92.88,
+            "fin": 93.02,
+            "texte": " Euh,"
+          },
+          {
+            "debut": 93.32,
+            "fin": 93.64,
+            "texte": " sinon,"
+          },
+          {
+            "debut": 94.08,
+            "fin": 94.2,
+            "texte": " j"
+          },
+          {
+            "debut": 94.2,
+            "fin": 94.32,
+            "texte": "'avais"
+          },
+          {
+            "debut": 94.32,
+            "fin": 94.48,
+            "texte": " une"
+          },
+          {
+            "debut": 94.48,
+            "fin": 94.94,
+            "texte": " proposition."
+          }
+        ]
+      },
+      {
+        "debut": 95.54,
+        "fin": 98.28,
+        "texte": "On pourrait tout passer sur Google Drive, dans le cloud.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 95.54,
+            "fin": 95.62,
+            "texte": " On"
+          },
+          {
+            "debut": 95.62,
+            "fin": 95.96,
+            "texte": " pourrait"
+          },
+          {
+            "debut": 95.96,
+            "fin": 96.12,
+            "texte": " tout"
+          },
+          {
+            "debut": 96.12,
+            "fin": 96.38,
+            "texte": " passer"
+          },
+          {
+            "debut": 96.38,
+            "fin": 96.7,
+            "texte": " sur"
+          },
+          {
+            "debut": 96.7,
+            "fin": 96.88,
+            "texte": " Google"
+          },
+          {
+            "debut": 96.88,
+            "fin": 97.44,
+            "texte": " Drive,"
+          },
+          {
+            "debut": 97.72,
+            "fin": 97.9,
+            "texte": " dans"
+          },
+          {
+            "debut": 97.9,
+            "fin": 98.02,
+            "texte": " le"
+          },
+          {
+            "debut": 98.02,
+            "fin": 98.28,
+            "texte": " cloud."
+          }
+        ]
+      },
+      {
+        "debut": 98.52,
+        "fin": 99.88,
+        "texte": "Plus de problèmes de disques.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 98.52,
+            "fin": 98.68,
+            "texte": " Plus"
+          },
+          {
+            "debut": 98.68,
+            "fin": 98.88,
+            "texte": " de"
+          },
+          {
+            "debut": 98.88,
+            "fin": 99.24,
+            "texte": " problèmes"
+          },
+          {
+            "debut": 99.24,
+            "fin": 99.46,
+            "texte": " de"
+          },
+          {
+            "debut": 99.46,
+            "fin": 99.88,
+            "texte": " disques."
+          }
+        ]
+      },
+      {
+        "debut": 100.58,
+        "fin": 104.44,
+        "texte": "Leur, les données RH et la paix ne sortent pas de nos serveurs.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 100.58,
+            "fin": 100.94,
+            "texte": " Leur,"
+          },
+          {
+            "debut": 101.06,
+            "fin": 101.22,
+            "texte": " les"
+          },
+          {
+            "debut": 101.22,
+            "fin": 101.46,
+            "texte": " données"
+          },
+          {
+            "debut": 101.46,
+            "fin": 102.14,
+            "texte": " RH"
+          },
+          {
+            "debut": 102.14,
+            "fin": 102.56,
+            "texte": " et"
+          },
+          {
+            "debut": 102.56,
+            "fin": 102.72,
+            "texte": " la"
+          },
+          {
+            "debut": 102.72,
+            "fin": 102.94,
+            "texte": " paix"
+          },
+          {
+            "debut": 102.94,
+            "fin": 103.08,
+            "texte": " ne"
+          },
+          {
+            "debut": 103.08,
+            "fin": 103.44,
+            "texte": " sortent"
+          },
+          {
+            "debut": 103.44,
+            "fin": 103.64,
+            "texte": " pas"
+          },
+          {
+            "debut": 103.64,
+            "fin": 103.76,
+            "texte": " de"
+          },
+          {
+            "debut": 103.76,
+            "fin": 103.88,
+            "texte": " nos"
+          },
+          {
+            "debut": 103.88,
+            "fin": 104.44,
+            "texte": " serveurs."
+          }
+        ]
+      },
+      {
+        "debut": 104.72,
+        "fin": 105.68,
+        "texte": "C'est l'ordre de question.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 104.72,
+            "fin": 104.92,
+            "texte": " C"
+          },
+          {
+            "debut": 104.92,
+            "fin": 104.94,
+            "texte": "'est"
+          },
+          {
+            "debut": 104.94,
+            "fin": 105.1,
+            "texte": " l"
+          },
+          {
+            "debut": 105.1,
+            "fin": 105.16,
+            "texte": "'ordre"
+          },
+          {
+            "debut": 105.16,
+            "fin": 105.36,
+            "texte": " de"
+          },
+          {
+            "debut": 105.36,
+            "fin": 105.68,
+            "texte": " question."
+          }
+        ]
+      },
+      {
+        "debut": 106.42,
+        "fin": 108.52,
+        "texte": "Oui, pour nous, ce n'est pas possible.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 106.42,
+            "fin": 106.9,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 107.12,
+            "fin": 107.2,
+            "texte": " pour"
+          },
+          {
+            "debut": 107.2,
+            "fin": 107.42,
+            "texte": " nous,"
+          },
+          {
+            "debut": 107.66,
+            "fin": 107.78,
+            "texte": " ce"
+          },
+          {
+            "debut": 107.78,
+            "fin": 107.88,
+            "texte": " n"
+          },
+          {
+            "debut": 107.88,
+            "fin": 107.92,
+            "texte": "'est"
+          },
+          {
+            "debut": 107.92,
+            "fin": 108.04,
+            "texte": " pas"
+          },
+          {
+            "debut": 108.04,
+            "fin": 108.52,
+            "texte": " possible."
+          }
+        ]
+      },
+      {
+        "debut": 108.52,
+        "fin": 111.04,
+        "texte": "Il y a les salaires, les dossiers médicaux.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 108.52,
+            "fin": 109.04,
+            "texte": " Il"
+          },
+          {
+            "debut": 109.04,
+            "fin": 109.18,
+            "texte": " y"
+          },
+          {
+            "debut": 109.18,
+            "fin": 109.22,
+            "texte": " a"
+          },
+          {
+            "debut": 109.22,
+            "fin": 109.34,
+            "texte": " les"
+          },
+          {
+            "debut": 109.34,
+            "fin": 109.8,
+            "texte": " salaires,"
+          },
+          {
+            "debut": 110.08,
+            "fin": 110.16,
+            "texte": " les"
+          },
+          {
+            "debut": 110.16,
+            "fin": 110.46,
+            "texte": " dossiers"
+          },
+          {
+            "debut": 110.46,
+            "fin": 111.04,
+            "texte": " médicaux."
+          }
+        ]
+      },
+      {
+        "debut": 111.66,
+        "fin": 113.52,
+        "texte": "Ok, ok, c'était une idée.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 111.66,
+            "fin": 112.0,
+            "texte": " Ok,"
+          },
+          {
+            "debut": 112.22,
+            "fin": 112.46,
+            "texte": " ok,"
+          },
+          {
+            "debut": 112.8,
+            "fin": 112.88,
+            "texte": " c"
+          },
+          {
+            "debut": 112.88,
+            "fin": 113.02,
+            "texte": "'était"
+          },
+          {
+            "debut": 113.02,
+            "fin": 113.32,
+            "texte": " une"
+          },
+          {
+            "debut": 113.32,
+            "fin": 113.52,
+            "texte": " idée."
+          }
+        ]
+      },
+      {
+        "debut": 114.5,
+        "fin": 116.4,
+        "texte": "Deuxième point, les sauviardes.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 114.5,
+            "fin": 114.94,
+            "texte": " Deuxième"
+          },
+          {
+            "debut": 114.94,
+            "fin": 115.36,
+            "texte": " point,"
+          },
+          {
+            "debut": 115.66,
+            "fin": 115.68,
+            "texte": " les"
+          },
+          {
+            "debut": 115.68,
+            "fin": 116.4,
+            "texte": " sauviardes."
+          }
+        ]
+      },
+      {
+        "debut": 116.68,
+        "fin": 120.54,
+        "texte": "Mémis, la dernière fois qu'on a testé une restauration, c'était grand.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 116.68,
+            "fin": 117.06,
+            "texte": " Mémis,"
+          },
+          {
+            "debut": 117.3,
+            "fin": 117.36,
+            "texte": " la"
+          },
+          {
+            "debut": 117.36,
+            "fin": 117.68,
+            "texte": " dernière"
+          },
+          {
+            "debut": 117.68,
+            "fin": 118.06,
+            "texte": " fois"
+          },
+          {
+            "debut": 118.06,
+            "fin": 118.22,
+            "texte": " qu"
+          },
+          {
+            "debut": 118.22,
+            "fin": 118.26,
+            "texte": "'on"
+          },
+          {
+            "debut": 118.26,
+            "fin": 118.4,
+            "texte": " a"
+          },
+          {
+            "debut": 118.4,
+            "fin": 118.78,
+            "texte": " testé"
+          },
+          {
+            "debut": 118.78,
+            "fin": 119.02,
+            "texte": " une"
+          },
+          {
+            "debut": 119.02,
+            "fin": 119.84,
+            "texte": " restauration,"
+          },
+          {
+            "debut": 119.94,
+            "fin": 120.12,
+            "texte": " c"
+          },
+          {
+            "debut": 120.12,
+            "fin": 120.22,
+            "texte": "'était"
+          },
+          {
+            "debut": 120.22,
+            "fin": 120.54,
+            "texte": " grand."
+          }
+        ]
+      },
+      {
+        "debut": 121.48,
+        "fin": 122.86,
+        "texte": "Honnêtement, il y a six mois.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 121.48,
+            "fin": 121.96,
+            "texte": " Honnêtement,"
+          },
+          {
+            "debut": 122.26,
+            "fin": 122.3,
+            "texte": " il"
+          },
+          {
+            "debut": 122.3,
+            "fin": 122.44,
+            "texte": " y"
+          },
+          {
+            "debut": 122.44,
+            "fin": 122.52,
+            "texte": " a"
+          },
+          {
+            "debut": 122.52,
+            "fin": 122.7,
+            "texte": " six"
+          },
+          {
+            "debut": 122.7,
+            "fin": 122.86,
+            "texte": " mois."
+          }
+        ]
+      },
+      {
+        "debut": 123.24,
+        "fin": 125.02,
+        "texte": "Les sauviardes tournent toutes les nuits,",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 123.24,
+            "fin": 123.34,
+            "texte": " Les"
+          },
+          {
+            "debut": 123.34,
+            "fin": 123.96,
+            "texte": " sauviardes"
+          },
+          {
+            "debut": 123.96,
+            "fin": 124.28,
+            "texte": " tournent"
+          },
+          {
+            "debut": 124.28,
+            "fin": 124.52,
+            "texte": " toutes"
+          },
+          {
+            "debut": 124.52,
+            "fin": 124.74,
+            "texte": " les"
+          },
+          {
+            "debut": 124.74,
+            "fin": 125.02,
+            "texte": " nuits,"
+          }
+        ]
+      },
+      {
+        "debut": 125.26,
+        "fin": 127.44,
+        "texte": "mais on ne vérifie pas qu'on peut vraiment les restaurer.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 125.26,
+            "fin": 125.36,
+            "texte": " mais"
+          },
+          {
+            "debut": 125.36,
+            "fin": 125.48,
+            "texte": " on"
+          },
+          {
+            "debut": 125.48,
+            "fin": 125.6,
+            "texte": " ne"
+          },
+          {
+            "debut": 125.6,
+            "fin": 125.92,
+            "texte": " vérifie"
+          },
+          {
+            "debut": 125.92,
+            "fin": 126.18,
+            "texte": " pas"
+          },
+          {
+            "debut": 126.18,
+            "fin": 126.3,
+            "texte": " qu"
+          },
+          {
+            "debut": 126.3,
+            "fin": 126.34,
+            "texte": "'on"
+          },
+          {
+            "debut": 126.34,
+            "fin": 126.48,
+            "texte": " peut"
+          },
+          {
+            "debut": 126.48,
+            "fin": 126.76,
+            "texte": " vraiment"
+          },
+          {
+            "debut": 126.76,
+            "fin": 126.94,
+            "texte": " les"
+          },
+          {
+            "debut": 126.94,
+            "fin": 127.44,
+            "texte": " restaurer."
+          }
+        ]
+      },
+      {
+        "debut": 128.06,
+        "fin": 129.32,
+        "texte": "Ça, ça m'inquiète.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 128.06,
+            "fin": 128.42,
+            "texte": " Ça,"
+          },
+          {
+            "debut": 128.64,
+            "fin": 128.74,
+            "texte": " ça"
+          },
+          {
+            "debut": 128.74,
+            "fin": 128.84,
+            "texte": " m"
+          },
+          {
+            "debut": 128.84,
+            "fin": 129.32,
+            "texte": "'inquiète."
+          }
+        ]
+      },
+      {
+        "debut": 129.54,
+        "fin": 133.38,
+        "texte": "Il faut faire un test de restauration complète ici la fin du mois.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 129.54,
+            "fin": 129.66,
+            "texte": " Il"
+          },
+          {
+            "debut": 129.66,
+            "fin": 129.88,
+            "texte": " faut"
+          },
+          {
+            "debut": 129.88,
+            "fin": 130.12,
+            "texte": " faire"
+          },
+          {
+            "debut": 130.12,
+            "fin": 130.48,
+            "texte": " un"
+          },
+          {
+            "debut": 130.48,
+            "fin": 130.78,
+            "texte": " test"
+          },
+          {
+            "debut": 130.78,
+            "fin": 131.06,
+            "texte": " de"
+          },
+          {
+            "debut": 131.06,
+            "fin": 131.86,
+            "texte": " restauration"
+          },
+          {
+            "debut": 131.86,
+            "fin": 132.4,
+            "texte": " complète"
+          },
+          {
+            "debut": 132.4,
+            "fin": 132.7,
+            "texte": " ici"
+          },
+          {
+            "debut": 132.7,
+            "fin": 132.86,
+            "texte": " la"
+          },
+          {
+            "debut": 132.86,
+            "fin": 133.0,
+            "texte": " fin"
+          },
+          {
+            "debut": 133.0,
+            "fin": 133.18,
+            "texte": " du"
+          },
+          {
+            "debut": 133.18,
+            "fin": 133.38,
+            "texte": " mois."
+          }
+        ]
+      },
+      {
+        "debut": 133.66,
+        "fin": 134.46,
+        "texte": "Je m'en occupe.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 133.66,
+            "fin": 133.76,
+            "texte": " Je"
+          },
+          {
+            "debut": 133.76,
+            "fin": 133.86,
+            "texte": " m"
+          },
+          {
+            "debut": 133.86,
+            "fin": 133.92,
+            "texte": "'en"
+          },
+          {
+            "debut": 133.92,
+            "fin": 134.46,
+            "texte": " occupe."
+          }
+        ]
+      },
+      {
+        "debut": 135.12,
+        "fin": 136.8,
+        "texte": "Je peux t'aider si tu veux.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 135.12,
+            "fin": 135.42,
+            "texte": " Je"
+          },
+          {
+            "debut": 135.42,
+            "fin": 135.64,
+            "texte": " peux"
+          },
+          {
+            "debut": 135.64,
+            "fin": 135.84,
+            "texte": " t"
+          },
+          {
+            "debut": 135.84,
+            "fin": 136.0,
+            "texte": "'aider"
+          },
+          {
+            "debut": 136.0,
+            "fin": 136.36,
+            "texte": " si"
+          },
+          {
+            "debut": 136.36,
+            "fin": 136.58,
+            "texte": " tu"
+          },
+          {
+            "debut": 136.58,
+            "fin": 136.8,
+            "texte": " veux."
+          }
+        ]
+      },
+      {
+        "debut": 137.44,
+        "fin": 138.04,
+        "texte": "Merci.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 137.44,
+            "fin": 138.04,
+            "texte": " Merci."
+          }
+        ]
+      },
+      {
+        "debut": 138.38,
+        "fin": 141.98,
+        "texte": "Et il faudrait aussi rédiger une procédure en cas de panne",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 138.38,
+            "fin": 138.46,
+            "texte": " Et"
+          },
+          {
+            "debut": 138.46,
+            "fin": 138.62,
+            "texte": " il"
+          },
+          {
+            "debut": 138.62,
+            "fin": 139.14,
+            "texte": " faudrait"
+          },
+          {
+            "debut": 139.14,
+            "fin": 139.62,
+            "texte": " aussi"
+          },
+          {
+            "debut": 139.62,
+            "fin": 140.16,
+            "texte": " rédiger"
+          },
+          {
+            "debut": 140.16,
+            "fin": 140.48,
+            "texte": " une"
+          },
+          {
+            "debut": 140.48,
+            "fin": 141.04,
+            "texte": " procédure"
+          },
+          {
+            "debut": 141.04,
+            "fin": 141.22,
+            "texte": " en"
+          },
+          {
+            "debut": 141.22,
+            "fin": 141.42,
+            "texte": " cas"
+          },
+          {
+            "debut": 141.42,
+            "fin": 141.58,
+            "texte": " de"
+          },
+          {
+            "debut": 141.58,
+            "fin": 141.98,
+            "texte": " panne"
+          }
+        ]
+      },
+      {
+        "debut": 141.98,
+        "fin": 144.12,
+        "texte": "pour peu d'où le monde sache qui est appelé.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 141.98,
+            "fin": 142.12,
+            "texte": " pour"
+          },
+          {
+            "debut": 142.12,
+            "fin": 142.36,
+            "texte": " peu"
+          },
+          {
+            "debut": 142.36,
+            "fin": 142.46,
+            "texte": " d"
+          },
+          {
+            "debut": 142.46,
+            "fin": 142.46,
+            "texte": "'où"
+          },
+          {
+            "debut": 142.46,
+            "fin": 142.62,
+            "texte": " le"
+          },
+          {
+            "debut": 142.62,
+            "fin": 142.74,
+            "texte": " monde"
+          },
+          {
+            "debut": 142.74,
+            "fin": 143.32,
+            "texte": " sache"
+          },
+          {
+            "debut": 143.32,
+            "fin": 143.66,
+            "texte": " qui"
+          },
+          {
+            "debut": 143.66,
+            "fin": 143.74,
+            "texte": " est"
+          },
+          {
+            "debut": 143.74,
+            "fin": 144.12,
+            "texte": " appelé."
+          }
+        ]
+      },
+      {
+        "debut": 144.9,
+        "fin": 147.82,
+        "texte": "Ah oui, mardi, personne ne savait qui contacter.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 144.9,
+            "fin": 145.06,
+            "texte": " Ah"
+          },
+          {
+            "debut": 145.06,
+            "fin": 145.36,
+            "texte": " oui,"
+          },
+          {
+            "debut": 145.6,
+            "fin": 145.88,
+            "texte": " mardi,"
+          },
+          {
+            "debut": 146.2,
+            "fin": 146.5,
+            "texte": " personne"
+          },
+          {
+            "debut": 146.5,
+            "fin": 146.82,
+            "texte": " ne"
+          },
+          {
+            "debut": 146.82,
+            "fin": 147.08,
+            "texte": " savait"
+          },
+          {
+            "debut": 147.08,
+            "fin": 147.2,
+            "texte": " qui"
+          },
+          {
+            "debut": 147.2,
+            "fin": 147.82,
+            "texte": " contacter."
+          }
+        ]
+      },
+      {
+        "debut": 148.56,
+        "fin": 151.22,
+        "texte": "On verra qu'il a rédige au prochain comité.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 148.56,
+            "fin": 148.7,
+            "texte": " On"
+          },
+          {
+            "debut": 148.7,
+            "fin": 149.16,
+            "texte": " verra"
+          },
+          {
+            "debut": 149.16,
+            "fin": 149.34,
+            "texte": " qu"
+          },
+          {
+            "debut": 149.34,
+            "fin": 149.42,
+            "texte": "'il"
+          },
+          {
+            "debut": 149.42,
+            "fin": 149.5,
+            "texte": " a"
+          },
+          {
+            "debut": 149.5,
+            "fin": 149.88,
+            "texte": " rédige"
+          },
+          {
+            "debut": 149.88,
+            "fin": 150.22,
+            "texte": " au"
+          },
+          {
+            "debut": 150.22,
+            "fin": 150.6,
+            "texte": " prochain"
+          },
+          {
+            "debut": 150.6,
+            "fin": 151.22,
+            "texte": " comité."
+          }
+        ]
+      },
+      {
+        "debut": 151.42,
+        "fin": 153.94,
+        "texte": "Troisième point, la migration de la paix, un tour.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 151.42,
+            "fin": 151.72,
+            "texte": " Troisième"
+          },
+          {
+            "debut": 151.72,
+            "fin": 151.98,
+            "texte": " point,"
+          },
+          {
+            "debut": 152.22,
+            "fin": 152.28,
+            "texte": " la"
+          },
+          {
+            "debut": 152.28,
+            "fin": 152.58,
+            "texte": " migration"
+          },
+          {
+            "debut": 152.58,
+            "fin": 153.06,
+            "texte": " de"
+          },
+          {
+            "debut": 153.06,
+            "fin": 153.22,
+            "texte": " la"
+          },
+          {
+            "debut": 153.22,
+            "fin": 153.44,
+            "texte": " paix,"
+          },
+          {
+            "debut": 153.6,
+            "fin": 153.74,
+            "texte": " un"
+          },
+          {
+            "debut": 153.74,
+            "fin": 153.94,
+            "texte": " tour."
+          }
+        ]
+      },
+      {
+        "debut": 154.76,
+        "fin": 158.54,
+        "texte": "Oui, alors, on change de logiciel de paix, on passe sur Karama.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 154.76,
+            "fin": 155.06,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 155.26,
+            "fin": 155.54,
+            "texte": " alors,"
+          },
+          {
+            "debut": 155.9,
+            "fin": 156.0,
+            "texte": " on"
+          },
+          {
+            "debut": 156.0,
+            "fin": 156.34,
+            "texte": " change"
+          },
+          {
+            "debut": 156.34,
+            "fin": 156.54,
+            "texte": " de"
+          },
+          {
+            "debut": 156.54,
+            "fin": 156.94,
+            "texte": " logiciel"
+          },
+          {
+            "debut": 156.94,
+            "fin": 157.1,
+            "texte": " de"
+          },
+          {
+            "debut": 157.1,
+            "fin": 157.38,
+            "texte": " paix,"
+          },
+          {
+            "debut": 157.56,
+            "fin": 157.62,
+            "texte": " on"
+          },
+          {
+            "debut": 157.62,
+            "fin": 157.84,
+            "texte": " passe"
+          },
+          {
+            "debut": 157.84,
+            "fin": 158.1,
+            "texte": " sur"
+          },
+          {
+            "debut": 158.1,
+            "fin": 158.54,
+            "texte": " Karama."
+          }
+        ]
+      },
+      {
+        "debut": 158.88,
+        "fin": 162.78,
+        "texte": "Le fournisseur nous propose janvier ou février pour la bascule.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 158.88,
+            "fin": 159.0,
+            "texte": " Le"
+          },
+          {
+            "debut": 159.0,
+            "fin": 159.78,
+            "texte": " fournisseur"
+          },
+          {
+            "debut": 159.78,
+            "fin": 160.1,
+            "texte": " nous"
+          },
+          {
+            "debut": 160.1,
+            "fin": 160.4,
+            "texte": " propose"
+          },
+          {
+            "debut": 160.4,
+            "fin": 161.0,
+            "texte": " janvier"
+          },
+          {
+            "debut": 161.0,
+            "fin": 161.28,
+            "texte": " ou"
+          },
+          {
+            "debut": 161.28,
+            "fin": 161.74,
+            "texte": " février"
+          },
+          {
+            "debut": 161.74,
+            "fin": 162.06,
+            "texte": " pour"
+          },
+          {
+            "debut": 162.06,
+            "fin": 162.22,
+            "texte": " la"
+          },
+          {
+            "debut": 162.22,
+            "fin": 162.78,
+            "texte": " bascule."
+          }
+        ]
+      },
+      {
+        "debut": 163.6,
+        "fin": 164.78,
+        "texte": "Janvier ou février.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 163.6,
+            "fin": 164.1,
+            "texte": " Janvier"
+          },
+          {
+            "debut": 164.1,
+            "fin": 164.28,
+            "texte": " ou"
+          },
+          {
+            "debut": 164.28,
+            "fin": 164.78,
+            "texte": " février."
+          }
+        ]
+      },
+      {
+        "debut": 165.26,
+        "fin": 166.68,
+        "texte": "On ne sait pas encore.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 165.26,
+            "fin": 165.74,
+            "texte": " On"
+          },
+          {
+            "debut": 165.74,
+            "fin": 165.88,
+            "texte": " ne"
+          },
+          {
+            "debut": 165.88,
+            "fin": 165.98,
+            "texte": " sait"
+          },
+          {
+            "debut": 165.98,
+            "fin": 166.18,
+            "texte": " pas"
+          },
+          {
+            "debut": 166.18,
+            "fin": 166.68,
+            "texte": " encore."
+          }
+        ]
+      },
+      {
+        "debut": 167.1,
+        "fin": 168.14,
+        "texte": "Ça dépend de leur planning.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 167.1,
+            "fin": 167.24,
+            "texte": " Ça"
+          },
+          {
+            "debut": 167.24,
+            "fin": 167.5,
+            "texte": " dépend"
+          },
+          {
+            "debut": 167.5,
+            "fin": 167.68,
+            "texte": " de"
+          },
+          {
+            "debut": 167.68,
+            "fin": 167.8,
+            "texte": " leur"
+          },
+          {
+            "debut": 167.8,
+            "fin": 168.14,
+            "texte": " planning."
+          }
+        ]
+      },
+      {
+        "debut": 168.68,
+        "fin": 169.56,
+        "texte": "Ils doivent nous répondre.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 168.68,
+            "fin": 168.78,
+            "texte": " Ils"
+          },
+          {
+            "debut": 168.78,
+            "fin": 168.98,
+            "texte": " doivent"
+          },
+          {
+            "debut": 168.98,
+            "fin": 169.16,
+            "texte": " nous"
+          },
+          {
+            "debut": 169.16,
+            "fin": 169.56,
+            "texte": " répondre."
+          }
+        ]
+      },
+      {
+        "debut": 170.58,
+        "fin": 173.48,
+        "texte": "Bon, la date reste ouverte pour l'instant.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 170.58,
+            "fin": 170.8,
+            "texte": " Bon,"
+          },
+          {
+            "debut": 171.08,
+            "fin": 171.14,
+            "texte": " la"
+          },
+          {
+            "debut": 171.14,
+            "fin": 171.36,
+            "texte": " date"
+          },
+          {
+            "debut": 171.36,
+            "fin": 171.92,
+            "texte": " reste"
+          },
+          {
+            "debut": 171.92,
+            "fin": 172.78,
+            "texte": " ouverte"
+          },
+          {
+            "debut": 172.78,
+            "fin": 173.06,
+            "texte": " pour"
+          },
+          {
+            "debut": 173.06,
+            "fin": 173.18,
+            "texte": " l"
+          },
+          {
+            "debut": 173.18,
+            "fin": 173.48,
+            "texte": "'instant."
+          }
+        ]
+      },
+      {
+        "debut": 174.26,
+        "fin": 177.8,
+        "texte": "Par contre, il faut vérifier la liste des salariés avant l'import.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 174.26,
+            "fin": 174.4,
+            "texte": " Par"
+          },
+          {
+            "debut": 174.4,
+            "fin": 174.92,
+            "texte": " contre,"
+          },
+          {
+            "debut": 175.2,
+            "fin": 175.32,
+            "texte": " il"
+          },
+          {
+            "debut": 175.32,
+            "fin": 175.54,
+            "texte": " faut"
+          },
+          {
+            "debut": 175.54,
+            "fin": 176.02,
+            "texte": " vérifier"
+          },
+          {
+            "debut": 176.02,
+            "fin": 176.22,
+            "texte": " la"
+          },
+          {
+            "debut": 176.22,
+            "fin": 176.58,
+            "texte": " liste"
+          },
+          {
+            "debut": 176.58,
+            "fin": 176.76,
+            "texte": " des"
+          },
+          {
+            "debut": 176.76,
+            "fin": 177.28,
+            "texte": " salariés"
+          },
+          {
+            "debut": 177.28,
+            "fin": 177.46,
+            "texte": " avant"
+          },
+          {
+            "debut": 177.46,
+            "fin": 177.64,
+            "texte": " l"
+          },
+          {
+            "debut": 177.64,
+            "fin": 177.8,
+            "texte": "'import."
+          }
+        ]
+      },
+      {
+        "debut": 178.3,
+        "fin": 179.12,
+        "texte": "On en a 42.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 178.3,
+            "fin": 178.42,
+            "texte": " On"
+          },
+          {
+            "debut": 178.42,
+            "fin": 178.54,
+            "texte": " en"
+          },
+          {
+            "debut": 178.54,
+            "fin": 178.64,
+            "texte": " a"
+          },
+          {
+            "debut": 178.64,
+            "fin": 179.12,
+            "texte": " 42."
+          }
+        ]
+      },
+      {
+        "debut": 180.1,
+        "fin": 181.88,
+        "texte": "Ingo, tu peux nous envoyer, cette",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 180.1,
+            "fin": 180.5,
+            "texte": " Ingo,"
+          },
+          {
+            "debut": 180.64,
+            "fin": 180.78,
+            "texte": " tu"
+          },
+          {
+            "debut": 180.78,
+            "fin": 180.94,
+            "texte": " peux"
+          },
+          {
+            "debut": 180.94,
+            "fin": 181.08,
+            "texte": " nous"
+          },
+          {
+            "debut": 181.08,
+            "fin": 181.6,
+            "texte": " envoyer,"
+          },
+          {
+            "debut": 181.72,
+            "fin": 181.88,
+            "texte": " cette"
+          }
+        ]
+      },
+      {
+        "debut": 181.88,
+        "fin": 182.58,
+        "texte": "liste.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 181.88,
+            "fin": 182.58,
+            "texte": " liste."
+          }
+        ]
+      },
+      {
+        "debut": 183.3,
+        "fin": 185.1,
+        "texte": "Oui, je vous l'envoie dès que possible.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 183.3,
+            "fin": 183.56,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 183.78,
+            "fin": 183.88,
+            "texte": " je"
+          },
+          {
+            "debut": 183.88,
+            "fin": 184.0,
+            "texte": " vous"
+          },
+          {
+            "debut": 184.0,
+            "fin": 184.12,
+            "texte": " l"
+          },
+          {
+            "debut": 184.12,
+            "fin": 184.36,
+            "texte": "'envoie"
+          },
+          {
+            "debut": 184.36,
+            "fin": 184.46,
+            "texte": " dès"
+          },
+          {
+            "debut": 184.46,
+            "fin": 184.58,
+            "texte": " que"
+          },
+          {
+            "debut": 184.58,
+            "fin": 185.1,
+            "texte": " possible."
+          }
+        ]
+      },
+      {
+        "debut": 186.12,
+        "fin": 189.26,
+        "texte": "Et il faudra former Ingo et son équipe sur Karama.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 186.12,
+            "fin": 186.26,
+            "texte": " Et"
+          },
+          {
+            "debut": 186.26,
+            "fin": 186.36,
+            "texte": " il"
+          },
+          {
+            "debut": 186.36,
+            "fin": 186.84,
+            "texte": " faudra"
+          },
+          {
+            "debut": 186.84,
+            "fin": 187.22,
+            "texte": " former"
+          },
+          {
+            "debut": 187.22,
+            "fin": 187.74,
+            "texte": " Ingo"
+          },
+          {
+            "debut": 187.74,
+            "fin": 188.08,
+            "texte": " et"
+          },
+          {
+            "debut": 188.08,
+            "fin": 188.24,
+            "texte": " son"
+          },
+          {
+            "debut": 188.24,
+            "fin": 188.6,
+            "texte": " équipe"
+          },
+          {
+            "debut": 188.6,
+            "fin": 188.84,
+            "texte": " sur"
+          },
+          {
+            "debut": 188.84,
+            "fin": 189.26,
+            "texte": " Karama."
+          }
+        ]
+      },
+      {
+        "debut": 189.54,
+        "fin": 191.2,
+        "texte": "Mais tu peux la former mardi.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 189.54,
+            "fin": 189.78,
+            "texte": " Mais"
+          },
+          {
+            "debut": 189.78,
+            "fin": 190.02,
+            "texte": " tu"
+          },
+          {
+            "debut": 190.02,
+            "fin": 190.36,
+            "texte": " peux"
+          },
+          {
+            "debut": 190.36,
+            "fin": 190.54,
+            "texte": " la"
+          },
+          {
+            "debut": 190.54,
+            "fin": 190.76,
+            "texte": " former"
+          },
+          {
+            "debut": 190.76,
+            "fin": 191.2,
+            "texte": " mardi."
+          }
+        ]
+      },
+      {
+        "debut": 191.94,
+        "fin": 193.64,
+        "texte": "Mardi, je suis en congé.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 191.94,
+            "fin": 192.42,
+            "texte": " Mardi,"
+          },
+          {
+            "debut": 192.72,
+            "fin": 192.84,
+            "texte": " je"
+          },
+          {
+            "debut": 192.84,
+            "fin": 193.06,
+            "texte": " suis"
+          },
+          {
+            "debut": 193.06,
+            "fin": 193.22,
+            "texte": " en"
+          },
+          {
+            "debut": 193.22,
+            "fin": 193.64,
+            "texte": " congé."
+          }
+        ]
+      },
+      {
+        "debut": 193.64,
+        "fin": 195.86,
+        "texte": "Mais Citraka connaît bien le logiciel.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 193.64,
+            "fin": 194.0,
+            "texte": " Mais"
+          },
+          {
+            "debut": 194.0,
+            "fin": 194.56,
+            "texte": " Citraka"
+          },
+          {
+            "debut": 194.56,
+            "fin": 194.88,
+            "texte": " connaît"
+          },
+          {
+            "debut": 194.88,
+            "fin": 195.06,
+            "texte": " bien"
+          },
+          {
+            "debut": 195.06,
+            "fin": 195.2,
+            "texte": " le"
+          },
+          {
+            "debut": 195.2,
+            "fin": 195.86,
+            "texte": " logiciel."
+          }
+        ]
+      },
+      {
+        "debut": 196.1,
+        "fin": 198.56,
+        "texte": "Il l'a utilisé dans son ancien poste.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 196.1,
+            "fin": 196.16,
+            "texte": " Il"
+          },
+          {
+            "debut": 196.16,
+            "fin": 196.34,
+            "texte": " l"
+          },
+          {
+            "debut": 196.34,
+            "fin": 196.34,
+            "texte": "'a"
+          },
+          {
+            "debut": 196.34,
+            "fin": 196.92,
+            "texte": " utilisé"
+          },
+          {
+            "debut": 196.92,
+            "fin": 197.06,
+            "texte": " dans"
+          },
+          {
+            "debut": 197.06,
+            "fin": 197.2,
+            "texte": " son"
+          },
+          {
+            "debut": 197.2,
+            "fin": 197.54,
+            "texte": " ancien"
+          },
+          {
+            "debut": 197.54,
+            "fin": 198.56,
+            "texte": " poste."
+          }
+        ]
+      },
+      {
+        "debut": 198.56,
+        "fin": 199.24,
+        "texte": "D'accord.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 198.56,
+            "fin": 198.86,
+            "texte": " D"
+          },
+          {
+            "debut": 198.86,
+            "fin": 199.24,
+            "texte": "'accord."
+          }
+        ]
+      },
+      {
+        "debut": 199.52,
+        "fin": 202.14,
+        "texte": "Alors c'est Citraka qui forme Ingo, mardi.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 199.52,
+            "fin": 199.66,
+            "texte": " Alors"
+          },
+          {
+            "debut": 199.66,
+            "fin": 199.86,
+            "texte": " c"
+          },
+          {
+            "debut": 199.86,
+            "fin": 199.9,
+            "texte": "'est"
+          },
+          {
+            "debut": 199.9,
+            "fin": 200.42,
+            "texte": " Citraka"
+          },
+          {
+            "debut": 200.42,
+            "fin": 200.7,
+            "texte": " qui"
+          },
+          {
+            "debut": 200.7,
+            "fin": 201.0,
+            "texte": " forme"
+          },
+          {
+            "debut": 201.0,
+            "fin": 201.48,
+            "texte": " Ingo,"
+          },
+          {
+            "debut": 201.74,
+            "fin": 202.14,
+            "texte": " mardi."
+          }
+        ]
+      },
+      {
+        "debut": 203.04,
+        "fin": 204.94,
+        "texte": "Mardi après-midi, si possible.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 203.04,
+            "fin": 203.4,
+            "texte": " Mardi"
+          },
+          {
+            "debut": 203.4,
+            "fin": 203.64,
+            "texte": " après"
+          },
+          {
+            "debut": 203.64,
+            "fin": 204.02,
+            "texte": "-midi,"
+          },
+          {
+            "debut": 204.32,
+            "fin": 204.38,
+            "texte": " si"
+          },
+          {
+            "debut": 204.38,
+            "fin": 204.94,
+            "texte": " possible."
+          }
+        ]
+      },
+      {
+        "debut": 205.46,
+        "fin": 207.1,
+        "texte": "Le matin, on a la clôture.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 205.46,
+            "fin": 205.58,
+            "texte": " Le"
+          },
+          {
+            "debut": 205.58,
+            "fin": 205.88,
+            "texte": " matin,"
+          },
+          {
+            "debut": 206.28,
+            "fin": 206.38,
+            "texte": " on"
+          },
+          {
+            "debut": 206.38,
+            "fin": 206.52,
+            "texte": " a"
+          },
+          {
+            "debut": 206.52,
+            "fin": 206.6,
+            "texte": " la"
+          },
+          {
+            "debut": 206.6,
+            "fin": 207.1,
+            "texte": " clôture."
+          }
+        ]
+      },
+      {
+        "debut": 207.98,
+        "fin": 209.92,
+        "texte": "Mardi après-midi, c'est noté.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 207.98,
+            "fin": 208.38,
+            "texte": " Mardi"
+          },
+          {
+            "debut": 208.38,
+            "fin": 208.62,
+            "texte": " après"
+          },
+          {
+            "debut": 208.62,
+            "fin": 209.0,
+            "texte": "-midi,"
+          },
+          {
+            "debut": 209.42,
+            "fin": 209.48,
+            "texte": " c"
+          },
+          {
+            "debut": 209.48,
+            "fin": 209.5,
+            "texte": "'est"
+          },
+          {
+            "debut": 209.5,
+            "fin": 209.92,
+            "texte": " noté."
+          }
+        ]
+      },
+      {
+        "debut": 210.66,
+        "fin": 212.9,
+        "texte": "Pardon, juste une question pour le VPN.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 210.66,
+            "fin": 211.06,
+            "texte": " Pardon,"
+          },
+          {
+            "debut": 211.4,
+            "fin": 211.58,
+            "texte": " juste"
+          },
+          {
+            "debut": 211.58,
+            "fin": 211.82,
+            "texte": " une"
+          },
+          {
+            "debut": 211.82,
+            "fin": 212.16,
+            "texte": " question"
+          },
+          {
+            "debut": 212.16,
+            "fin": 212.4,
+            "texte": " pour"
+          },
+          {
+            "debut": 212.4,
+            "fin": 212.54,
+            "texte": " le"
+          },
+          {
+            "debut": 212.54,
+            "fin": 212.9,
+            "texte": " VPN."
+          }
+        ]
+      },
+      {
+        "debut": 213.54,
+        "fin": 216.76,
+        "texte": "On aura aussi accès à Karama depuis la maison ?",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 213.54,
+            "fin": 213.68,
+            "texte": " On"
+          },
+          {
+            "debut": 213.68,
+            "fin": 213.9,
+            "texte": " aura"
+          },
+          {
+            "debut": 213.9,
+            "fin": 214.24,
+            "texte": " aussi"
+          },
+          {
+            "debut": 214.24,
+            "fin": 214.58,
+            "texte": " accès"
+          },
+          {
+            "debut": 214.58,
+            "fin": 214.72,
+            "texte": " à"
+          },
+          {
+            "debut": 214.72,
+            "fin": 215.1,
+            "texte": " Karama"
+          },
+          {
+            "debut": 215.1,
+            "fin": 215.38,
+            "texte": " depuis"
+          },
+          {
+            "debut": 215.38,
+            "fin": 215.6,
+            "texte": " la"
+          },
+          {
+            "debut": 215.6,
+            "fin": 215.9,
+            "texte": " maison"
+          },
+          {
+            "debut": 215.9,
+            "fin": 216.76,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 216.76,
+        "fin": 217.88,
+        "texte": "Je ne sais pas encore.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 216.76,
+            "fin": 216.98,
+            "texte": " Je"
+          },
+          {
+            "debut": 216.98,
+            "fin": 217.18,
+            "texte": " ne"
+          },
+          {
+            "debut": 217.18,
+            "fin": 217.36,
+            "texte": " sais"
+          },
+          {
+            "debut": 217.36,
+            "fin": 217.54,
+            "texte": " pas"
+          },
+          {
+            "debut": 217.54,
+            "fin": 217.88,
+            "texte": " encore."
+          }
+        ]
+      },
+      {
+        "debut": 218.26,
+        "fin": 220.18,
+        "texte": "Il faut voir avec le fournisseur.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 218.26,
+            "fin": 218.38,
+            "texte": " Il"
+          },
+          {
+            "debut": 218.38,
+            "fin": 218.6,
+            "texte": " faut"
+          },
+          {
+            "debut": 218.6,
+            "fin": 218.92,
+            "texte": " voir"
+          },
+          {
+            "debut": 218.92,
+            "fin": 219.3,
+            "texte": " avec"
+          },
+          {
+            "debut": 219.3,
+            "fin": 219.58,
+            "texte": " le"
+          },
+          {
+            "debut": 219.58,
+            "fin": 220.18,
+            "texte": " fournisseur."
+          }
+        ]
+      },
+      {
+        "debut": 220.9,
+        "fin": 222.26,
+        "texte": "On opte la question.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 220.9,
+            "fin": 221.22,
+            "texte": " On"
+          },
+          {
+            "debut": 221.22,
+            "fin": 221.6,
+            "texte": " opte"
+          },
+          {
+            "debut": 221.6,
+            "fin": 221.76,
+            "texte": " la"
+          },
+          {
+            "debut": 221.76,
+            "fin": 222.26,
+            "texte": " question."
+          }
+        ]
+      },
+      {
+        "debut": 222.26,
+        "fin": 223.32,
+        "texte": "Bon, je résume.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 222.26,
+            "fin": 222.68,
+            "texte": " Bon,"
+          },
+          {
+            "debut": 222.84,
+            "fin": 222.92,
+            "texte": " je"
+          },
+          {
+            "debut": 222.92,
+            "fin": 223.32,
+            "texte": " résume."
+          }
+        ]
+      },
+      {
+        "debut": 223.64,
+        "fin": 224.76,
+        "texte": "La panne est réglée.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 223.64,
+            "fin": 223.78,
+            "texte": " La"
+          },
+          {
+            "debut": 223.78,
+            "fin": 224.26,
+            "texte": " panne"
+          },
+          {
+            "debut": 224.26,
+            "fin": 224.34,
+            "texte": " est"
+          },
+          {
+            "debut": 224.34,
+            "fin": 224.76,
+            "texte": " réglée."
+          }
+        ]
+      },
+      {
+        "debut": 225.14,
+        "fin": 228.52,
+        "texte": "Mimi configure l'alerte à 80% demain matin.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 225.14,
+            "fin": 225.32,
+            "texte": " Mimi"
+          },
+          {
+            "debut": 225.32,
+            "fin": 225.9,
+            "texte": " configure"
+          },
+          {
+            "debut": 225.9,
+            "fin": 226.24,
+            "texte": " l"
+          },
+          {
+            "debut": 226.24,
+            "fin": 226.58,
+            "texte": "'alerte"
+          },
+          {
+            "debut": 226.58,
+            "fin": 226.76,
+            "texte": " à"
+          },
+          {
+            "debut": 226.76,
+            "fin": 227.3,
+            "texte": " 80"
+          },
+          {
+            "debut": 227.3,
+            "fin": 227.62,
+            "texte": "%"
+          },
+          {
+            "debut": 227.62,
+            "fin": 228.18,
+            "texte": " demain"
+          },
+          {
+            "debut": 228.18,
+            "fin": 228.52,
+            "texte": " matin."
+          }
+        ]
+      },
+      {
+        "debut": 228.74,
+        "fin": 232.08,
+        "texte": "Je fais le test de restauration d'ici la fin du mois.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 228.74,
+            "fin": 228.86,
+            "texte": " Je"
+          },
+          {
+            "debut": 228.86,
+            "fin": 229.14,
+            "texte": " fais"
+          },
+          {
+            "debut": 229.14,
+            "fin": 229.4,
+            "texte": " le"
+          },
+          {
+            "debut": 229.4,
+            "fin": 229.72,
+            "texte": " test"
+          },
+          {
+            "debut": 229.72,
+            "fin": 230.0,
+            "texte": " de"
+          },
+          {
+            "debut": 230.0,
+            "fin": 230.66,
+            "texte": " restauration"
+          },
+          {
+            "debut": 230.66,
+            "fin": 230.84,
+            "texte": " d"
+          },
+          {
+            "debut": 230.84,
+            "fin": 231.08,
+            "texte": "'ici"
+          },
+          {
+            "debut": 231.08,
+            "fin": 231.38,
+            "texte": " la"
+          },
+          {
+            "debut": 231.38,
+            "fin": 231.64,
+            "texte": " fin"
+          },
+          {
+            "debut": 231.64,
+            "fin": 231.82,
+            "texte": " du"
+          },
+          {
+            "debut": 231.82,
+            "fin": 232.08,
+            "texte": " mois."
+          }
+        ]
+      },
+      {
+        "debut": 232.2,
+        "fin": 234.3,
+        "texte": "Pas de cloud pour les données RH.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 232.2,
+            "fin": 232.32,
+            "texte": " Pas"
+          },
+          {
+            "debut": 232.32,
+            "fin": 232.48,
+            "texte": " de"
+          },
+          {
+            "debut": 232.48,
+            "fin": 232.9,
+            "texte": " cloud"
+          },
+          {
+            "debut": 232.9,
+            "fin": 233.32,
+            "texte": " pour"
+          },
+          {
+            "debut": 233.32,
+            "fin": 233.46,
+            "texte": " les"
+          },
+          {
+            "debut": 233.46,
+            "fin": 233.72,
+            "texte": " données"
+          },
+          {
+            "debut": 233.72,
+            "fin": 234.3,
+            "texte": " RH."
+          }
+        ]
+      },
+      {
+        "debut": 234.76,
+        "fin": 237.48,
+        "texte": "Ingo envoie la liste des salariés dès que possible.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 234.76,
+            "fin": 235.02,
+            "texte": " Ingo"
+          },
+          {
+            "debut": 235.02,
+            "fin": 235.38,
+            "texte": " envoie"
+          },
+          {
+            "debut": 235.38,
+            "fin": 235.52,
+            "texte": " la"
+          },
+          {
+            "debut": 235.52,
+            "fin": 235.96,
+            "texte": " liste"
+          },
+          {
+            "debut": 235.96,
+            "fin": 236.12,
+            "texte": " des"
+          },
+          {
+            "debut": 236.12,
+            "fin": 236.62,
+            "texte": " salariés"
+          },
+          {
+            "debut": 236.62,
+            "fin": 236.76,
+            "texte": " dès"
+          },
+          {
+            "debut": 236.76,
+            "fin": 236.9,
+            "texte": " que"
+          },
+          {
+            "debut": 236.9,
+            "fin": 237.48,
+            "texte": " possible."
+          }
+        ]
+      },
+      {
+        "debut": 237.78,
+        "fin": 240.18,
+        "texte": "Et Citraka forme Ingo mardi après-midi.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 237.78,
+            "fin": 237.88,
+            "texte": " Et"
+          },
+          {
+            "debut": 237.88,
+            "fin": 238.42,
+            "texte": " Citraka"
+          },
+          {
+            "debut": 238.42,
+            "fin": 238.76,
+            "texte": " forme"
+          },
+          {
+            "debut": 238.76,
+            "fin": 239.18,
+            "texte": " Ingo"
+          },
+          {
+            "debut": 239.18,
+            "fin": 239.52,
+            "texte": " mardi"
+          },
+          {
+            "debut": 239.52,
+            "fin": 239.86,
+            "texte": " après"
+          },
+          {
+            "debut": 239.86,
+            "fin": 240.18,
+            "texte": "-midi."
+          }
+        ]
+      },
+      {
+        "debut": 240.48,
+        "fin": 244.7,
+        "texte": "La date de bascule et la procédure en cas de panne, on les reverra.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 240.48,
+            "fin": 240.6,
+            "texte": " La"
+          },
+          {
+            "debut": 240.6,
+            "fin": 240.94,
+            "texte": " date"
+          },
+          {
+            "debut": 240.94,
+            "fin": 241.3,
+            "texte": " de"
+          },
+          {
+            "debut": 241.3,
+            "fin": 241.86,
+            "texte": " bascule"
+          },
+          {
+            "debut": 241.86,
+            "fin": 242.14,
+            "texte": " et"
+          },
+          {
+            "debut": 242.14,
+            "fin": 242.26,
+            "texte": " la"
+          },
+          {
+            "debut": 242.26,
+            "fin": 242.9,
+            "texte": " procédure"
+          },
+          {
+            "debut": 242.9,
+            "fin": 243.14,
+            "texte": " en"
+          },
+          {
+            "debut": 243.14,
+            "fin": 243.32,
+            "texte": " cas"
+          },
+          {
+            "debut": 243.32,
+            "fin": 243.48,
+            "texte": " de"
+          },
+          {
+            "debut": 243.48,
+            "fin": 243.98,
+            "texte": " panne,"
+          },
+          {
+            "debut": 243.98,
+            "fin": 244.06,
+            "texte": " on"
+          },
+          {
+            "debut": 244.06,
+            "fin": 244.2,
+            "texte": " les"
+          },
+          {
+            "debut": 244.2,
+            "fin": 244.7,
+            "texte": " reverra."
+          }
+        ]
+      },
+      {
+        "debut": 245.02,
+        "fin": 245.88,
+        "texte": "Ça marche.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 245.02,
+            "fin": 245.64,
+            "texte": " Ça"
+          },
+          {
+            "debut": 245.64,
+            "fin": 245.88,
+            "texte": " marche."
+          }
+        ]
+      },
+      {
+        "debut": 246.66,
+        "fin": 247.08,
+        "texte": "Merci.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 246.66,
+            "fin": 247.08,
+            "texte": " Merci."
+          }
+        ]
+      }
+    ],
+    "noms_locuteurs": {
+      "Locuteur 1": "Voahangy",
+      "Locuteur 2": "Mamy",
+      "Locuteur 3": "Haingo"
+    },
+    "origine_noms": {
+      "Locuteur 1": "validation",
+      "Locuteur 2": "validation",
+      "Locuteur 3": "validation"
+    },
+    "corrections": 0
+  },
+  "compte_rendu": {
+    "contexte": "Compte rendu de la réunion du 10 décembre 2026",
+    "points_discutes": [
+      "Ordre du jour : revue de la panne de Mardi, sauvegarde, migration de la paix avec Go.",
+      "Proposition : passer tout sur Google Drive dans le cloud.",
+      "Problème : problème de sauvegarde.",
+      "Problème : inconnue de la date de bascule pour la migration de la paix.",
+      "Problème : inconnue de la date de la réunion de test de restauration.",
+      "Problème : inconnue de la date de la réunion de formation sur Karama.",
+      "Problème : inconnue de la date de la réunion de rédaction de la procédure de panne."
+    ],
+    "decisions": [
+      {
+        "description": "Mimi configure l'alerte à 80% demain matin.",
+        "extrait_source": "Mémis, tu configures l'alerte pour demain matin ?"
+      },
+      {
+        "description": "Je fais le test de restauration d'ici la fin du mois.",
+        "extrait_source": "Je m'en occupe."
+      },
+      {
+        "description": "Ingo envoie la liste des salariés dès que possible.",
+        "extrait_source": "Par contre, il faut vérifier la liste des salariés avant l'import. Ingo, tu peux nous envoyer, cette liste."
+      },
+      {
+        "description": "Citraka forme Ingo mardi après-midi.",
+        "extrait_source": "Et il faudra former Ingo et son équipe sur Karama. Mais tu peux la former mardi. Alors c'est Citraka qui forme Ingo, mardi après-midi."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Mimi configure l'alerte à 80% demain matin.",
+        "responsable": null,
+        "echeance": "2026-12-11",
+        "echeance_texte": "pour demain",
+        "extrait_source": "Mémis, tu configures l'alerte pour demain matin ?"
+      },
+      {
+        "description": "Je fais le test de restauration d'ici la fin du mois.",
+        "responsable": "Voahangy",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Je m'en occupe."
+      },
+      {
+        "description": "Ingo envoie la liste des salariés dès que possible.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Par contre, il faut vérifier la liste des salariés avant l'import. Ingo, tu peux nous envoyer, cette liste."
+      },
+      {
+        "description": "Citraka forme Ingo mardi après-midi.",
+        "responsable": null,
+        "echeance": "2026-12-15",
+        "echeance_texte": "mardi",
+        "extrait_source": "Et il faudra former Ingo et son équipe sur Karama. Mais tu peux la former mardi. Alors c'est Citraka qui forme Ingo, mardi après-midi."
+      }
+    ]
+  },
+  "origine_compte_rendu": "modele",
+  "modele_llm": "qwen2.5:3b",
+  "duree_synthese": 356.6407080999925,
+  "exemple": false,
+  "valide": false
+}

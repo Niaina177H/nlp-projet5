@@ -1,0 +1,76 @@
+{
+  "reunion": "reunion_05",
+  "modele": "qwen2.5:3b",
+  "indices": false,
+  "transcription": "dialogue du scénario",
+  "duree_s": 294.3,
+  "genere_le": "2026-12-18T19:22:34",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Règles absolu : ne jamais inventer un responsable ou une échéance absents de la réunion",
+    "points_discutes": [],
+    "decisions": [
+      {
+        "description": "Retenir trois candidats pour les entretiens",
+        "extrait_source": "Faly : Trois profils différents, c'est bien. Je les ai lus aussi. Oui, on retient ces trois-là pour les entretiens."
+      },
+      {
+        "description": "Les entretiens seront en présentiel, mercredi 9 et jeudi 10 décembre, l'après-midi",
+        "extrait_source": "Faly : On les fait en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi."
+      },
+      {
+        "description": "Les entretiens dureront quarante-cinq minutes chacun, avec une demi-heure d'échanges et un quart d'heure pour les questions",
+        "extrait_source": "Faly : Quarante-cinq minutes chacun. Une demi-heure d'échanges, et un quart d'heure pour leurs questions."
+      },
+      {
+        "description": "Les entretiens seront à deux, Nomena et Faly",
+        "extrait_source": "Nomena : Et on les fait à deux ?\nFaly : Oui, toi et moi. Le directeur passera peut-être dire bonjour à la fin, mais il ne sera pas dans le jury."
+      },
+      {
+        "description": "L'entretien sera préparé par Faly pour lundi prochain",
+        "extrait_source": "Nomena : Pour l'indemnité, on reste sur trois cent mille ariary par mois ?\nFaly : Oui, trois cent mille par mois, pendant six mois. C'est validé avec la direction."
+      },
+      {
+        "description": "Les horaires seront du lundi au vendredi, de huit heures à seize heures",
+        "extrait_source": "Nomena : Et on les fait à deux ?\nFaly : Oui, toi et moi. Le directeur passera peut-être dire bonjour à la fin, mais il ne sera pas dans le jury."
+      },
+      {
+        "description": "Faly sera le tuteur du stagiaire",
+        "extrait_source": "Nomena : Et le stage commencerait quand ?\nFaly : Le 15 janvier.\nNomena : Et le stage commencerait quand ?\nFaly : Le 15 janvier.\nNomena : Il lui faudra aussi un tuteur. Faly, tu seras son tuteur ?\nFaly : Oui, c'est moi qui serai son tuteur. Je connais bien la partie comptable."
+      },
+      {
+        "description": "Le logiciel de comptabilité sera prêt pour le stagiaire le 15 janvier",
+        "extrait_source": "Nomena : Il faudra aussi préparer la convention de stage avec l'université.\nFaly : Oui, mais on verra ça quand on aura choisi le candidat."
+      },
+      {
+        "description": "Le logiciel de comptabilité sera prêt pour le stagiaire le 15 janvier",
+        "extrait_source": "Nomena : Il faudra aussi préparer la convention de stage avec l'université.\nFaly : Oui, mais on verra ça quand on aura choisi le candidat."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Appeler les trois candidats pour fixer les heures",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Faly : Tu peux appeler les trois candidats demain pour fixer les heures ?\nNomena : Oui, je les appelle demain matin."
+      },
+      {
+        "description": "Réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Nomena : Il faudra aussi préparer la convention de stage avec l'université.\nFaly : Oui, mais on verra ça quand on aura choisi le candidat."
+      },
+      {
+        "description": "Préparer la convention de stage avec l'université",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Nomena : Il faudra aussi préparer la convention de stage avec l'université.\nFaly : Oui, mais on verra ça quand on aura choisi le candidat."
+      }
+    ]
+  }
+}

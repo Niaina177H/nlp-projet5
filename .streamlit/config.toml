@@ -7,3 +7,55 @@ gatherUsageStats = false
 address = "localhost"
 port = 8501
 maxUploadSize = 200
+# Sert app/static/ (polices, logo) : aucune police n'est chargée depuis internet.
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+# Identité visuelle : fond blanc (captures imprimables dans le rapport), encre bleue de stylo pour
+# les actions, et trois surligneurs qui ont un sens (voir app/interface/style.py) :
+# jaune = décision, vert = tâche, rose = ce qui manque (responsable, échéance, passage).
+# Ce qui a été dit est en IBM Plex Serif, ce que le système a rédigé en IBM Plex Sans.
+[theme]
+base = "light"
+primaryColor = "#2443A6"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F8"
+textColor = "#1B2330"
+linkColor = "#2443A6"
+borderColor = "#D9DEE6"
+showWidgetBorder = true
+baseRadius = "6px"
+baseFontSize = 15
+font = "plex-sans"
+headingFont = "plex-sans"
+headingFontWeights = 600
+headingFontSizes = ["1.9rem", "1.35rem", "1.1rem"]
+yellowColor = "#8A6D00"
+greenColor = "#1E7A3C"
+redColor = "#A3214B"
+
+[[theme.fontFaces]]
+family = "plex-sans"
+url = "app/static/polices/IBMPlexSans-Regular.ttf"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "plex-sans"
+url = "app/static/polices/IBMPlexSans-SemiBold.ttf"
+weight = 600
+style = "normal"
+
+[[theme.fontFaces]]
+family = "plex-serif"
+url = "app/static/polices/IBMPlexSerif-Regular.ttf"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "plex-serif"
+url = "app/static/polices/IBMPlexSerif-Italic.ttf"
+weight = 400
+style = "italic"

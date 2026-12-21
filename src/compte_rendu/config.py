@@ -49,9 +49,13 @@ class Settings(BaseSettings):
     ollama_num_thread: int = 3
     ollama_num_ctx: int = 8192
     ollama_keep_alive: str = "2m"
+    # Plafond de tokens générés. Un compte rendu en fait 1 500 à 2 500 ; sans plafond, un modèle qui
+    # boucle (température 0) continue indéfiniment, Ollama décalant le contexte quand il est plein.
+    ollama_num_predict: int = 4096
 
-    # Automatisation (n8n)
+    # Automatisation (n8n). Les workflows lisent et écrivent la base par l'API locale.
     n8n_webhook_url: str = "http://localhost:5678/webhook/taches"
+    api_url: str = "http://127.0.0.1:8765"
 
     # Stockage
     db_path: Path = Path("data/db/compte_rendu.sqlite")
@@ -62,7 +66,7 @@ class Settings(BaseSettings):
     def _relatif_a_la_racine(cls, chemin: Path) -> Path:
         return chemin if chemin.is_absolute() else RACINE / chemin
 
-    @field_validator("ollama_host", "n8n_webhook_url")
+    @field_validator("ollama_host", "n8n_webhook_url", "api_url")
     @classmethod
     def _local_uniquement(cls, url: str) -> str:
         if urlparse(url).hostname not in HOTES_LOCAUX:

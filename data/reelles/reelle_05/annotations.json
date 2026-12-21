@@ -1,0 +1,77 @@
+{
+  "id": "reelle_05",
+  "titre": "Planification d'une journée de l'écologie dans un lycée",
+  "date_reunion": null,
+  "participants": [],
+  "compte_rendu": {
+    "contexte": "Trois personnes préparent une journée de l'écologie, projet dont elles avaient parlé lors d'une réunion précédente et qu'elles voudraient organiser dans un lycée. Elles fixent la date de l'événement et se répartissent les premières tâches : lycée, intervenants, posters, matériel des activités, produits d'une ferme voisine.",
+    "points_discutes": [
+      "Date de l'événement : le 10 mai, qui laisse au moins trois semaines de préparation et reste assez loin du bac ; sinon il faudrait attendre l'année prochaine",
+      "Répartition des tâches entre les posters, les petites activités et les conférences",
+      "Le lycée est à contacter en premier pour savoir si la journée peut s'y tenir ; un participant le connaît et pense que l'établissement aime organiser de grands événements",
+      "Choix des intervenants des conférences : des scientifiques ou des membres d'associations spécialisées comme Greenpeace ; l'idéal serait d'avoir les deux, selon le temps et la place disponibles",
+      "Organisation de la journée envisagée sans être arrêtée : conférences scientifiques le matin, activités l'après-midi (débats, activités ludiques) avec l'aide des associations, plus habituées à ce genre d'activité qu'un scientifique",
+      "Posters : un par thème ; impression de meilleure qualité, voire sur tissu, pour les réutiliser à chaque événement, ou en papier basique ou recyclé si c'est trop cher ; il en faut peu puisque l'événement a lieu au lycée sans public extérieur, surtout devant le lycée",
+      "Jeux de rôle et fresques : le matériel est à acheter puis à fabriquer en atelier ; ce travail revient aux bénévoles, qui viendront demander en cas de question",
+      "Une petite ferme proche pourrait fournir des produits pour l'événement, à prévenir ou à commander en avance ; on ne sait pas bien ce qu'elle produit"
+    ],
+    "decisions": [
+      {
+        "description": "La journée de l'écologie aura lieu le 10 mai",
+        "extrait_source": "voilà dix mai"
+      },
+      {
+        "description": "L'achat et la fabrication du matériel des jeux de rôle et des fresques sont confiés aux bénévoles",
+        "extrait_source": "donc envoyer les bénévoles"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Contacter le lycée pour savoir si la journée de l'écologie peut s'y tenir",
+        "responsable": null,
+        "responsable_piste": "097",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "donc ça je peux m en charger parce que ben je connais"
+      },
+      {
+        "description": "Contacter les intervenants qui feront les conférences",
+        "responsable": null,
+        "responsable_piste": "124",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "ben à la limite ça m intéresserait de contacter les intervenants"
+      },
+      {
+        "description": "Faire les posters et les faire imprimer",
+        "responsable": null,
+        "responsable_piste": "123",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "ben je m occupe aussi euh enfin je m occupe de les faire et euh je dirais les imprimer euh"
+      },
+      {
+        "description": "Se renseigner sur le prix des posters sur tissu et dire aux autres s'il est trop élevé, auquel cas les posters seront en papier",
+        "responsable": null,
+        "responsable_piste": "123",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "euh bon je m occupe de regarder le prix"
+      },
+      {
+        "description": "Acheter le matériel des jeux de rôle et des fresques puis le fabriquer lors d'un petit atelier, travail confié à des bénévoles",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "on peut envoyer des bénévoles aller acheter et euh"
+      },
+      {
+        "description": "Prévenir à l'avance la ferme voisine, voire lui commander les produits, pour qu'elle fournisse l'événement",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": "un peu en avance",
+        "extrait_source": "après comme elle est petite faudrait peut-être la prévenir un peu en avance pour euh"
+      }
+    ]
+  }
+}

@@ -3,80 +3,38 @@
 from __future__ import annotations
 
 import argparse
-import json
 import sys
-import urllib.error
-import urllib.request
 from pathlib import Path
-from urllib.parse import urlparse
 
 from compte_rendu.config import get_settings
 
 
-def _get_json(url: str, timeout: float = 3) -> dict | None:
-    try:
-        with urllib.request.urlopen(url, timeout=timeout) as reponse:
-            return json.loads(reponse.read() or b"{}")
-    except (urllib.error.URLError, OSError, ValueError):
-        return None
-
-
 def cmd_verifier(_: argparse.Namespace) -> int:
     """Contrôle que chaque brique locale est en place."""
+    from compte_rendu.diagnostic import controles
+
     s = get_settings()
-    ok = True
-
-    def ligne(etat: bool, texte: str) -> None:
-        nonlocal ok
-        ok = ok and etat
-        print(f"[{'OK' if etat else '!!'}] {texte}")
-
-    try:
-        import faster_whisper
-
-        ligne(True, f"faster-whisper {faster_whisper.__version__} installé")
-    except ImportError:
-        ligne(False, "faster-whisper absent : pip install -e .")
-
-    print(f"     modèle Whisper « {s.whisper_model} », {s.whisper_cpu_threads} threads, "
-          f"poids dans {s.whisper_model_dir}")
+    resultats = controles(s)
+    for c in resultats:
+        print(f"[{'OK' if c.etat == 'ok' else '!!'}] {c.brique} : {c.detail}")
+    print(f"     Whisper : {s.whisper_cpu_threads} threads, poids dans {s.whisper_model_dir}")
     print(f"     LLM : {s.ollama_num_thread} threads, contexte {s.ollama_num_ctx} tokens, "
           f"gardé en RAM {s.ollama_keep_alive}")
-
-    try:
-        import sherpa_onnx
-
-        from compte_rendu.diarisation.moteur import chemins_modeles
-
-        modeles_ok = all(p.exists() for p in chemins_modeles(s))
-        ligne(modeles_ok, f"diarisation sherpa-onnx {sherpa_onnx.__version__}, modèles "
-              + ("présents" if modeles_ok else "absents : compte-rendu modeles"))
-    except ImportError:
-        ligne(False, "sherpa-onnx absent : pip install -e .")
-
-    tags = _get_json(f"{s.ollama_host}/api/tags")
-    if tags is None:
-        ligne(False, f"Ollama injoignable sur {s.ollama_host} (lancer l'application Ollama)")
-    else:
-        noms = {m["name"] for m in tags.get("models", [])}
-        present = s.ollama_model in noms or f"{s.ollama_model}:latest" in noms
-        ligne(present, f"modèle Ollama « {s.ollama_model} » "
-              + ("présent" if present else f"absent : ollama pull {s.ollama_model}"))
-
-    n8n = urlparse(s.n8n_webhook_url)
-    n8n_ok = _get_json(f"{n8n.scheme}://{n8n.netloc}/healthz") is not None
-    ligne(n8n_ok, f"n8n {'joignable' if n8n_ok else 'non lancé'} sur {n8n.netloc}"
-          + ("" if n8n_ok else " (scripts/start_n8n.ps1)"))
-
-    ligne(s.db_path.exists(), f"base SQLite {s.db_path}"
-          + ("" if s.db_path.exists() else " absente : compte-rendu init-db"))
-    return 0 if ok else 1
+    print(f"     Base : {s.db_path}")
+    return 0 if all(c.etat == "ok" for c in resultats) else 1
 
 
 def cmd_init_db(_: argparse.Namespace) -> int:
     from compte_rendu.stockage import initialiser
 
     print(f"Base initialisée : {initialiser()}")
+    return 0
+
+
+def cmd_api(_: argparse.Namespace) -> int:
+    from compte_rendu.automatisation.api import lancer
+
+    lancer()
     return 0
 
 
@@ -186,6 +144,98 @@ def cmd_wer(args: argparse.Namespace) -> int:
     return 0
 
 
+def _enregistrer_comptes_rendus(resultat, s) -> None:
+    """Range dans data/sorties/<id>/ le compte rendu que l'application aurait produit (LLM avec
+    indices, puis complétion), pour l'ouvrir dans l'interface. Un compte rendu déjà présent
+    (relu, peut-être modifié) n'est pas remplacé."""
+    from compte_rendu.stockage import fichiers
+
+    for r in resultat.resultats.get("llm+completion", []):
+        reunion = r.cas.reunion
+        if reunion is None or reunion.compte_rendu is not None or r.erreur:
+            continue
+        fichiers.enregistrer(reunion.model_copy(update={
+            "compte_rendu": r.sortie, "origine_compte_rendu": "modele",
+            "modele_llm": resultat.modele, "duree_synthese": r.duree_s,
+        }), s)
+        print(f"{reunion.identifiant} : compte rendu enregistré pour l'interface")
+
+
+def cmd_evaluer(args: argparse.Namespace) -> int:
+    import json
+    from datetime import date
+
+    from compte_rendu.evaluation import campagne as cp
+
+    s = get_settings()
+    if args.modele:
+        s = s.model_copy(update={"ollama_model": args.modele})
+    cas = {"fictif": cp.cas_fictifs, "fictif-audio": cp.cas_fictifs_audio,
+           "reelles": lambda: cp.cas_reels(s)}[args.corpus]()
+    if args.reunions:
+        voulues = {x.strip() for x in args.reunions.split(",")}
+        cas = [c for c in cas if c.identifiant in voulues]
+    manuelle = args.corpus == "reelles" and args.transcription == "manuelle"
+    if manuelle:
+        cas = cp.sur_transcription_manuelle(cas)
+    # Ce processus ne charge jamais Whisper : le LLM est seul en RAM pendant --generer.
+    reelles = args.corpus == "reelles"
+    if args.corpus == "fictif-audio":  # déjà rédigés dans l'interface : rien à générer ici
+        resultat = cp.lancer_application(cas, args.corpus, s,
+                                         cp.charger_relecture(cp.FICHIER_RELECTURE_AUDIO))
+    else:
+        resultat = cp.lancer(cas, args.corpus, s, generer=args.generer,
+                             journal=lambda m: print(m, flush=True), sans_indices=not manuelle,
+                             relecture=cp.charger_relecture() if reelles else None)
+    if args.corpus != "fictif":  # éléments produits à relire (les jugements faits sont gardés)
+        relecture = cp.fichier_relecture(args.corpus)
+        relecture.parent.mkdir(parents=True, exist_ok=True)
+        relecture.write_text(json.dumps(cp.paquet_relecture(resultat, relecture),
+                                        ensure_ascii=False, indent=2), encoding="utf-8")
+    sortie = Path(args.sortie)
+    sortie.mkdir(parents=True, exist_ok=True)
+    nom = f"extraction-{args.corpus}" + ("-manuelle" if manuelle else "")
+    (sortie / f"{nom}.md").write_text(cp.rapport_markdown(resultat), encoding="utf-8")
+    (sortie / f"{nom}.json").write_text(
+        json.dumps(cp.resume_json(resultat), ensure_ascii=False, indent=2), encoding="utf-8")
+    if args.corpus != "fictif" and not manuelle:
+        mesures = cp.mesures_transcription(cas)
+        (sortie / f"transcription-{args.corpus}.md").write_text(
+            cp.rapport_transcription(mesures, args.corpus), encoding="utf-8")
+        (sortie / f"transcription-{args.corpus}.json").write_text(
+            json.dumps({"genere_le": date.today().isoformat(), "reunions": mesures},
+                       ensure_ascii=False, indent=2), encoding="utf-8")
+    if reelles and not manuelle:
+        _enregistrer_comptes_rendus(resultat, s)
+    for systeme in cp.SYSTEMES:
+        if systeme in resultat.resultats:
+            t = resultat.total(systeme).taches
+            f1 = "-" if t.f1 is None else f"{t.f1:.2f}"
+            print(f"{cp.SYSTEMES[systeme]:>40} : F1 tâches {f1}")
+    print(f"Rapport : {sortie / (nom + '.md')}")
+    return 0
+
+
+def cmd_traiter(args: argparse.Namespace) -> int:
+    from datetime import date
+
+    from compte_rendu.traitement import traiter
+
+    s = get_settings()
+    if args.modele:
+        s = s.model_copy(update={"whisper_model": args.modele})
+    participants = [p.strip() for p in (args.participants or "").split(",") if p.strip()]
+    r = traiter(
+        Path(args.audio), args.titre, date.fromisoformat(args.date) if args.date else None,
+        participants, nb_locuteurs=args.locuteurs, diariser=not args.sans_locuteurs,
+        identifiant=args.identifiant, rediger=not args.sans_llm, settings=s,
+        journal=lambda m: print(m, flush=True),
+    )
+    print(f"Réunion enregistrée : {s.sorties_dir / r.identifiant}. À relire et valider dans "
+          "l'interface.")
+    return 0
+
+
 def cmd_reperer(args: argparse.Namespace) -> int:
     from collections import Counter
 
@@ -217,6 +267,8 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_verifier)
     p = sous.add_parser("init-db", help="créer la base SQLite")
     p.set_defaults(func=cmd_init_db)
+    p = sous.add_parser("api", help="lancer l'API locale utilisée par les workflows n8n")
+    p.set_defaults(func=cmd_api)
     p = sous.add_parser("modeles", help="télécharger les modèles de diarisation")
     p.set_defaults(func=cmd_modeles)
 
@@ -255,6 +307,35 @@ def main(argv: list[str] | None = None) -> int:
     p = sous.add_parser("reperer", help="étiqueter les phrases d'une transcription avec le lexique")
     p.add_argument("transcription", help="transcription (.txt ou .transcription.json)")
     p.set_defaults(func=cmd_reperer)
+
+    p = sous.add_parser("traiter", help="traiter une réunion de bout en bout (comme l'interface)")
+    p.add_argument("audio")
+    p.add_argument("--titre", required=True)
+    p.add_argument("--date", help="date de la réunion AAAA-MM-JJ (pour les échéances relatives)")
+    p.add_argument("--participants", help="prénoms séparés par des virgules")
+    p.add_argument("--locuteurs", type=int, help="nombre de locuteurs, s'il est connu")
+    p.add_argument("--sans-locuteurs", action="store_true", help="ne pas identifier qui parle")
+    p.add_argument("--sans-llm", action="store_true", help="s'arrêter après la transcription")
+    p.add_argument("--identifiant", help="nom du dossier dans data/sorties/ (défaut : date-titre)")
+    p.add_argument("--modele", help="surcharge CR_WHISPER_MODEL")
+    p.set_defaults(func=cmd_traiter)
+
+    p = sous.add_parser("evaluer", help="évaluer l'extraction (baseline, LLM, complétion)")
+    p.add_argument("--corpus", default="fictif", choices=["fictif", "fictif-audio", "reelles"],
+                   help="fictif : data/reunions (dialogues) ; fictif-audio : les mêmes, lues "
+                        "par des voix de synthèse et traitées dans l'interface ; reelles : "
+                        "data/reelles, déjà traitées avec « compte-rendu traiter »")
+    p.add_argument("--reunions", help="identifiants séparés par des virgules (défaut : toutes)")
+    p.add_argument("--generer", action="store_true",
+                   help="appeler le LLM pour les sorties manquantes (sinon : sorties gardées)")
+    p.add_argument("--modele", help="surcharge CR_OLLAMA_MODEL")
+    p.add_argument("--transcription", default="whisper", choices=["whisper", "manuelle"],
+                   help="réunions réelles : le système lit la transcription de Whisper (défaut) "
+                        "ou la transcription manuelle, pour isoler les erreurs de transcription "
+                        "(LLM avec indices seulement)")
+    p.add_argument("--sortie", default="docs/rapport/evaluation",
+                   help="dossier des tableaux (Markdown et JSON)")
+    p.set_defaults(func=cmd_evaluer)
 
     args = parser.parse_args(argv)
     return args.func(args)

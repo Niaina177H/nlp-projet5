@@ -1,0 +1,1476 @@
+{
+  "consigne": "Pour chaque élément produit (tâche ou décision), indiquer dans « annotation » le rang (à partir de 0) de l'élément annoté du même genre qui désigne la même action à faire ou la même décision, ou null s'il n'y en a pas. Ignorer le responsable, la date et le niveau de détail ; un élément trop général (« répartir les tâches ») ne correspond à rien. Plusieurs éléments produits peuvent désigner le même élément annoté. Les extraits produits viennent d'une transcription automatique, avec ses erreurs.",
+  "reunions": {
+    "reelle_02": {
+      "taches_annotees": [
+        "Lancer un sondage, par exemple sur les réseaux sociaux, pour savoir si l'événement intéresse, et ouvrir des préréservations (extrait : donc on met à dispo des préservations dès maintenants fait par anne)",
+        "Contacter les trois invités : Jeff Bezos d'abord par mail puis en le relançant jusqu'à ce qu'il réponde, la nièce directement (extrait : le contact des invités qui sera fait par maman)",
+        "Réserver une salle au Palais des congrès pour les deux jours, en faisant jouer le réseau pour l'obtenir (extrait : je m en occupe aller c'est pour christophe)"
+      ],
+      "decisions_annotees": [
+        "L'événement aura lieu le samedi 4 juin 2022, premier samedi de juin (extrait : juin le quatre alors ce sera le quatre parfait)",
+        "Les trois invités seront contactés par une seule et même personne (extrait : les trois personnes seront contactées par la même le même membre de ce de cette organisation)",
+        "Le sondage sur l'intérêt du public passe en premier, avant le contact des invités et la réservation de la salle (extrait : est-ce que ce serait pas carrément la première chose à faire en fait parce que si on contacte les invités si si si c'est la première chose à faire)",
+        "La salle retenue est le Palais des congrès (extrait : donc une salle palais des congrès)"
+      ],
+      "taches": [
+        {
+          "description": "Il faut",
+          "extrait_source": "Il faut",
+          "annotation": null,
+          "motif": "Fragment sans action.",
+          "douteux": false
+        },
+        {
+          "description": "Parce qu'en fait, il faut faire les choses.",
+          "extrait_source": "Parce qu'en fait, il faut faire les choses.",
+          "annotation": null,
+          "motif": "Phrase générale, aucune action identifiable.",
+          "douteux": false
+        },
+        {
+          "description": "ce serait carrément la première chose à faire, en fait ?",
+          "extrait_source": "ce serait carrément la première chose à faire, en fait ?",
+          "annotation": null,
+          "motif": "Ni la description ni l'extrait ne disent de quelle chose il s'agit (le sondage) : il faudrait le deviner.",
+          "douteux": false
+        },
+        {
+          "description": "Contacter les invités",
+          "extrait_source": "Choc, contact des invités. La date approximative de début et la personne qui sera en charge. Donc les invités ça va être les 3, les 3 personnes seront contactées par le même membre de cette organisation.",
+          "annotation": 1,
+          "motif": "Même action : contacter les trois invités.",
+          "douteux": false
+        },
+        {
+          "description": "Réservation d'une salle",
+          "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock.",
+          "annotation": 2,
+          "motif": "Même action : réserver une salle.",
+          "douteux": false
+        },
+        {
+          "description": "Lister les tâches",
+          "extrait_source": "Ce que je pourrais suggérer c'est peut-être déjà de lister les tâches.",
+          "annotation": null,
+          "motif": "Lister les tâches est une étape de la réunion, pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "si on doit réserver la salle et tout,",
+          "extrait_source": "si on doit réserver la salle et tout,",
+          "annotation": 2,
+          "motif": "Fragment conditionnel, mais l'action « réserver la salle » y est nommée en toutes lettres.",
+          "douteux": true
+        },
+        {
+          "description": "Réserver la salle",
+          "extrait_source": "Réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business.",
+          "annotation": 2,
+          "motif": "Même action : réserver la salle.",
+          "douteux": false
+        },
+        {
+          "description": "Contact des invités",
+          "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock.",
+          "annotation": 1,
+          "motif": "Même action : contacter les invités (l'extrait porte sur autre chose, mais la description est claire).",
+          "douteux": false
+        },
+        {
+          "description": "Ben, c'est dès maintenant, parce qu'il faudra contacter les invités",
+          "extrait_source": "Ben, c'est dès maintenant, parce qu'il faudra contacter les invités",
+          "annotation": 1,
+          "motif": "Phrase brute, mais « il faudra contacter les invités » nomme l'action.",
+          "douteux": false
+        },
+        {
+          "description": "Sondage",
+          "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock.",
+          "annotation": 0,
+          "motif": "Le sondage sur l'intérêt du public, précisé par l'extrait, est l'action principale de l'annotation.",
+          "douteux": false
+        },
+        {
+          "description": "Pré-réservation",
+          "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock.",
+          "annotation": 0,
+          "motif": "Les préréservations sont une partie essentielle de l'annotation (sondage et préréservations).",
+          "douteux": false
+        },
+        {
+          "description": "Faire des sondages pour pré-réservations",
+          "extrait_source": "On peut voudrait faire des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir.",
+          "annotation": 0,
+          "motif": "Même action : sondages et préréservations.",
+          "douteux": false
+        },
+        {
+          "description": "peut-être, il faut peut-être le prévoir.",
+          "extrait_source": "peut-être, il faut peut-être le prévoir.",
+          "annotation": null,
+          "motif": "Rien n'indique ce qu'il faut prévoir.",
+          "douteux": false
+        }
+      ],
+      "decisions": [
+        {
+          "description": "Définition de la date de l'événement : juin 2022, samedi du premier mois de juin",
+          "extrait_source": "Locuteur 1 : Alors du coup partageons nous et planifions nos tâches, en premier lieu peut-être qu'on va pouvoir définir la date définitive de l'événement, ça nous permettra ensuite de planifier nos tâches plus précisément, on verra. Donc on avait dit pour l'instant, on avait dit juin 2020. Samedi du mois de juin. Locuteur 2 : de juin en évitant un fait de la lycique. Locuteur 3 : pense qu'il vaut mieux prévoir début juin moi parce que après les feints d'année du mois de juin sont bien chargés. Promets samedi de juin.",
+          "annotation": 0,
+          "motif": "Formulation confuse, mais avec l'extrait on reconnaît le premier samedi de juin 2022, donc la date retenue.",
+          "douteux": true
+        },
+        {
+          "description": "Réserver la salle au Palais des congrès",
+          "extrait_source": "Réservation d'une salle. Donc, on avait dit la salle, c'était quoi, l'exemple que tu avais donné ? Palais des congrès. Palais des congrès, c'est pas mal, je pense. Ouais, c'est bien, oui. Donc, salle... Palais des congrès.",
+          "annotation": 3,
+          "motif": "Énonce le choix du Palais des congrès comme salle.",
+          "douteux": false
+        },
+        {
+          "description": "Contacter les invités en premier",
+          "extrait_source": "Si on part du principe qu'on est sûr d'avoir les invités, parce que ce serait dommage de réserver la salle et qu'on puisse peut-être avoir les invités en premier.",
+          "annotation": null,
+          "motif": "Contredit l'annotation 2, où le sondage passe avant le contact des invités.",
+          "douteux": false
+        },
+        {
+          "description": "Responsabilités : contact des invités : Marie, réservation d'une salle : Christophe, pré-réservation : Anne, sondage : Anne",
+          "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock. Locuteur 3 : Bon, je veux bien. Locuteur 1 : Donc, OK. Sonder et mettre à disposition des pré-réservations. Par Anne. Tock. Locuteur 4 : On me fait regarder, parce que si tu prends sondage, on ne pourra plus jouer au Monopoly. Locuteur 1 : Préservations. Tu veux que l'on va tricher ? Tout à l'heure. Locuteur 1 : Du coup, on va avoir une date approximative de début pour les préservations. Je pense... Est-ce qu'on peut le faire dès maintenant ? On peut peut-être le faire un peu plus proche de la date. Locuteur 3 : Ben, du coup, si on veut... Mais en même temps, c'est vrai que si on doit réserver la salle et tout, peut-être, il faut peut-être le prévoir. Bien avance. Locuteur 1 : Donc, c'est dès maintenant. Ben, c'est dès maintenant, parce qu'il faudra contacter les invités dès maintenant. C'est le plus important. Et le sondage, par contre, ne pas le dater sur la demande. Si il y a un truc comme ça qui se crée, est-ce que ça intervient les gens ? Tock. OK. Donc, on met à disposition des pré-réservations. Dès maintenant, on fait par Anne. Et on ne le date pas. OK. Tu veux que... Ensuite, donc, en deuxième, on aurait le contact des invités qui ne seraient pas maman. Donc, là, on aurait des personnes qui vont revenir, des invités à mettre en contact. Et enfin, on peut rêver sur la salle, je pense.",
+          "annotation": null,
+          "motif": "Répartition des responsables ; n'énonce pas que les trois invités sont contactés par une seule personne.",
+          "douteux": false
+        },
+        {
+          "description": "Faire des sondages pour pré-réservations",
+          "extrait_source": "On peut voudrait faire des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir.",
+          "annotation": null,
+          "motif": "Dit de faire un sondage, sans dire qu'il passe en premier, ce qui est l'objet de l'annotation 2.",
+          "douteux": true
+        },
+        {
+          "description": "Choix de la date : 3 semaines minimum avant l'événement",
+          "extrait_source": "Locuteur 1 : Choisir une date dans 3 semaines au minimum, ça va, on a 3 semaines minimum.",
+          "annotation": null,
+          "motif": "Contrainte de délai, pas la date retenue.",
+          "douteux": false
+        },
+        {
+          "description": "Liste des tâches à réaliser : contact des invités, réservation d'une salle, pré-réservation, sondage",
+          "extrait_source": "Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock.",
+          "annotation": null,
+          "motif": "Liste de tâches, aucune décision annotée n'y est énoncée.",
+          "douteux": false
+        }
+      ]
+    },
+    "reelle_03": {
+      "taches_annotees": [
+        "Inviter six artistes, trois de jazz et trois de rock (extrait : on doit inviter six artistes)"
+      ],
+      "decisions_annotees": [
+        "Les deux genres du festival sont le jazz et le rock (extrait : du coup on part on part sur jazz rock)",
+        "Les genres se suivent sans se mélanger, le rock passe à la fin du festival (extrait : et tant qu à faire mettre le rock à la fin)",
+        "Les groupes se succèdent en roulement, sur un festival plus court mais plus intense (extrait : ouais avec un roulement ouais ok je suis chaud)",
+        "Durée du festival : « deux jours deux jours » au lieu de trois jours de jazz et trois jours de rock (extrait : on partirait sur deux jours euh deux jours)"
+      ],
+      "taches": [
+        {
+          "description": "Je ne sais plus exactement le nom mais il faut les inviter, ils sont super.",
+          "extrait_source": "Je ne sais plus exactement le nom mais il faut les inviter, ils sont super.",
+          "annotation": null,
+          "motif": "Inviter un groupe précis, non nommé, n'est qu'un cas particulier de l'invitation des six artistes.",
+          "douteux": true
+        },
+        {
+          "description": "Programmer les horaires (14h-1h du matin)",
+          "extrait_source": "Locuteur 1 : Non mais pareil il y a différents types de concerts. Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement.",
+          "annotation": null,
+          "motif": "Programmer les horaires n'est pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Programmer les concerts (matin, après-midi, soir)",
+          "extrait_source": "Locuteur 1 : Non mais ça trois jours c'est encore à débattre etc. Parce que pour trois jours il faut combler. Parce qu'un concert ça dure combien de temps. Soit peut-être deux heures en max. Du coup on ferait peut-être deux jours deux jours.",
+          "annotation": null,
+          "motif": "Programmer les concerts dans la journée n'est pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Programmer les jours (2 jours, 4 jours)",
+          "extrait_source": "Locuteur 3 : Comme ça le mat... Il dort. On va faire très long. Non mais pareil il y a différents types de concerts. Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement.",
+          "annotation": null,
+          "motif": "Programmer les jours n'est pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Et il est temps qu'à faire mettre le rock à la fin parce que je pense qu'ils vont foutre le bordel.",
+          "extrait_source": "Et il est temps qu'à faire mettre le rock à la fin parce que je pense qu'ils vont foutre le bordel.",
+          "annotation": null,
+          "motif": "Placer le rock à la fin est annoté comme décision, pas comme tâche.",
+          "douteux": false
+        },
+        {
+          "description": "Inviter un groupe de jazz",
+          "extrait_source": "C'est peut-être le plus propice.",
+          "annotation": null,
+          "motif": "Un seul groupe de jazz sur six artistes : partie trop réduite de l'annotation, et l'extrait ne parle pas d'invitation.",
+          "douteux": true
+        },
+        {
+          "description": "puis il faut compter une pause.",
+          "extrait_source": "puis il faut compter une pause.",
+          "annotation": null,
+          "motif": "Compter une pause n'est pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Inviter un groupe de jazz",
+          "extrait_source": "Moi je pense que c'est une bonne idée jazz rock du coup.",
+          "annotation": null,
+          "motif": "Un seul groupe de jazz sur six artistes : partie trop réduite de l'annotation, et l'extrait ne parle pas d'invitation.",
+          "douteux": true
+        },
+        {
+          "description": "Programmer les artistes (groupe connus, moins connus)",
+          "extrait_source": "Locuteur 3 : Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement.",
+          "annotation": null,
+          "motif": "Programmer les artistes selon leur notoriété n'est pas les inviter.",
+          "douteux": false
+        },
+        {
+          "description": "Inviter un groupe de jazz",
+          "extrait_source": "En effet on peut peut-être...",
+          "annotation": null,
+          "motif": "Un seul groupe de jazz sur six artistes : partie trop réduite de l'annotation, et l'extrait ne parle pas d'invitation.",
+          "douteux": true
+        },
+        {
+          "description": "Donc il faut voir aussi comment fait notre emploi du temps de la journée.",
+          "extrait_source": "Donc il faut voir aussi comment fait notre emploi du temps de la journée.",
+          "annotation": null,
+          "motif": "Organiser l'emploi du temps de la journée n'est pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Inviter un groupe de jazz",
+          "extrait_source": "Je pense que la meilleure plage horaire pour les concerts serait peut-être 14h peut-être 1h du matin.",
+          "annotation": null,
+          "motif": "Un seul groupe de jazz sur six artistes : partie trop réduite de l'annotation, et l'extrait ne parle pas d'invitation.",
+          "douteux": true
+        },
+        {
+          "description": "Parce qu'on peut on doit inviter six artistes.",
+          "extrait_source": "Parce qu'on peut on doit inviter six artistes.",
+          "annotation": 0,
+          "motif": "Phrase brute, mais « on doit inviter six artistes » est l'action annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Inviter un groupe de jazz",
+          "extrait_source": "C'est peut-être pas le concert le matin je sais pas.",
+          "annotation": null,
+          "motif": "Un seul groupe de jazz sur six artistes : partie trop réduite de l'annotation, et l'extrait ne parle pas d'invitation.",
+          "douteux": true
+        },
+        {
+          "description": "Inviter les artistes (Spring Off)",
+          "extrait_source": "Locuteur 4 : Moi je pense que c'est une bonne idée jazz rock du coup. On partait sur jazz rock. Du coup mais qui reste quand même du rock avec du coup ce que tu disais un style un peu grune je sais pas quoi. Parce que moi c'est ce que je connais le mieux en soi.",
+          "annotation": 0,
+          "motif": "« Inviter les artistes » est l'action annotée, même si un seul groupe est cité entre parenthèses.",
+          "douteux": true
+        }
+      ],
+      "decisions": [
+        {
+          "description": "Discussion sur la programmation des horaires (14h-1h du matin)",
+          "extrait_source": "Locuteur 1 : Non mais pareil il y a différents types de concerts. Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement.",
+          "annotation": null,
+          "motif": "Discussion sur les horaires, qui ne font l'objet d'aucune décision annotée.",
+          "douteux": false
+        },
+        {
+          "description": "coup on part sur jazz rock.",
+          "extrait_source": "coup on part sur jazz rock.",
+          "annotation": 0,
+          "motif": "Même décision : partir sur jazz et rock.",
+          "douteux": false
+        },
+        {
+          "description": "La décision de faire un festival de jazz et rock sur deux jours",
+          "extrait_source": "Parce qu'on peut on doit inviter six artistes.",
+          "annotation": 0,
+          "motif": "Énonce le choix du jazz et du rock ; « sur deux jours » recoupe aussi l'annotation 3, dont la durée est ambiguë.",
+          "douteux": true
+        },
+        {
+          "description": "Proposition de faire trois jours de jazz et trois jours de rock",
+          "extrait_source": "Locuteur 1 : Après rien ne nous empêche sur le festival de faire les trois premiers jours un genre et trois autres un genre c'est par exemple si on fait un festival sur six jours.",
+          "annotation": null,
+          "motif": "Proposition abandonnée, contraire à l'annotation 3.",
+          "douteux": false
+        },
+        {
+          "description": "Discussion sur la programmation des jours (2 jours, 4 jours)",
+          "extrait_source": "Locuteur 3 : Comme ça le mat... Il dort. On va faire très long. Non mais pareil il y a différents types de concerts. Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement.",
+          "annotation": null,
+          "motif": "Mentionne une discussion entre 2 et 4 jours sans dire la durée retenue.",
+          "douteux": true
+        },
+        {
+          "description": "La décision de faire un festival de jazz et rock sur deux jours",
+          "extrait_source": "Je pense que la meilleure plage horaire pour les concerts serait peut-être 14h peut-être 1h du matin.",
+          "annotation": 0,
+          "motif": "Énonce le choix du jazz et du rock ; « sur deux jours » recoupe aussi l'annotation 3, dont la durée est ambiguë.",
+          "douteux": true
+        },
+        {
+          "description": "La décision de faire un festival de jazz et rock sur deux jours",
+          "extrait_source": "Il y avait surtout en fait des jeunes entre peut-être 15 et 25 ans en fait.",
+          "annotation": 0,
+          "motif": "Énonce le choix du jazz et du rock ; « sur deux jours » recoupe aussi l'annotation 3, dont la durée est ambiguë.",
+          "douteux": true
+        },
+        {
+          "description": "Discussion sur la programmation des artistes (groupe connus, moins connus)",
+          "extrait_source": "Locuteur 3 : Il y a des pauses entre temps. Il y a des diverses artistes. Peut-être qu'on fait un festival plus court mais plus intense en termes de... Ouais avec un roulement.",
+          "annotation": null,
+          "motif": "Discussion sur la notoriété des artistes ; la description n'énonce pas le roulement présent dans l'extrait.",
+          "douteux": false
+        },
+        {
+          "description": "Discussion sur la programmation des concerts (matin, après-midi, soir)",
+          "extrait_source": "Locuteur 1 : Non mais ça trois jours c'est encore à débattre etc. Parce que pour trois jours il faut combler. Parce qu'un concert ça dure combien de temps. Soit peut-être deux heures en max. Du coup on ferait peut-être deux jours deux jours.",
+          "annotation": null,
+          "motif": "Discussion sur les moments de la journée ; la description n'énonce pas la durée présente dans l'extrait.",
+          "douteux": false
+        }
+      ]
+    },
+    "reelle_04": {
+      "taches_annotees": [
+        "Fixer l'ordre de projection des films (seul Titanic est placé, en dernier) (extrait : tu notes et après on va rediscuter le choix)"
+      ],
+      "decisions_annotees": [
+        "Un seul genre est gardé, l'historique : le suspense n'est plus un genre à part (extrait : autant rester plutôt peut-être que sur l historique)",
+        "Titanic complète la sélection, arrêtée à neuf films sans dixième : Amadeus, Pasteur, Charlemagne, Départ en Syrie, Le Dictateur, Les Temps modernes, Frida Kahlo, Rosa Parks et Titanic (extrait : c'est bon neuf on on part sur ceux-là)",
+        "Des pauses avec de petits événements (intermèdes) sont prévues entre les films (extrait : on pourrait avoir des petits én- événements entre chaque film)",
+        "Titanic sera projeté en dernier (extrait : à part qu on finirait sur titanic)",
+        "Les projections sont tout public, sans limite d'âge pour les enfants (extrait : du coup c'est tout public oui c'est tout public oui)",
+        "L'événement aura lieu dans un cinéma art déco, une petite salle plus intimiste et conviviale (extrait : on partirait sur un genre historique dans un cinéma d art déco)"
+      ],
+      "taches": [
+        {
+          "description": "Comment l'action d'une personne simple a changé une vision du monde ?",
+          "extrait_source": "Comment l'action d'une personne simple a changé une vision du monde ?",
+          "annotation": null,
+          "motif": "Question sur le thème d'un film, pas une action.",
+          "douteux": false
+        },
+        {
+          "description": "Écrire les films",
+          "extrait_source": "J'envoie les films, (phrase 30)",
+          "annotation": null,
+          "motif": "Noter les films n'est pas fixer leur ordre.",
+          "douteux": false
+        },
+        {
+          "description": "qu'il faut tenir, mais comme tout le monde.",
+          "extrait_source": "qu'il faut tenir, mais comme tout le monde.",
+          "annotation": null,
+          "motif": "Remarque sur la durée, pas une action.",
+          "douteux": false
+        },
+        {
+          "description": "Écrire l'ordre des films",
+          "extrait_source": "À part qu'on finit les sortes titaniques, oui, histoire d'endormir à la fin. (phrase 109)",
+          "annotation": 0,
+          "motif": "Même action : établir l'ordre des films, avec l'extrait sur Titanic à la fin.",
+          "douteux": false
+        },
+        {
+          "description": "Peut-être qu'il faudrait un sujet plus actuel.",
+          "extrait_source": "Peut-être qu'il faudrait un sujet plus actuel.",
+          "annotation": null,
+          "motif": "Suggestion de sujet, sans tâche annotée correspondante.",
+          "douteux": false
+        },
+        {
+          "description": "il faut y penser.",
+          "extrait_source": "il faut y penser.",
+          "annotation": null,
+          "motif": "Rien n'indique à quoi il faut penser.",
+          "douteux": false
+        },
+        {
+          "description": "Écrire comment Park",
+          "extrait_source": "Et alors on finit par quelque chose de plus ? Il y a a deux encore. (phrase 27)",
+          "annotation": null,
+          "motif": "Question d'orthographe d'un nom, pas une tâche annotée.",
+          "douteux": false
+        }
+      ],
+      "decisions": [
+        {
+          "description": "Maintenir l'idée d'intégrer l'action d'une personne simple dans la réflexion",
+          "extrait_source": "Oui. Et vous voulez les mettre d'affilés ? Deux sur les femmes après ? Non peut-être alternées ou... (phrase 6)",
+          "annotation": null,
+          "motif": "Idée sur le thème d'un film, sans décision annotée correspondante.",
+          "douteux": false
+        },
+        {
+          "description": "Proposer de choisir un sujet plus actuel",
+          "extrait_source": "Alors, peut-être pas ce qu'on a déjà vu, mais en tout cas... (phrase 70)",
+          "annotation": null,
+          "motif": "Suggestion d'un sujet plus actuel, non retenue et non annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Proposer de mettre en place des événements entre chaque film",
+          "extrait_source": "Donc, on pourrait avoir des petits événements entre chaque film de Termed. (phrase 109)",
+          "annotation": 2,
+          "motif": "Même décision : de petits événements entre les films.",
+          "douteux": false
+        },
+        {
+          "description": "Maintenir l'idée d'intégrer l'histoire et le suspense alternés",
+          "extrait_source": "Donc autant rester plutôt peut-être que sur l'historique. (phrase 46)",
+          "annotation": null,
+          "motif": "Contredit l'annotation 0 : le suspense est abandonné comme genre, pas alterné avec l'historique.",
+          "douteux": false
+        }
+      ]
+    },
+    "reelle_05": {
+      "taches_annotees": [
+        "Contacter le lycée pour savoir si la journée de l'écologie peut s'y tenir (extrait : donc ça je peux m en charger parce que ben je connais)",
+        "Contacter les intervenants qui feront les conférences (extrait : ben à la limite ça m intéresserait de contacter les intervenants)",
+        "Faire les posters et les faire imprimer (extrait : ben je m occupe aussi euh enfin je m occupe de les faire et euh je dirais les imprimer euh)",
+        "Se renseigner sur le prix des posters sur tissu et dire aux autres s'il est trop élevé, auquel cas les posters seront en papier (extrait : euh bon je m occupe de regarder le prix)",
+        "Acheter le matériel des jeux de rôle et des fresques puis le fabriquer lors d'un petit atelier, travail confié à des bénévoles (extrait : on peut envoyer des bénévoles aller acheter et euh)",
+        "Prévenir à l'avance la ferme voisine, voire lui commander les produits, pour qu'elle fournisse l'événement (extrait : après comme elle est petite faudrait peut-être la prévenir un peu en avance pour euh)"
+      ],
+      "decisions_annotees": [
+        "La journée de l'écologie aura lieu le 10 mai (extrait : voilà dix mai)",
+        "L'achat et la fabrication du matériel des jeux de rôle et des fresques sont confiés aux bénévoles (extrait : donc envoyer les bénévoles)"
+      ],
+      "taches": [
+        {
+          "description": "Contacter le lycée pour l'événement",
+          "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Du coup je peux m'en charger puisque je connais.",
+          "annotation": 0,
+          "motif": "Même action : contacter le lycée.",
+          "douteux": false
+        },
+        {
+          "description": "Imprimer et imprimer des posters",
+          "extrait_source": "Il faut voir combien est-ce qu'on en fait sur quel thème je m'occupe de les faire et je dirais les imprimer pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu'on pourrait utiliser à chaque évènement. Il existe même des posters qui sont sur tissu ça peut le rémoindre pour le coup. Je m'occupe de regarder le prix je vous dis si c'est vraiment trop cher en tissu on les fait en papier basique prendre du papier recyclé.",
+          "annotation": 2,
+          "motif": "Même action : imprimer les posters.",
+          "douteux": false
+        },
+        {
+          "description": "Après il faut voir combien est-ce qu'on en fait sur quel thème",
+          "extrait_source": "Après il faut voir combien est-ce qu'on en fait sur quel thème",
+          "annotation": null,
+          "motif": "Question sur le nombre et le thème, sans nommer les posters ni l'action de les faire.",
+          "douteux": false
+        },
+        {
+          "description": "Contacter le lycée pour savoir si c'est possible de faire l'événement là-bas",
+          "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Donc ça je peux m'en charger puisque je connais.",
+          "annotation": 0,
+          "motif": "Même action : contacter le lycée pour savoir si c'est possible.",
+          "douteux": false
+        },
+        {
+          "description": "Contacter les intervenants pour les conférences",
+          "extrait_source": "La mythe ça m'intéresserait de contacter les intervenants qui vont faire des conférences. Après justement discuter quels intervenants on prendrait si on prend des scientifiques ou des personnes qui gèrent des associations spécialisées là-dedans comme Greenpeace ou encore d'autres.",
+          "annotation": 1,
+          "motif": "Même action : contacter les intervenants des conférences.",
+          "douteux": false
+        },
+        {
+          "description": "il faut juste que quelqu'un aille acheter on peut envoyer des bénévoles à les acheter",
+          "extrait_source": "il faut juste que quelqu'un aille acheter on peut envoyer des bénévoles à les acheter",
+          "annotation": 4,
+          "motif": "Envoyer des bénévoles acheter est l'action principale de l'annotation, bien que le matériel ne soit pas nommé.",
+          "douteux": true
+        },
+        {
+          "description": "premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible",
+          "extrait_source": "premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible",
+          "annotation": 0,
+          "motif": "Même action : contacter le lycée.",
+          "douteux": false
+        },
+        {
+          "description": "il faudrait peut-être l'après-venir un peu en avance pour.",
+          "extrait_source": "il faudrait peut-être l'après-venir un peu en avance pour.",
+          "annotation": null,
+          "motif": "Le verbe est déformé et la ferme n'est pas nommée : il faut deviner qu'il s'agit de la prévenir.",
+          "douteux": true
+        },
+        {
+          "description": "Alors on doit commencer par",
+          "extrait_source": "Alors on doit commencer par",
+          "annotation": null,
+          "motif": "Fragment sans action.",
+          "douteux": false
+        },
+        {
+          "description": "Imprimer des posters",
+          "extrait_source": "Je m'occupe de les imprimer pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu'on pourrait utiliser à chaque évènement.",
+          "annotation": 2,
+          "motif": "Même action : imprimer les posters.",
+          "douteux": false
+        },
+        {
+          "description": "Fournir des jeux de roule",
+          "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Du coup on va devoir un peu se répartir les tâches, on avait parlé de posters, on avait parlé de petites activités, on avait parlé de conférences, il faut voir un peu qui veut prendre en charge.",
+          "annotation": null,
+          "motif": "« Fournir des jeux de rôle » évoque l'annotation 4 sans dire acheter ni fabriquer le matériel, et l'extrait n'en parle pas.",
+          "douteux": true
+        },
+        {
+          "description": "Acheter et fabriquer le matériel pour les jeux de roule",
+          "extrait_source": "Je pense que c'est vrai que si on met les conférences ce serait bien de le faire le matin. Et que l'après-midi il y ait des activités parce que si on s'arrisse à être ré-barbatifs. Après ce qu'on peut faire c'est avoir tout ce qu'est scientifique tout ce qu'est scientifique un peu le matin paraît pour faire des conférences et pour les gens qui viennent d'assaut les avoir pour nous organiser par exemple les débats les activités comme ça ça fait un truc plus ludique et parce que je vois mal quelqu'un de un scientifique venir organiser ça et alors qu'une association ils ont peut-être plus l'habitude de faire ce genre d'activité. Moi ça ne me dérange pas de faire les posters personnellement. Après il faut voir combien est-ce qu'on en fait sur quel thème je m'occupe de les faire et je dirais les imprimer pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu'on pourrait utiliser à chaque évènement. Il existe même des posters qui sont sur tissu ça peut le rémoindre pour le coup. Je m'occupe de regarder le prix je vous dis si c'est vraiment trop cher en tissu on les fait en papier basique prendre du papier recyclé.",
+          "annotation": 4,
+          "motif": "Même action : acheter et fabriquer le matériel des jeux de rôle.",
+          "douteux": false
+        },
+        {
+          "description": "Commander des produits de la ferme",
+          "extrait_source": "Il y a une ferme pas loin qui je pense peut nous fournir pour l'événement. Ok. Après comme elle est petite il faudrait peut-être l'après-venir un peu en avance pour.",
+          "annotation": 5,
+          "motif": "Commander à la ferme fait partie de l'annotation, et l'extrait parle de la prévenir à l'avance.",
+          "douteux": false
+        },
+        {
+          "description": "parlé de conférences, il faut voir un peu qui veut prendre en change.",
+          "extrait_source": "parlé de conférences, il faut voir un peu qui veut prendre en change.",
+          "annotation": null,
+          "motif": "Répartition générale des tâches.",
+          "douteux": false
+        },
+        {
+          "description": "Organiser un atelier pour les bénévoles",
+          "extrait_source": "Je pense que il faut juste que quelqu'un aille acheter on peut envoyer des bénévoles à les acheter et se faire un petit atelier pour créer tout le matériel un peu qu'on utilisera non donc envoyer les bénévoles.",
+          "annotation": 4,
+          "motif": "L'atelier de fabrication du matériel, précisé par l'extrait, est une partie essentielle de l'annotation.",
+          "douteux": false
+        },
+        {
+          "description": "Après il faut voir en fait si c'est possible avec le temps.",
+          "extrait_source": "Après il faut voir en fait si c'est possible avec le temps.",
+          "annotation": null,
+          "motif": "Remarque générale sur le temps disponible.",
+          "douteux": false
+        }
+      ],
+      "decisions": [
+        {
+          "description": "Organisation des activités",
+          "extrait_source": "Du coup il faut voir un peu qui veut prendre en charge. Après il faut voir en fait si c'est possible avec le temps. La place que ça prendra parce que je pense que si on met les conférences ce serait bien de le faire le matin. Et que l'après-midi il y ait des activités parce que si on s'arrisse à être ré-barbatifs.",
+          "annotation": null,
+          "motif": "Trop général, aucune décision annotée sur les activités.",
+          "douteux": false
+        },
+        {
+          "description": "Imprimer et imprimer des posters",
+          "extrait_source": "Il faut voir combien est-ce qu'on en fait sur quel thème je m'occupe de les faire et je dirais les imprimer pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu'on pourrait utiliser à chaque évènement. Il existe même des posters qui sont sur tissu ça peut le rémoindre pour le coup.",
+          "annotation": null,
+          "motif": "Les posters sont annotés comme tâche, pas comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Commander des produits de la ferme",
+          "extrait_source": "Il y a une ferme pas loin qui je pense peut nous fournir pour l'événement. Ok. Après comme elle est petite il faudrait peut-être l'après-venir un peu en avance pour.",
+          "annotation": null,
+          "motif": "La ferme est annotée comme tâche, pas comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Contact avec le lycée pour la possibilité de l'événement",
+          "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Donc ça je peux m'en charger puisque je connais.",
+          "annotation": null,
+          "motif": "Le contact avec le lycée est annoté comme tâche, pas comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Répartir les tâches",
+          "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Du coup on va devoir un peu se répartir les tâches, on avait parlé de posters, on avait parlé de petites activités, on avait parlé de conférences, il faut voir un peu qui veut prendre en charge.",
+          "annotation": null,
+          "motif": "Trop général.",
+          "douteux": false
+        },
+        {
+          "description": "Imprimer des posters",
+          "extrait_source": "Il existe même des posters qui sont sur tissu ça peut le rémoindre pour le coup. Je m'occupe de regarder le prix je vous dis si c'est vraiment trop cher en tissu on les fait en papier basique prendre du papier recyclé.",
+          "annotation": null,
+          "motif": "Les posters sont annotés comme tâche, pas comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Contacter le lycée pour l'événement",
+          "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Du coup je peux m'en charger puisque je connais.",
+          "annotation": null,
+          "motif": "Le contact avec le lycée est annoté comme tâche, pas comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Choisir une date pour l'événement",
+          "extrait_source": "Alors on doit commencer par choisir une date de l'événement qui ne sera pas le dimé parce que ça doit être dans trois semaines maximum, minimum, ça peut être le dimé.",
+          "annotation": null,
+          "motif": "Dit de choisir une date sans donner la date retenue.",
+          "douteux": false
+        },
+        {
+          "description": "Organiser un atelier pour les bénévoles",
+          "extrait_source": "Je pense que il faut juste que quelqu'un aille acheter on peut envoyer des bénévoles à les acheter et se faire un petit atelier pour créer tout le matériel un peu qu'on utilisera non donc envoyer les bénévoles.",
+          "annotation": 1,
+          "motif": "Avec l'extrait (« envoyer les bénévoles »), on reconnaît l'achat et la fabrication confiés aux bénévoles, bien que la description ne cite que l'atelier.",
+          "douteux": true
+        },
+        {
+          "description": "Organiser des conférences et activités",
+          "extrait_source": "Au mieux en fait je pense que ce serait bien d'avoir les deux. Après il faut voir en fait si c'est possible avec le temps. La place que ça prendra parce que je pense que si on met les conférences ce serait bien de le faire le matin. Et que l'après-midi il y ait des activités parce que si on s'arrisse à être ré-barbatifs.",
+          "annotation": null,
+          "motif": "Organisation générale des conférences et activités, non annotée comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Contacter les intervenants pour les conférences",
+          "extrait_source": "La mythe ça m'intéresserait de contacter les intervenants qui vont faire des conférences. Après justement discuter quels intervenants on prendrait si on prend des scientifiques ou des personnes qui gèrent des associations spécialisées là-dedans comme Greenpeace ou encore d'autres.",
+          "annotation": null,
+          "motif": "Le contact avec les intervenants est annoté comme tâche, pas comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Fournir une ferme locale",
+          "extrait_source": "Est-ce qu'il y a quelqu'un qui connaît qu'il y a une ferme aux alentours ?",
+          "annotation": null,
+          "motif": "La ferme est annotée comme tâche, pas comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Acheter et fabriquer le matériel pour les jeux de roule",
+          "extrait_source": "Je pense que c'est vrai que si on met les conférences ce serait bien de le faire le matin. Et que l'après-midi il y ait des activités parce que si on s'arrisse à être ré-barbatifs. Après ce qu'on peut faire c'est avoir tout ce qu'est scientifique tout ce qu'est scientifique un peu le matin paraît pour faire des conférences et pour les gens qui viennent d'assaut les avoir pour nous organiser par exemple les débats les activités comme ça ça fait un truc plus ludique et parce que je vois mal quelqu'un de un scientifique venir organiser ça et alors qu'une association ils ont peut-être plus l'habitude de faire ce genre d'activité. Moi ça ne me dérange pas de faire les posters personnellement. Après il faut voir combien est-ce qu'on en fait sur quel thème je m'occupe de les faire et je dirais les imprimer pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu'on pourrait utiliser à chaque évènement. Il existe même des posters qui sont sur tissu ça peut le rémoindre pour le coup. Je m'occupe de regarder le prix je vous dis si c'est vraiment trop cher en tissu on les fait en papier basique prendre du papier recyclé.",
+          "annotation": null,
+          "motif": "Même matériel que l'annotation 1, mais ni la description ni l'extrait ne disent que le travail est confié aux bénévoles, ce qui est la décision.",
+          "douteux": true
+        }
+      ]
+    },
+    "reelle_06": {
+      "taches_annotees": [
+        "Prendre rendez-vous avec la salle : dates disponibles et entreprises avec lesquelles elle travaille (bar, sécurité, ménage, son) (extrait : ça je peux m en charger euh amorcer on va dire euh les premières communications avec la salle)",
+        "Contacter les deux têtes d'affiche pour connaître leurs plannings et leurs disponibilités de l'année prochaine (extrait : tu t'en charges euh de cette tâche euh je me charge oui éventuellement de ça)",
+        "S'occuper de la location et du transport du matériel, dont les instruments spécifiques demandés par les artistes (extrait : je m'en charge ça ça tu t en charges alors hein)",
+        "Organiser le recrutement et la formation des stagiaires ou bénévoles qui assisteront pendant l'événement (extrait : recrutement je pense que c'est moi qui s en charge)",
+        "Voir le comptable de l'association pour connaître le budget disponible et le budget prévisionnel (extrait : une des tâches ça serait quand même de de voir le comptable)"
+      ],
+      "decisions_annotees": [
+        "Les préparatifs commencent dès maintenant, six mois avant le concert (extrait : il faut commencer euh ben là quasiment là maintenant quoi six mois avant moi je dirais ouais ouais d'accord)",
+        "Chaque tâche a un responsable, qui peut ensuite la déléguer (extrait : l idée c'est pour avoir quelqu'un qui est responsable à ce niveau là voilà et après tu peux déléguer)"
+      ],
+      "taches": [
+        {
+          "description": "Déléguer certaines tâches à des stagiaires ou des bénévoles",
+          "extrait_source": "Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Et après tu peux déléguer... Parce que moi aussi je vais parler de... Pas de problème. Parce qu'il y a cette boîte qui s'en charge assez niveau-là. Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": null,
+          "motif": "Principe de délégation, pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Tâche à être prise en charge par Simon",
+          "extrait_source": "Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger.",
+          "annotation": null,
+          "motif": "N'indique pas quelle tâche.",
+          "douteux": false
+        },
+        {
+          "description": "Déterminer le niveau de responsabilité de chaque personne",
+          "extrait_source": "Et après tu peux déléguer... Parce que moi aussi je vais parler de... Pas de problème. Parce qu'il y a cette boîte qui s'en charge assez niveau-là. Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": null,
+          "motif": "Aucune tâche annotée sur le niveau de responsabilité.",
+          "douteux": false
+        },
+        {
+          "description": "Parce que s'il faut les fromer...",
+          "extrait_source": "Parce que s'il faut les fromer...",
+          "annotation": null,
+          "motif": "Fragment déformé, l'action n'est pas reconnaissable.",
+          "douteux": false
+        },
+        {
+          "description": "Contacter des entreprises pour la sécurité, le bar, le ménage et les ingénieurs du son",
+          "extrait_source": "Donc savoir si c'est à nous de communiquer avec ces autres entreprises, par exemple pour la sécurité, pour le bar, pour le ménage, pour les ingénieurs du son, est-ce que c'est la salle qui s'occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge.",
+          "annotation": null,
+          "motif": "Contacter les entreprises n'est pas se renseigner auprès de la salle, et cela dépend de la réponse de la salle.",
+          "douteux": true
+        },
+        {
+          "description": "Parce que moi aussi je vais parler de...",
+          "extrait_source": "Parce que moi aussi je vais parler de...",
+          "annotation": null,
+          "motif": "Fragment sans action.",
+          "douteux": false
+        },
+        {
+          "description": "Il faut se caniser à ce niveau-là, comment on va recoutement,",
+          "extrait_source": "Il faut se caniser à ce niveau-là, comment on va recoutement,",
+          "annotation": null,
+          "motif": "Phrase déformée : il faut deviner « s'organiser » et « recrutement » pour y voir l'annotation 3.",
+          "douteux": true
+        },
+        {
+          "description": "Là aussi il faut voir à",
+          "extrait_source": "Là aussi il faut voir à",
+          "annotation": null,
+          "motif": "Fragment sans action.",
+          "douteux": false
+        },
+        {
+          "description": "Commencer à réfléchir à la communication pour l'événement",
+          "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement. Et donc au niveau de la communication, en parallèle tout de suite, mais ça peut être carrément quelqu'un de l'association, prendre un premier contact avec nos deux têtes d'affiche, donc avec nos deux gros artistes. Et c'est toi qui t'en charge ? Je me charge oui éventuellement de ça. Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Parce que moi aussi je vais parler de... Moi je vais dire l'occasion de matériel. Donc il faut voir aussi à ce niveau-là. Là aussi il faut voir à ce niveau-là. Là je pense que ça aussi, il faut voir ça six mois avant. Ça, tu t'en charges alors? Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": null,
+          "motif": "Réfléchir à la communication est trop général ; le contact avec les têtes d'affiche n'apparaît que dans un extrait qui couvre plusieurs tâches.",
+          "douteux": true
+        },
+        {
+          "description": "Réservé la salle et vérifier si elle travaille avec d'autres entreprises",
+          "extrait_source": "Je pense qu'il faut voir si cette salle travaille par exemple avec d'autres associations, par exemple souvent le bar, c'est une autre entreprise que la salle elle-même. Donc savoir si c'est à nous de communiquer avec ces autres entreprises, par exemple pour la sécurité, pour le bar, pour le ménage, pour les ingénieurs du son, est-ce que c'est la salle qui s'occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge.",
+          "annotation": 0,
+          "motif": "Même action : voir la réservation avec la salle et les entreprises avec lesquelles elle travaille.",
+          "douteux": false
+        },
+        {
+          "description": "Il faut commencer là, quasiment là maintenant.",
+          "extrait_source": "Il faut commencer là, quasiment là maintenant.",
+          "annotation": null,
+          "motif": "Porte sur le moment de commencer, annoté comme décision et non comme tâche.",
+          "douteux": false
+        },
+        {
+          "description": "Déterminer le niveau de responsabilité de la sous-traitance",
+          "extrait_source": "Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": null,
+          "motif": "La description parle de sous-traitance, pas de voir le comptable, qui n'apparaît que dans l'extrait.",
+          "douteux": false
+        },
+        {
+          "description": "Déterminer combien de personnes seront nécessaires pour le recrutement",
+          "extrait_source": "Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": 3,
+          "motif": "Définir le nombre de personnes à recruter fait partie de l'organisation du recrutement, que l'extrait décrit en entier.",
+          "douteux": true
+        },
+        {
+          "description": "Je pense qu'il faut voir si cette salle travaille par exemple avec d'autres associations,",
+          "extrait_source": "Je pense qu'il faut voir si cette salle travaille par exemple avec d'autres associations,",
+          "annotation": 0,
+          "motif": "Voir avec qui la salle travaille est une partie essentielle de l'annotation.",
+          "douteux": false
+        },
+        {
+          "description": "Là je pense que ça aussi, il faut voir ça six mois avant.",
+          "extrait_source": "Là je pense que ça aussi, il faut voir ça six mois avant.",
+          "annotation": null,
+          "motif": "Rien n'indique ce qu'il faut voir.",
+          "douteux": false
+        },
+        {
+          "description": "Chercher d'autres entreprises pour certaines tâches",
+          "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement.",
+          "annotation": null,
+          "motif": "Trop général, et l'extrait porte sur autre chose.",
+          "douteux": false
+        },
+        {
+          "description": "Moi je vais dire l'occasion de matériel.",
+          "extrait_source": "Moi je vais dire l'occasion de matériel.",
+          "annotation": null,
+          "motif": "Il faut deviner « location » derrière « l'occasion », et aucune action n'est énoncée.",
+          "douteux": true
+        },
+        {
+          "description": "après tu peux déléguer...",
+          "extrait_source": "après tu peux déléguer...",
+          "annotation": null,
+          "motif": "Fragment sur la délégation, pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Ça, il faut faire ça peut-être.",
+          "extrait_source": "Ça, il faut faire ça peut-être.",
+          "annotation": null,
+          "motif": "Rien n'indique ce qu'il faut faire.",
+          "douteux": false
+        },
+        {
+          "description": "il faut voir aussi à ce niveau-là.",
+          "extrait_source": "il faut voir aussi à ce niveau-là.",
+          "annotation": null,
+          "motif": "Rien n'indique ce qu'il faut voir.",
+          "douteux": false
+        }
+      ],
+      "decisions": [
+        {
+          "description": "Déterminer combien de personnes seront nécessaires pour le recrutement",
+          "extrait_source": "Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": null,
+          "motif": "Le recrutement est annoté comme tâche, pas comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Déterminer le niveau de responsabilité de la sous-traitance",
+          "extrait_source": "Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur la sous-traitance.",
+          "douteux": false
+        },
+        {
+          "description": "Tâche à être prise en charge par Simon",
+          "extrait_source": "Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger.",
+          "annotation": null,
+          "motif": "N'indique pas quelle tâche et n'énonce pas le principe d'un responsable par tâche.",
+          "douteux": false
+        },
+        {
+          "description": "Commencer à réfléchir à la communication pour l'événement",
+          "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement. Et donc au niveau de la communication, en parallèle tout de suite, mais ça peut être carrément quelqu'un de l'association, prendre un premier contact avec nos deux têtes d'affiche, donc avec nos deux gros artistes. Et c'est toi qui t'en charge ? Je me charge oui éventuellement de ça. Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Parce que moi aussi je vais parler de... Moi je vais dire l'occasion de matériel. Donc il faut voir aussi à ce niveau-là. Là aussi il faut voir à ce niveau-là. Là je pense que ça aussi, il faut voir ça six mois avant. Ça, tu t'en charges alors? Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": null,
+          "motif": "Porte sur la communication, pas sur le début des préparatifs six mois avant.",
+          "douteux": false
+        },
+        {
+          "description": "Commencer à réservé la salle et à vérifier si elle travaille avec d'autres entreprises",
+          "extrait_source": "Je pense qu'il faut voir si cette salle travaille par exemple avec d'autres associations, par exemple souvent le bar, c'est une autre entreprise que la salle elle-même. Donc savoir si c'est à nous de communiquer avec ces autres entreprises, par exemple pour la sécurité, pour le bar, pour le ménage, pour les ingénieurs du son, est-ce que c'est la salle qui s'occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge.",
+          "annotation": null,
+          "motif": "La réservation de la salle est annotée comme tâche, pas comme décision.",
+          "douteux": false
+        },
+        {
+          "description": "Contacter des entreprises pour la sécurité, le bar, le ménage et les ingénieurs du son",
+          "extrait_source": "Donc savoir si c'est à nous de communiquer avec ces autres entreprises, par exemple pour la sécurité, pour le bar, pour le ménage, pour les ingénieurs du son, est-ce que c'est la salle qui s'occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge.",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur le contact des entreprises.",
+          "douteux": false
+        },
+        {
+          "description": "Déléguer certaines tâches à des stagiaires ou des bénévoles",
+          "extrait_source": "Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Et après tu peux déléguer... Parce que moi aussi je vais parler de... Pas de problème. Parce qu'il y a cette boîte qui s'en charge assez niveau-là. Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": null,
+          "motif": "Reprend la délégation de l'annotation 1, mais pas son point principal : un responsable par tâche.",
+          "douteux": true
+        },
+        {
+          "description": "Déterminer le niveau de responsabilité de chaque personne",
+          "extrait_source": "Et après tu peux déléguer... Parce que moi aussi je vais parler de... Pas de problème. Parce qu'il y a cette boîte qui s'en charge assez niveau-là. Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable.",
+          "annotation": null,
+          "motif": "Déterminer un niveau de responsabilité n'est pas décider que chaque tâche a un responsable qui peut déléguer.",
+          "douteux": true
+        },
+        {
+          "description": "Chercher d'autres entreprises pour certaines tâches",
+          "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement.",
+          "annotation": null,
+          "motif": "Trop général, aucune décision annotée correspondante.",
+          "douteux": false
+        }
+      ]
+    },
+    "reelle_02-manuelle": {
+      "taches_annotees": [
+        "Lancer un sondage, par exemple sur les réseaux sociaux, pour savoir si l'événement intéresse, et ouvrir des préréservations (extrait : donc on met à dispo des préservations dès maintenants fait par anne)",
+        "Contacter les trois invités : Jeff Bezos d'abord par mail puis en le relançant jusqu'à ce qu'il réponde, la nièce directement (extrait : le contact des invités qui sera fait par maman)",
+        "Réserver une salle au Palais des congrès pour les deux jours, en faisant jouer le réseau pour l'obtenir (extrait : je m en occupe aller c'est pour christophe)"
+      ],
+      "decisions_annotees": [
+        "L'événement aura lieu le samedi 4 juin 2022, premier samedi de juin (extrait : juin le quatre alors ce sera le quatre parfait)",
+        "Les trois invités seront contactés par une seule et même personne (extrait : les trois personnes seront contactées par la même le même membre de ce de cette organisation)",
+        "Le sondage sur l'intérêt du public passe en premier, avant le contact des invités et la réservation de la salle (extrait : est-ce que ce serait pas carrément la première chose à faire en fait parce que si on contacte les invités si si si c'est la première chose à faire)",
+        "La salle retenue est le Palais des congrès (extrait : donc une salle palais des congrès)"
+      ],
+      "taches": [
+        {
+          "description": "Réserver la salle : Palais des congrès",
+          "extrait_source": "044 : une salle palais des congrès euh networking pour euh pour réussir à avoir cette salle peut-être parce que je pense que ça doit pas être si facile",
+          "annotation": 2,
+          "motif": "Même action : réserver la salle au Palais des congrès.",
+          "douteux": false
+        },
+        {
+          "description": "je vais trouver ça",
+          "extrait_source": "je vais trouver ça",
+          "annotation": null,
+          "motif": "« Ça » ne désigne aucune action (dans le contexte, trouver une adresse mail).",
+          "douteux": false
+        },
+        {
+          "description": "est-ce que ça non il faut aussi dans quel sens il faut s y prendre parce que c'est ce que tu disais tout à l heure qu avant d avoir la salle il faut peut-être savoir si il y a du monde intéressé ou pas",
+          "extrait_source": "est-ce que ça non il faut aussi dans quel sens il faut s y prendre parce que c'est ce que tu disais tout à l heure qu avant d avoir la salle il faut peut-être savoir si il y a du monde intéressé ou pas",
+          "annotation": 0,
+          "motif": "Savoir s'il y a du monde intéressé avant de prendre la salle est l'objet du sondage, mais le mot sondage n'y est pas et la phrase porte aussi sur l'ordre des étapes.",
+          "douteux": true
+        },
+        {
+          "description": "c'est dès maintenant parce qu il faudra contacter les invités dès maintenant",
+          "extrait_source": "c'est dès maintenant parce qu il faudra contacter les invités dès maintenant",
+          "annotation": 1,
+          "motif": "Contacter les invités est dit explicitement.",
+          "douteux": false
+        },
+        {
+          "description": "si si si c'est la première chose à faire",
+          "extrait_source": "si si si c'est la première chose à faire",
+          "annotation": null,
+          "motif": "Aucune action nommée.",
+          "douteux": false
+        },
+        {
+          "description": "par mail dans un premier temps parce qu après peut-être il faudra passer au moins au téléphone",
+          "extrait_source": "par mail dans un premier temps parce qu après peut-être il faudra passer au moins au téléphone",
+          "annotation": null,
+          "motif": "Seul le moyen (mail puis téléphone) est donné ; ni l'action ni les invités ne sont nommés, même si le contexte est le contact de Jeff Bezos.",
+          "douteux": true
+        },
+        {
+          "description": "ouais mais en même temps c'est vrai que si on doit réserver la salle et tout peut-être faut peut-être le prévoir dès maintenant quoi",
+          "extrait_source": "ouais mais en même temps c'est vrai que si on doit réserver la salle et tout peut-être faut peut-être le prévoir dès maintenant quoi",
+          "annotation": 2,
+          "motif": "Réserver la salle et le prévoir dès maintenant se lit dans la phrase, bien que « le » vise les préréservations dans le contexte.",
+          "douteux": true
+        },
+        {
+          "description": "Lister les tâches",
+          "extrait_source": "045 : ce que je pourrais suggérer c'est peut-être déjà de lister les tâches comme ça ça nous donnera un nombre de tâches à pouvoir se répartir en fait",
+          "annotation": null,
+          "motif": "Lister les tâches est trop général.",
+          "douteux": false
+        },
+        {
+          "description": "est-ce que ce serait pas carrément la première chose à faire en fait parce que si on contacte les invités",
+          "extrait_source": "est-ce que ce serait pas carrément la première chose à faire en fait parce que si on contacte les invités",
+          "annotation": null,
+          "motif": "La première chose à faire n'est pas nommée et le contact des invités n'y est qu'une hypothèse.",
+          "douteux": true
+        },
+        {
+          "description": "Contact des invités : Maman",
+          "extrait_source": "044 : contact des invités euh la date approximative de début et la personne qui sera en charge donc euh les invités ça va être les trois est ce qu on on euh les trois personnes seront contactées par la même le même membre de ce de cette organisation euh",
+          "annotation": 1,
+          "motif": "Même action : contacter les invités.",
+          "douteux": false
+        },
+        {
+          "description": "Mettre à disposition des pré réservations",
+          "extrait_source": "044 : sous quel enfin qui déjà qui voudrait s en occuper de ces sondages moi je veux bien hein donc ok sonder et euh et mettre à disposition des pré réservations",
+          "annotation": 0,
+          "motif": "Ouvrir des préréservations fait partie de la tâche annotée, et l'extrait parle aussi du sondage.",
+          "douteux": false
+        },
+        {
+          "description": "ben si il attend que j arrive non je vais faire ça par mail d'abord",
+          "extrait_source": "ben si il attend que j arrive non je vais faire ça par mail d'abord",
+          "annotation": null,
+          "motif": "« Faire ça par mail » ne nomme ni l'action ni les invités, même si le contexte est le contact de Jeff Bezos.",
+          "douteux": true
+        },
+        {
+          "description": "Réserver la salle : Jeff Bezoz",
+          "extrait_source": "044 : t'as son son mail donc je vais trouver ça jeff bezos arobase amazon point com euh du coup contact ouais fait par marie est-ce qu on en rajoute des choses des détails tu fais ça par mail euh par mail dans un premier temps parce qu après peut-être il faudra passer au moins au téléphone",
+          "annotation": 2,
+          "motif": "La description dit réserver la salle (le nom, erroné, est ignoré), mais l'extrait porte sur le contact de Jeff Bezos.",
+          "douteux": true
+        }
+      ],
+      "decisions": [
+        {
+          "description": "Définir la date de l'événement",
+          "extrait_source": "044 : alors ce sera le quatre parfait choisir une date dans trois semaines au minimum ça va on a trois semaines minimum alors pour chaque tâche on va donner le nom de la tâche la date approximative de début et également la personne qui sera en charge de la tâche",
+          "annotation": null,
+          "motif": "« Définir la date » ne dit pas quelle date est choisie ; seul l'extrait contient « le quatre ».",
+          "douteux": true
+        },
+        {
+          "description": "Arriver sur la salle : Christophe",
+          "extrait_source": "044 : réservation d une salle hum donc on avait dit la salle c'était quoi l exemple que t avais donné palais des congrès palais des congrès c'est pas mal hein je pense",
+          "annotation": null,
+          "motif": "La description ne dit pas quelle salle est choisie ; seul l'extrait cite le Palais des congrès.",
+          "douteux": true
+        },
+        {
+          "description": "Réserver la salle : Palais des congrès",
+          "extrait_source": "044 : une salle palais des congrès euh networking pour euh pour réussir à avoir cette salle peut-être parce que je pense que ça doit pas être si facile",
+          "annotation": 3,
+          "motif": "La salle retenue, le Palais des congrès, est nommée.",
+          "douteux": false
+        },
+        {
+          "description": "Réserver la salle : Jeff Bezoz",
+          "extrait_source": "044 : t'as son son mail donc je vais trouver ça jeff bezos arobase amazon point com euh du coup contact ouais fait par marie est-ce qu on en rajoute des choses des détails tu fais ça par mail euh par mail dans un premier temps parce qu après peut-être il faudra passer au moins au téléphone",
+          "annotation": null,
+          "motif": "Aucune salle choisie n'est nommée et l'extrait porte sur le contact de Jeff Bezos.",
+          "douteux": false
+        },
+        {
+          "description": "Contact des invités : Maman",
+          "extrait_source": "044 : contact des invités euh la date approximative de début et la personne qui sera en charge donc euh les invités ça va être les trois est ce qu on on euh les trois personnes seront contactées par la même le même membre de ce de cette organisation euh",
+          "annotation": 1,
+          "motif": "Le contact des invités est confié à une seule personne et l'extrait est celui de l'annotation, mais le choix d'un contact unique reste implicite.",
+          "douteux": true
+        }
+      ]
+    },
+    "reelle_03-manuelle": {
+      "taches_annotees": [
+        "Inviter six artistes, trois de jazz et trois de rock (extrait : on doit inviter six artistes)"
+      ],
+      "decisions_annotees": [
+        "Les deux genres du festival sont le jazz et le rock (extrait : du coup on part on part sur jazz rock)",
+        "Les genres se suivent sans se mélanger, le rock passe à la fin du festival (extrait : et tant qu à faire mettre le rock à la fin)",
+        "Les groupes se succèdent en roulement, sur un festival plus court mais plus intense (extrait : ouais avec un roulement ouais ok je suis chaud)",
+        "Durée du festival : « deux jours deux jours » au lieu de trois jours de jazz et trois jours de rock (extrait : on partirait sur deux jours euh deux jours)"
+      ],
+      "taches": [
+        {
+          "description": "off un truc comme ça je sais plus exactement le nom mais il faut les inviter ils sont super",
+          "extrait_source": "off un truc comme ça je sais plus exactement le nom mais il faut les inviter ils sont super",
+          "annotation": null,
+          "motif": "Inviter un groupe précis (Offspring) n'est pas inviter les six artistes, même si cela en ferait partie.",
+          "douteux": true
+        },
+        {
+          "description": "han il faudrait inviter",
+          "extrait_source": "han il faudrait inviter",
+          "annotation": null,
+          "motif": "Phrase coupée : on ne sait pas qui inviter (dans le contexte, Offspring).",
+          "douteux": true
+        },
+        {
+          "description": "est-ce que est ce qu il faut qu on on fasse",
+          "extrait_source": "est-ce que est ce qu il faut qu on on fasse",
+          "annotation": null,
+          "motif": "Aucune action nommée.",
+          "douteux": false
+        },
+        {
+          "description": "euh parce qu on peut euh on peut on doit inviter six artistes",
+          "extrait_source": "euh parce qu on peut euh on peut on doit inviter six artistes",
+          "annotation": 0,
+          "motif": "Inviter six artistes est dit explicitement.",
+          "douteux": false
+        },
+        {
+          "description": "Inviter Spring Off",
+          "extrait_source": "il faudrait inviter Spring Off, ils sont super",
+          "annotation": null,
+          "motif": "Inviter un groupe précis (Offspring) n'est pas inviter les six artistes, même si cela en ferait partie.",
+          "douteux": true
+        },
+        {
+          "description": "et tant qu à faire mettre le rock à la fin parce que je pense que bon ils vont foutre le bordel et",
+          "extrait_source": "et tant qu à faire mettre le rock à la fin parce que je pense que bon ils vont foutre le bordel et",
+          "annotation": null,
+          "motif": "Mettre le rock à la fin est une décision annotée, pas une tâche annotée.",
+          "douteux": false
+        }
+      ],
+      "decisions": [
+        {
+          "description": "oui c'est pour ça mais moi ça me dérange pas de faire rock jazz hein moi ça me va aussi hein",
+          "extrait_source": "oui c'est pour ça mais moi ça me dérange pas de faire rock jazz hein moi ça me va aussi hein",
+          "annotation": 0,
+          "motif": "Le choix rock et jazz est nommé et accepté, mais sous forme d'avis personnel.",
+          "douteux": true
+        },
+        {
+          "description": "on est d'accord alors qu un morceau de rock",
+          "extrait_source": "on est d'accord alors qu un morceau de rock",
+          "annotation": null,
+          "motif": "Remarque sur la durée d'un morceau de rock, aucun choix.",
+          "douteux": false
+        },
+        {
+          "description": "mais du coup si on part sur un lors d un festival les je suis pas sure que les parents laissent leur leur leur enfants de quinze piges aller un festival pendant trois jours",
+          "extrait_source": "mais du coup si on part sur un lors d un festival les je suis pas sure que les parents laissent leur leur leur enfants de quinze piges aller un festival pendant trois jours",
+          "annotation": null,
+          "motif": "Argument sur les parents et les mineurs, aucun choix.",
+          "douteux": false
+        },
+        {
+          "description": "Inviter Spring Off",
+          "extrait_source": "il faudrait inviter Spring Off, ils sont super",
+          "annotation": null,
+          "motif": "Aucune décision annotée ne porte sur l'invitation d'un groupe.",
+          "douteux": false
+        },
+        {
+          "description": "du coup on part on part sur jazz rock",
+          "extrait_source": "du coup on part on part sur jazz rock",
+          "annotation": 0,
+          "motif": "Même choix : jazz et rock.",
+          "douteux": false
+        },
+        {
+          "description": "Évaluer la pertinence d'un festival de deux jours",
+          "extrait_source": "je pense qu'un festival de deux jours serait plus propice",
+          "annotation": 3,
+          "motif": "La durée de deux jours est reconnaissable, mais présentée comme à évaluer et non comme choisie.",
+          "douteux": true
+        }
+      ]
+    },
+    "reelle_04-manuelle": {
+      "taches_annotees": [
+        "Fixer l'ordre de projection des films (seul Titanic est placé, en dernier) (extrait : tu notes et après on va rediscuter le choix)"
+      ],
+      "decisions_annotees": [
+        "Un seul genre est gardé, l'historique : le suspense n'est plus un genre à part (extrait : autant rester plutôt peut-être que sur l historique)",
+        "Titanic complète la sélection, arrêtée à neuf films sans dixième : Amadeus, Pasteur, Charlemagne, Départ en Syrie, Le Dictateur, Les Temps modernes, Frida Kahlo, Rosa Parks et Titanic (extrait : c'est bon neuf on on part sur ceux-là)",
+        "Des pauses avec de petits événements (intermèdes) sont prévues entre les films (extrait : on pourrait avoir des petits én- événements entre chaque film)",
+        "Titanic sera projeté en dernier (extrait : à part qu on finirait sur titanic)",
+        "Les projections sont tout public, sans limite d'âge pour les enfants (extrait : du coup c'est tout public oui c'est tout public oui)",
+        "L'événement aura lieu dans un cinéma art déco, une petite salle plus intimiste et conviviale (extrait : on partirait sur un genre historique dans un cinéma d art déco)"
+      ],
+      "taches": [
+        {
+          "description": "si c'est un cinéma art déco ou art nouveau tu aux pauses parce qu on aura des pauses il faut y penser on peut toujours avoir des intervenants qui nous fassent un cours euh d architecture sur euh sur le bâtiment",
+          "extrait_source": "si c'est un cinéma art déco ou art nouveau tu aux pauses parce qu on aura des pauses il faut y penser on peut toujours avoir des intervenants qui nous fassent un cours euh d architecture sur euh sur le bâtiment",
+          "annotation": null,
+          "motif": "Les pauses et les intervenants n'ont pas de rapport avec l'ordre de projection des films.",
+          "douteux": false
+        },
+        {
+          "description": "oui oui peut-être qu il faudrait un sujet plus actuel",
+          "extrait_source": "oui oui peut-être qu il faudrait un sujet plus actuel",
+          "annotation": null,
+          "motif": "Suggestion sur le choix d'un sujet, sans rapport avec l'ordre de projection.",
+          "douteux": false
+        },
+        {
+          "description": "comment l action d une personne simple a changé euh une vision du monde",
+          "extrait_source": "comment l action d une personne simple a changé euh une vision du monde",
+          "annotation": null,
+          "motif": "Commentaire sur un film, aucune action.",
+          "douteux": false
+        },
+        {
+          "description": "après c'est sur c'est sur la durée qu il faut tenir hein mais comme tout le monde",
+          "extrait_source": "après c'est sur c'est sur la durée qu il faut tenir hein mais comme tout le monde",
+          "annotation": null,
+          "motif": "Remarque sur la durée, aucune action.",
+          "douteux": false
+        }
+      ],
+      "decisions": [
+        {
+          "description": "on fait ce qu on veut on décide",
+          "extrait_source": "on fait ce qu on veut on décide",
+          "annotation": null,
+          "motif": "Aucun choix nommé.",
+          "douteux": false
+        },
+        {
+          "description": "on on part sur ceux-là",
+          "extrait_source": "on on part sur ceux-là",
+          "annotation": null,
+          "motif": "« Ceux-là » ne dit pas ce qui est choisi, même si la phrase figure dans l'extrait de la sélection des neuf films.",
+          "douteux": true
+        },
+        {
+          "description": "mais j avoue que en fait dans tous les films qu on a choisi il y a beaucoup de enfin un long chemin donc il y a du suspens donc autant rester plutôt peut-être que sur l historique",
+          "extrait_source": "mais j avoue que en fait dans tous les films qu on a choisi il y a beaucoup de enfin un long chemin donc il y a du suspens donc autant rester plutôt peut-être que sur l historique",
+          "annotation": 0,
+          "motif": "Même choix : rester sur le genre historique.",
+          "douteux": false
+        }
+      ]
+    },
+    "reelle_05-manuelle": {
+      "taches_annotees": [
+        "Contacter le lycée pour savoir si la journée de l'écologie peut s'y tenir (extrait : donc ça je peux m en charger parce que ben je connais)",
+        "Contacter les intervenants qui feront les conférences (extrait : ben à la limite ça m intéresserait de contacter les intervenants)",
+        "Faire les posters et les faire imprimer (extrait : ben je m occupe aussi euh enfin je m occupe de les faire et euh je dirais les imprimer euh)",
+        "Se renseigner sur le prix des posters sur tissu et dire aux autres s'il est trop élevé, auquel cas les posters seront en papier (extrait : euh bon je m occupe de regarder le prix)",
+        "Acheter le matériel des jeux de rôle et des fresques puis le fabriquer lors d'un petit atelier, travail confié à des bénévoles (extrait : on peut envoyer des bénévoles aller acheter et euh)",
+        "Prévenir à l'avance la ferme voisine, voire lui commander les produits, pour qu'elle fournisse l'événement (extrait : après comme elle est petite faudrait peut-être la prévenir un peu en avance pour euh)"
+      ],
+      "decisions_annotees": [
+        "La journée de l'écologie aura lieu le 10 mai (extrait : voilà dix mai)",
+        "L'achat et la fabrication du matériel des jeux de rôle et des fresques sont confiés aux bénévoles (extrait : donc envoyer les bénévoles)"
+      ],
+      "taches": [
+        {
+          "description": "alors on doit commencer par choisir une date de l événement",
+          "extrait_source": "alors on doit commencer par choisir une date de l événement",
+          "annotation": null,
+          "motif": "Choisir une date n'est pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "du coup je pense que le première chose à faire c'est surtout contacter le lycée",
+          "extrait_source": "du coup je pense que le première chose à faire c'est surtout contacter le lycée",
+          "annotation": 0,
+          "motif": "Même action : contacter le lycée.",
+          "douteux": false
+        },
+        {
+          "description": "après comme elle est petite faudrait peut-être la prévenir un peu en avance pour euh",
+          "extrait_source": "après comme elle est petite faudrait peut-être la prévenir un peu en avance pour euh",
+          "annotation": 5,
+          "motif": "Prévenir en avance est bien l'action annotée, mais la ferme n'est désignée que par « elle ».",
+          "douteux": true
+        },
+        {
+          "description": "Commander des fournitures pour la ferme",
+          "extrait_source": "euh au pire s ils ont question ils viennent demander est-ce qu il y a quelqu'un qui connait une ferme aux alentours euh euh alors du coup oui ok il y a une ferme pas loin euh qui je pense peut nous fournir pour euh l événement",
+          "annotation": 5,
+          "motif": "Commander auprès de la ferme est reconnaissable avec l'extrait, mais la description inverse le sens (« pour la ferme »).",
+          "douteux": true
+        },
+        {
+          "description": "au mieux en fait je pense que ce serait bien d avoir les deux après il faut voir en fait si c'est possible avec le temps",
+          "extrait_source": "au mieux en fait je pense que ce serait bien d avoir les deux après il faut voir en fait si c'est possible avec le temps",
+          "annotation": null,
+          "motif": "« Avoir les deux » ne nomme aucune action annotée.",
+          "douteux": false
+        },
+        {
+          "description": "Imprimer des posters",
+          "extrait_source": "euh pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu on pourra réutiliser à chaque événement il existe même des posters qui sont sur tissu ça plairait moins pour le coup",
+          "annotation": 2,
+          "motif": "Même action : faire imprimer les posters.",
+          "douteux": false
+        }
+      ],
+      "decisions": [
+        {
+          "description": "Contacter des intervenants pour des conférences",
+          "extrait_source": "euh est ce qu il y a quelque chose dont t as envie de t occuper euh ben à la limite ça m intéresserait de contacter les intervenants euh qui vont faire des conférences",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur les intervenants.",
+          "douteux": false
+        },
+        {
+          "description": "Contacter le lycée pour savoir si des activités peuvent être organisées là-bas",
+          "extrait_source": "du coup je pense que le première chose à faire c'est surtout contacter le lycée ouais pour savoir si c'est déjà possible de le faire là-bas donc ça je peux m en charger parce que ben je connais",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur le contact avec le lycée.",
+          "douteux": false
+        },
+        {
+          "description": "Choisir une date pour l'événement",
+          "extrait_source": "dix mai donc on va devoir un peu se répartir les tâches on avait parlé de posters on avait parlé de petites activités on avait parlé de conférences euh faut voir un peu qui euh qui veut prendre en charge quoi",
+          "annotation": null,
+          "motif": "« Choisir une date » ne dit pas quelle date est choisie ; seul l'extrait contient « dix mai ».",
+          "douteux": true
+        },
+        {
+          "description": "Déterminer la place des conférences (matin) et des activités (après-midi)",
+          "extrait_source": "euh et comme généralement on a le temps je pense qu on peut déjà commencer à en parler un petit peu euh vous voyez quoi plus comme comme vision euh ben au mieux en fait je pense que ce serait bien d avoir les deux après il faut voir en fait si c'est possible avec le temps",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur la place des conférences et des activités.",
+          "douteux": false
+        },
+        {
+          "description": "Imprimer des posters",
+          "extrait_source": "euh pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu on pourra réutiliser à chaque événement il existe même des posters qui sont sur tissu ça plairait moins pour le coup",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur les posters.",
+          "douteux": false
+        },
+        {
+          "description": "Commander des fournitures pour la ferme",
+          "extrait_source": "euh au pire s ils ont question ils viennent demander est-ce qu il y a quelqu'un qui connait une ferme aux alentours euh euh alors du coup oui ok il y a une ferme pas loin euh qui je pense peut nous fournir pour euh l événement",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur la ferme.",
+          "douteux": false
+        }
+      ]
+    },
+    "reelle_06-manuelle": {
+      "taches_annotees": [
+        "Prendre rendez-vous avec la salle : dates disponibles et entreprises avec lesquelles elle travaille (bar, sécurité, ménage, son) (extrait : ça je peux m en charger euh amorcer on va dire euh les premières communications avec la salle)",
+        "Contacter les deux têtes d'affiche pour connaître leurs plannings et leurs disponibilités de l'année prochaine (extrait : tu t'en charges euh de cette tâche euh je me charge oui éventuellement de ça)",
+        "S'occuper de la location et du transport du matériel, dont les instruments spécifiques demandés par les artistes (extrait : je m'en charge ça ça tu t en charges alors hein)",
+        "Organiser le recrutement et la formation des stagiaires ou bénévoles qui assisteront pendant l'événement (extrait : recrutement je pense que c'est moi qui s en charge)",
+        "Voir le comptable de l'association pour connaître le budget disponible et le budget prévisionnel (extrait : une des tâches ça serait quand même de de voir le comptable)"
+      ],
+      "decisions_annotees": [
+        "Les préparatifs commencent dès maintenant, six mois avant le concert (extrait : il faut commencer euh ben là quasiment là maintenant quoi six mois avant moi je dirais ouais ouais d'accord)",
+        "Chaque tâche a un responsable, qui peut ensuite la déléguer (extrait : l idée c'est pour avoir quelqu'un qui est responsable à ce niveau là voilà et après tu peux déléguer)"
+      ],
+      "taches": [
+        {
+          "description": "Voir si la salle peut fournir des services comme l'alimentation et l'instrument",
+          "extrait_source": "et hum aussi hum on peut aussi euh avoir notre euh notre propre euh instrument par exemple des artistes euh qui vous qui euh qui souhaitent avoir euh des instruments spécifiques",
+          "annotation": null,
+          "motif": "À cheval entre le rendez-vous avec la salle et la location du matériel, sans désigner nettement l'une des deux tâches.",
+          "douteux": true
+        },
+        {
+          "description": "Voir comment la salle fonctionne et si elle partage les responsabilités avec d'autres entreprises",
+          "extrait_source": "au niveau de la communication hum ben en parallèle tout de suite mais ça ça peut être carrément quelqu'un de l association hein prendre un premier contact avec nos deux têtes d affiches donc avec nos deux gros artistes",
+          "annotation": 0,
+          "motif": "Voir comment la salle travaille avec d'autres entreprises est dans la tâche annotée, mais l'extrait porte sur les têtes d'affiche.",
+          "douteux": true
+        },
+        {
+          "description": "moi aussi je vais parler de",
+          "extrait_source": "moi aussi je vais parler de",
+          "annotation": null,
+          "motif": "Aucune action nommée.",
+          "douteux": false
+        },
+        {
+          "description": "Commencer à réfléchir à la communication pour l'événement",
+          "extrait_source": "la deuxième chose ça serait de commencer à réfléchir à la communication pour l événement",
+          "annotation": null,
+          "motif": "Réfléchir à la communication de l'événement n'est pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "euh je pense qu il faut euh",
+          "extrait_source": "euh je pense qu il faut euh",
+          "annotation": null,
+          "motif": "Aucune action nommée.",
+          "douteux": false
+        },
+        {
+          "description": "alimentaire par exemple de l eau euh quelque chose comme ça boissons et tout ça voilà là aussi il faut voir à ce niveau là",
+          "extrait_source": "alimentaire par exemple de l eau euh quelque chose comme ça boissons et tout ça voilà là aussi il faut voir à ce niveau là",
+          "annotation": null,
+          "motif": "Aucune tâche annotée ne porte sur l'eau et les boissons à apporter.",
+          "douteux": false
+        },
+        {
+          "description": "aussi euh comment on va les former en fait parce que s'il faut les former euh",
+          "extrait_source": "aussi euh comment on va les former en fait parce que s'il faut les former euh",
+          "annotation": 3,
+          "motif": "La formation fait partie de la tâche annotée, mais les personnes à former ne sont pas nommées.",
+          "douteux": true
+        },
+        {
+          "description": "Recruter et former les stagiaires/bénévoles",
+          "extrait_source": "il faut s organiser à ce niveau là comment on va faire le recrutement combien de personnes on a besoin et hum aussi euh comment on va les former en fait parce que s'il faut les former euh oui et qui qui les formes aussi ouais bien sûr",
+          "annotation": 3,
+          "motif": "Même action : recruter et former les stagiaires ou bénévoles.",
+          "douteux": false
+        },
+        {
+          "description": "moi j ai j ai je vais dire euh",
+          "extrait_source": "moi j ai j ai je vais dire euh",
+          "annotation": null,
+          "motif": "Aucune action nommée.",
+          "douteux": false
+        },
+        {
+          "description": "euh je me charge oui éventuellement de ça par contre après comme dit à mon avis il y en aura beaucoup beaucoup d'autres donc là on va déléguer euh aussi beaucoup aux stagiaires hein euh s'il faut contacter des entreprises euh euh pour euh la sécurité etcetera ça ça sera pour être quand même complètement aussi euh euh des stagiaires ou des gens de l association qui pourront s en charger",
+          "extrait_source": "euh je me charge oui éventuellement de ça par contre après comme dit à mon avis il y en aura beaucoup beaucoup d'autres donc là on va déléguer euh aussi beaucoup aux stagiaires hein euh s'il faut contacter des entreprises euh euh pour euh la sécurité etcetera ça ça sera pour être quand même complètement aussi euh euh des stagiaires ou des gens de l association qui pourront s en charger",
+          "annotation": null,
+          "motif": "« Je me charge de ça » ne nomme pas le contact des têtes d'affiche, et la seule action nommée (contacter des entreprises de sécurité) n'est pas annotée.",
+          "douteux": true
+        },
+        {
+          "description": "d'accord bon je pense que l idée c'est pour avoir quelqu'un qui est responsable à ce niveau là voilà et après tu peux déléguer euh quand tu veux euh hein",
+          "extrait_source": "d'accord bon je pense que l idée c'est pour avoir quelqu'un qui est responsable à ce niveau là voilà et après tu peux déléguer euh quand tu veux euh hein",
+          "annotation": null,
+          "motif": "Avoir un responsable qui délègue est une décision annotée, pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "euh il faut commencer euh ben là quasiment là maintenant quoi six mois avant moi je dirais",
+          "extrait_source": "euh il faut commencer euh ben là quasiment là maintenant quoi six mois avant moi je dirais",
+          "annotation": null,
+          "motif": "Commencer six mois avant est une décision annotée, pas une tâche annotée.",
+          "douteux": false
+        },
+        {
+          "description": "c'est ça ouais il y a des mains spécifiques voilà donc euh là je pense aussi il aussi il faut voir ça six mois avant",
+          "extrait_source": "c'est ça ouais il y a des mains spécifiques voilà donc euh là je pense aussi il aussi il faut voir ça six mois avant",
+          "annotation": null,
+          "motif": "« Il faut voir ça » ne nomme pas la location du matériel, même si le contexte est celui des instruments spécifiques.",
+          "douteux": true
+        },
+        {
+          "description": "donc il faut voir aussi à ce niveau là",
+          "extrait_source": "donc il faut voir aussi à ce niveau là",
+          "annotation": null,
+          "motif": "Aucune action nommée.",
+          "douteux": false
+        },
+        {
+          "description": "il faut hum voilà il faut s organiser à ce niveau là comment on va faire le recrutement combien de personnes on a besoin et hum",
+          "extrait_source": "il faut hum voilà il faut s organiser à ce niveau là comment on va faire le recrutement combien de personnes on a besoin et hum",
+          "annotation": 3,
+          "motif": "Organiser le recrutement est dit explicitement.",
+          "douteux": false
+        },
+        {
+          "description": "Réserver la salle et prendre rendez-vous avec la salle",
+          "extrait_source": "donc au niveau des tâches je pense que la première une des premières choses c'est voir la réservation euh les dates euh disponibles euh pour euh pour pour la salle euh je pense qu il faut euh voir si cette salle travaille par exemple avec euh d'autres euh associations par exemple souvent le bar c'est une autre entreprise que la salle elle même donc savoir si c'est à nous de communiquer avec ces autres entreprises par exemple pour la sécurité pour le bar pour le ménage pour euh euh le le les ingénieurs du son est-ce que c'est la salle qui s occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge donc je pense que le premier des choses c'est de prendre rendez-vous avec la salle et de voir si elle travaille d habitude avec euh avec des gens hum ça je peux m en charger euh amorcer on va dire euh les premières communications avec la salle et et voir un petit peu de quelle manière ils travaillent ça nous donnera pas mal d indications aussi pour la suite savoir s'il y a si c'est à nous après donc de chercher d'autres entreprises",
+          "annotation": 0,
+          "motif": "Même action : prendre rendez-vous avec la salle et voir la réservation.",
+          "douteux": false
+        },
+        {
+          "description": "euh ça il faut faire ça peut-être euh",
+          "extrait_source": "euh ça il faut faire ça peut-être euh",
+          "annotation": null,
+          "motif": "Aucune action nommée.",
+          "douteux": false
+        }
+      ],
+      "decisions": [
+        {
+          "description": "La réservation de la salle et les contacts à entretenir avec d'autres entreprises",
+          "extrait_source": "donc au niveau des tâches je pense que la première une des premières choses c'est voir la réservation euh les dates euh disponibles euh pour euh pour pour la salle euh je pense qu il faut euh voir si cette salle travaille par exemple avec euh d'autres euh associations par exemple souvent le bar c'est une autre entreprise que la salle elle même donc savoir si c'est à nous de communiquer avec ces autres entreprises par exemple pour la sécurité pour le bar pour le ménage pour euh euh le le les ingénieurs du son est-ce que c'est la salle qui s occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge donc je pense que le premier des choses c'est de prendre rendez-vous avec la salle et de voir si elle travaille d habitude avec euh avec des gens hum ça je peux m en charger euh amorcer on va dire euh les premières communications avec la salle et et voir un petit peu de quelle manière ils travaillent ça nous donnera pas mal d indications aussi pour la suite savoir s'il y a si c'est à nous après donc de chercher d'autres entreprises",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur la réservation de la salle.",
+          "douteux": false
+        },
+        {
+          "description": "La nécessité de voir comment la salle fonctionne et si elle partage les responsabilités avec d'autres entreprises",
+          "extrait_source": "au niveau de la communication hum ben en parallèle tout de suite mais ça ça peut être carrément quelqu'un de l association hein prendre un premier contact avec nos deux têtes d affiches donc avec nos deux gros artistes",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur le fonctionnement de la salle.",
+          "douteux": false
+        },
+        {
+          "description": "La nécessité de chercher d'autres entreprises pour la sécurité et le ménage",
+          "extrait_source": "la deuxième chose ça serait de commencer à réfléchir à la communication pour l événement",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur la recherche d'entreprises.",
+          "douteux": false
+        },
+        {
+          "description": "La nécessité de prévoir le recrutement et la formation des stagiaires/bénévoles",
+          "extrait_source": "il faut s organiser à ce niveau là comment on va faire le recrutement combien de personnes on a besoin et hum aussi euh comment on va les former en fait parce que s'il faut les former euh oui et qui qui les formes aussi ouais bien sûr",
+          "annotation": null,
+          "motif": "Le recrutement est une tâche annotée, pas une décision annotée.",
+          "douteux": false
+        },
+        {
+          "description": "La nécessité de voir si la salle peut fournir des services comme l'alimentation et l'instrument",
+          "extrait_source": "et hum aussi hum on peut aussi euh avoir notre euh notre propre euh instrument par exemple des artistes euh qui vous qui euh qui souhaitent avoir euh des instruments spécifiques",
+          "annotation": null,
+          "motif": "Aucune décision annotée sur les services de la salle.",
+          "douteux": false
+        },
+        {
+          "description": "La nécessité de connaître le budget et de le communiquer à tous les intervenants",
+          "extrait_source": "on peut les euh à aux aux aux agences intérimes qui pour euh écouter les gens pour l'évènement",
+          "annotation": null,
+          "motif": "Le budget est une tâche annotée, pas une décision annotée.",
+          "douteux": false
+        }
+      ]
+    }
+  },
+  "relecteur": "Sous-agent Claude, le 2026-12-19, à partir des seules annotations, des éléments produits (sans nom de système) et des transcriptions manuelles. À vérifier par l'équipe."
+}

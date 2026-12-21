@@ -4,6 +4,7 @@
 
 CREATE TABLE IF NOT EXISTS reunions (
     id             INTEGER PRIMARY KEY,
+    identifiant    TEXT,                    -- celui de l'application ; un envoi par réunion
     titre          TEXT NOT NULL,
     date_reunion   TEXT,                    -- AAAA-MM-JJ
     fichier_audio  TEXT,
@@ -24,5 +25,15 @@ CREATE TABLE IF NOT EXISTS taches (
     maj_le          TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
+-- Signalements d'échéance faits par le workflow n8n : un seul par tâche et par type.
+CREATE TABLE IF NOT EXISTS signalements (
+    id          INTEGER PRIMARY KEY,
+    tache_id    INTEGER NOT NULL REFERENCES taches(id) ON DELETE CASCADE,
+    type        TEXT NOT NULL CHECK (type IN ('proche', 'retard')),
+    signale_le  TEXT NOT NULL DEFAULT (datetime('now', 'localtime')),
+    UNIQUE (tache_id, type)
+);
+
+CREATE UNIQUE INDEX IF NOT EXISTS idx_reunions_identifiant ON reunions(identifiant);
 CREATE INDEX IF NOT EXISTS idx_taches_reunion ON taches(reunion_id);
 CREATE INDEX IF NOT EXISTS idx_taches_echeance ON taches(echeance) WHERE echeance IS NOT NULL;

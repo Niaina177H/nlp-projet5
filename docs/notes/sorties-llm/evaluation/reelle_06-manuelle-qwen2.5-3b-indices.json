@@ -1,0 +1,87 @@
+{
+  "reunion": "reelle_06",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "transcription manuelle",
+  "duree_s": 615.3,
+  "genere_le": "2026-12-19T11:48:33",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Discussion sur les tâches et échéances liées à la préparation d'un événement musical",
+    "points_discutes": [
+      "Discussion sur la réservation de la salle et les contacts à entretenir avec d'autres entreprises",
+      "La nécessité de commencer à réfléchir à la communication pour l'événement",
+      "La nécessité de chercher d'autres entreprises pour la sécurité et le ménage",
+      "La nécessité de voir comment la salle fonctionne et si elle partage les responsabilités avec d'autres entreprises",
+      "La nécessité de voir si la salle peut fournir des services comme l'alimentation et l'instrument",
+      "La nécessité de prévoir le recrutement et la formation des stagiaires/bénévoles",
+      "La nécessité de connaître le budget et de le communiquer à tous les intervenants"
+    ],
+    "decisions": [
+      {
+        "description": "La réservation de la salle et les contacts à entretenir avec d'autres entreprises",
+        "extrait_source": "donc au niveau des tâches je pense que la première une des premières choses c'est voir la réservation euh les dates euh disponibles euh pour euh pour pour la salle euh je pense qu il faut euh voir si cette salle travaille par exemple avec euh d'autres euh associations par exemple souvent le bar c'est une autre entreprise que la salle elle même donc savoir si c'est à nous de communiquer avec ces autres entreprises par exemple pour la sécurité pour le bar pour le ménage pour euh euh le le les ingénieurs du son est-ce que c'est la salle qui s occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge donc je pense que le premier des choses c'est de prendre rendez-vous avec la salle et de voir si elle travaille d habitude avec euh avec des gens hum ça je peux m en charger euh amorcer on va dire euh les premières communications avec la salle et et voir un petit peu de quelle manière ils travaillent ça nous donnera pas mal d indications aussi pour la suite savoir s'il y a si c'est à nous après donc de chercher d'autres entreprises"
+      },
+      {
+        "description": "La nécessité de chercher d'autres entreprises pour la sécurité et le ménage",
+        "extrait_source": "la deuxième chose ça serait de commencer à réfléchir à la communication pour l événement"
+      },
+      {
+        "description": "La nécessité de voir comment la salle fonctionne et si elle partage les responsabilités avec d'autres entreprises",
+        "extrait_source": "au niveau de la communication hum ben en parallèle tout de suite mais ça ça peut être carrément quelqu'un de l association hein prendre un premier contact avec nos deux têtes d affiches donc avec nos deux gros artistes"
+      },
+      {
+        "description": "La nécessité de voir si la salle peut fournir des services comme l'alimentation et l'instrument",
+        "extrait_source": "et hum aussi hum on peut aussi euh avoir notre euh notre propre euh instrument par exemple des artistes euh qui vous qui euh qui souhaitent avoir euh des instruments spécifiques"
+      },
+      {
+        "description": "La nécessité de prévoir le recrutement et la formation des stagiaires/bénévoles",
+        "extrait_source": "il faut s organiser à ce niveau là comment on va faire le recrutement combien de personnes on a besoin et hum aussi euh comment on va les former en fait parce que s'il faut les former euh oui et qui qui les formes aussi ouais bien sûr"
+      },
+      {
+        "description": "La nécessité de connaître le budget et de le communiquer à tous les intervenants",
+        "extrait_source": "on peut les euh à aux aux aux agences intérimes qui pour euh écouter les gens pour l'évènement"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Réserver la salle et prendre rendez-vous avec la salle",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "donc au niveau des tâches je pense que la première une des premières choses c'est voir la réservation euh les dates euh disponibles euh pour euh pour pour la salle euh je pense qu il faut euh voir si cette salle travaille par exemple avec euh d'autres euh associations par exemple souvent le bar c'est une autre entreprise que la salle elle même donc savoir si c'est à nous de communiquer avec ces autres entreprises par exemple pour la sécurité pour le bar pour le ménage pour euh euh le le les ingénieurs du son est-ce que c'est la salle qui s occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge donc je pense que le premier des choses c'est de prendre rendez-vous avec la salle et de voir si elle travaille d habitude avec euh avec des gens hum ça je peux m en charger euh amorcer on va dire euh les premières communications avec la salle et et voir un petit peu de quelle manière ils travaillent ça nous donnera pas mal d indications aussi pour la suite savoir s'il y a si c'est à nous après donc de chercher d'autres entreprises"
+      },
+      {
+        "description": "Commencer à réfléchir à la communication pour l'événement",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "la deuxième chose ça serait de commencer à réfléchir à la communication pour l événement"
+      },
+      {
+        "description": "Voir comment la salle fonctionne et si elle partage les responsabilités avec d'autres entreprises",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "au niveau de la communication hum ben en parallèle tout de suite mais ça ça peut être carrément quelqu'un de l association hein prendre un premier contact avec nos deux têtes d affiches donc avec nos deux gros artistes"
+      },
+      {
+        "description": "Voir si la salle peut fournir des services comme l'alimentation et l'instrument",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "et hum aussi hum on peut aussi euh avoir notre euh notre propre euh instrument par exemple des artistes euh qui vous qui euh qui souhaitent avoir euh des instruments spécifiques"
+      },
+      {
+        "description": "Recruter et former les stagiaires/bénévoles",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "il faut s organiser à ce niveau là comment on va faire le recrutement combien de personnes on a besoin et hum aussi euh comment on va les former en fait parce que s'il faut les former euh oui et qui qui les formes aussi ouais bien sûr"
+      }
+    ]
+  }
+}

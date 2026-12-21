@@ -1,0 +1,1010 @@
+[
+ {
+  "debut": 1.44,
+  "fin": 14.4,
+  "locuteur": "044",
+  "texte": "hum oulala ok alors du coup partageons nous et planifions nos tâches hum alors en premier lieu peut-être qu on va pouvoir définir la date définitive de l événement"
+ },
+ {
+  "debut": 15.2,
+  "fin": 19.45,
+  "locuteur": "044",
+  "texte": "euh ça nous permettra ensuite de planifier nos tâches plus précisément peut-être on verra"
+ },
+ {
+  "debut": 20.05,
+  "fin": 23.43,
+  "locuteur": "044",
+  "texte": "euh donc on avait dit pour l instant on avait dit juin deux mille vingt deux"
+ },
+ {
+  "debut": 22.33,
+  "fin": 25.78,
+  "locuteur": "043",
+  "texte": "samedi du mois de juin en évitant la fête de la musique"
+ },
+ {
+  "debut": 25.84,
+  "fin": 32.53,
+  "locuteur": "042",
+  "texte": "oui je pense qu il vaut mieux prévoir début juin moi parce que après les fins d année du mois de juin sont souvent bien chargées"
+ },
+ {
+  "debut": 25.84,
+  "fin": 26.19,
+  "locuteur": "044",
+  "texte": "premier"
+ },
+ {
+  "debut": 32.44,
+  "fin": 33.04,
+  "locuteur": "044",
+  "texte": "mhm"
+ },
+ {
+  "debut": 33.52,
+  "fin": 34.55,
+  "locuteur": "043",
+  "texte": "premier samedi de juin"
+ },
+ {
+  "debut": 35.32,
+  "fin": 38.11,
+  "locuteur": "044",
+  "texte": "1er samedi de juin c'est le combien"
+ },
+ {
+  "debut": 40.44,
+  "fin": 42.04,
+  "locuteur": "045",
+  "texte": "ben c'est le premier samedi de juin"
+ },
+ {
+  "debut": 42.34,
+  "fin": 42.77,
+  "locuteur": "044",
+  "texte": "ouais"
+ },
+ {
+  "debut": 44.28,
+  "fin": 46.01,
+  "locuteur": "044",
+  "texte": "on attache"
+ },
+ {
+  "debut": 45.79,
+  "fin": 47.22,
+  "locuteur": "045",
+  "texte": "ah"
+ },
+ {
+  "debut": 49.05,
+  "fin": 49.74,
+  "locuteur": "043",
+  "texte": "deux mille vingt deux"
+ },
+ {
+  "debut": 50.28,
+  "fin": 54.38,
+  "locuteur": "045",
+  "texte": "ah oui c'est vrai deux mille vingt deux avril mai"
+ },
+ {
+  "debut": 55.53,
+  "fin": 56.79,
+  "locuteur": "045",
+  "texte": "juin le quatre"
+ },
+ {
+  "debut": 57.26,
+  "fin": 59.2,
+  "locuteur": "044",
+  "texte": "alors ce sera le quatre parfait"
+ },
+ {
+  "debut": 60.45,
+  "fin": 64.2,
+  "locuteur": "044",
+  "texte": "choisir une date dans trois semaines au minimum ça va on a trois semaines minimum"
+ },
+ {
+  "debut": 65.14,
+  "fin": 71.33,
+  "locuteur": "044",
+  "texte": "alors pour chaque tâche on va donner le nom de la tâche la date approximative de début et également la personne qui sera en charge de la tâche"
+ },
+ {
+  "debut": 71.55,
+  "fin": 79.54,
+  "locuteur": "045",
+  "texte": "ce que je pourrais suggérer c'est peut-être déjà de lister les tâches comme ça ça nous donnera un nombre de tâches à pouvoir se répartir en fait"
+ },
+ {
+  "debut": 75.97,
+  "fin": 77.4,
+  "locuteur": "044",
+  "texte": "ouais donc là y a des exemples"
+ },
+ {
+  "debut": 79.17,
+  "fin": 82.44,
+  "locuteur": "044",
+  "texte": "y a des exemples donc la première tâche la plus importante"
+ },
+ {
+  "debut": 83.05,
+  "fin": 90.83,
+  "locuteur": "044",
+  "texte": "euh qu'est-ce que ça va être d'abord pour être sûr que l'évènement peut avoir lieu il va nous falloir je pense une salle un endroit"
+ },
+ {
+  "debut": 91.94,
+  "fin": 93.11,
+  "locuteur": "042",
+  "texte": "oui en effet"
+ },
+ {
+  "debut": 92.68,
+  "fin": 93.95,
+  "locuteur": "044",
+  "texte": "c'est ce qui vous vient en premier"
+ },
+ {
+  "debut": 93.24,
+  "fin": 104.41,
+  "locuteur": "045",
+  "texte": "si on part du principe que on est sûr d avoir les invités parce que ce serait dommage de réserver la salle et qu on puisse pas les avoir ouais contacter les les trois les trois les trois koobas"
+ },
+ {
+  "debut": 98.89,
+  "fin": 103.06,
+  "locuteur": "044",
+  "texte": "ouais donc peut-être avoir les invités en premier parce qu après si on n a pas de salle on"
+ },
+ {
+  "debut": 104.58,
+  "fin": 106.51,
+  "locuteur": "044",
+  "texte": "mhm un contact des invités"
+ },
+ {
+  "debut": 104.81,
+  "fin": 105.28,
+  "locuteur": "042",
+  "texte": "oui"
+ },
+ {
+  "debut": 106.95,
+  "fin": 107.32,
+  "locuteur": "045",
+  "texte": "ouais"
+ },
+ {
+  "debut": 110.44,
+  "fin": 115.8,
+  "locuteur": "044",
+  "texte": "contact des invités euh la date approximative de début et la personne qui sera en charge"
+ },
+ {
+  "debut": 116.41,
+  "fin": 120.41,
+  "locuteur": "044",
+  "texte": "donc euh les invités ça va être les trois est ce qu on on euh"
+ },
+ {
+  "debut": 120.92,
+  "fin": 127.03,
+  "locuteur": "044",
+  "texte": "les trois personnes seront contactées par la même le même membre de ce de cette organisation euh"
+ },
+ {
+  "debut": 127.16,
+  "fin": 136.21,
+  "locuteur": "045",
+  "texte": "je pense ce serait pas mal que ce soit la même personne parce que qu euh elle peut argumenter sur le fait que ben y a telle personne qui vient et puis lui il est dispo et tout ça donc euh"
+ },
+ {
+  "debut": 129.71,
+  "fin": 131.43,
+  "locuteur": "044",
+  "texte": "mh comme ça elle pourra garder"
+ },
+ {
+  "debut": 131.13,
+  "fin": 131.59,
+  "locuteur": "042",
+  "texte": "mh"
+ },
+ {
+  "debut": 134.15,
+  "fin": 138.86,
+  "locuteur": "043",
+  "texte": "je suis d'accord et puis les demandes des uns peuvent être répercutées sur les autres etcetera"
+ },
+ {
+  "debut": 138.21,
+  "fin": 138.4,
+  "locuteur": "045",
+  "texte": "mh"
+ },
+ {
+  "debut": 138.94,
+  "fin": 139.3,
+  "locuteur": "044",
+  "texte": "ah ah"
+ },
+ {
+  "debut": 139.84,
+  "fin": 142.16,
+  "locuteur": "044",
+  "texte": "ok hum du coup"
+ },
+ {
+  "debut": 142.71,
+  "fin": 145.53,
+  "locuteur": "044",
+  "texte": "la date approximative de début je pense qu on peut s y prendre dès maintenant"
+ },
+ {
+  "debut": 146.24,
+  "fin": 148.62,
+  "locuteur": "044",
+  "texte": "pour bien prévoir les choses et que ça rentre dans les agendas de tout le monde"
+ },
+ {
+  "debut": 147.07,
+  "fin": 147.41,
+  "locuteur": "042",
+  "texte": "oui"
+ },
+ {
+  "debut": 148.86,
+  "fin": 149.07,
+  "locuteur": "042",
+  "texte": "mh"
+ },
+ {
+  "debut": 149.51,
+  "fin": 151.88,
+  "locuteur": "044",
+  "texte": "donc euh dès maintenant"
+ },
+ {
+  "debut": 152.72,
+  "fin": 155.22,
+  "locuteur": "044",
+  "texte": "pour le début et qui va pouvoir s en occuper"
+ },
+ {
+  "debut": 156.44,
+  "fin": 160.93,
+  "locuteur": "044",
+  "texte": "euh je crois que maman a été partie pour négocier avec jeff bezos le le tarif euh"
+ },
+ {
+  "debut": 161.16,
+  "fin": 164.62,
+  "locuteur": "043",
+  "texte": "ben si il attend que j arrive non je vais faire ça par mail d'abord"
+ },
+ {
+  "debut": 165.35,
+  "fin": 165.72,
+  "locuteur": "044",
+  "texte": "mhm"
+ },
+ {
+  "debut": 166.48,
+  "fin": 166.99,
+  "locuteur": "045",
+  "texte": "t'as son son mail"
+ },
+ {
+  "debut": 166.54,
+  "fin": 166.88,
+  "locuteur": "044",
+  "texte": "donc"
+ },
+ {
+  "debut": 168.05,
+  "fin": 169.18,
+  "locuteur": "043",
+  "texte": "je vais trouver ça"
+ },
+ {
+  "debut": 170.45,
+  "fin": 176.03,
+  "locuteur": "044",
+  "texte": "jeff bezos arobase amazon point com euh du coup contact"
+ },
+ {
+  "debut": 174.11,
+  "fin": 174.39,
+  "locuteur": "045",
+  "texte": "ouais"
+ },
+ {
+  "debut": 176.52,
+  "fin": 177.31,
+  "locuteur": "044",
+  "texte": "fait par"
+ },
+ {
+  "debut": 178.88,
+  "fin": 180.15,
+  "locuteur": "044",
+  "texte": "marie"
+ },
+ {
+  "debut": 182.65,
+  "fin": 189.49,
+  "locuteur": "044",
+  "texte": "est-ce qu on en rajoute des choses des détails tu fais ça par mail euh"
+ },
+ {
+  "debut": 188.79,
+  "fin": 193.16,
+  "locuteur": "042",
+  "texte": "par mail dans un premier temps parce qu après peut-être il faudra passer au moins au téléphone"
+ },
+ {
+  "debut": 191.12,
+  "fin": 192.26,
+  "locuteur": "044",
+  "texte": "mail et puis"
+ },
+ {
+  "debut": 192.91,
+  "fin": 193.8,
+  "locuteur": "043",
+  "texte": "ben après j irai le voir"
+ },
+ {
+  "debut": 193.32,
+  "fin": 195.65,
+  "locuteur": "044",
+  "texte": "puis le harceler de toute façon après jusqu'à qu il réponde hein"
+ },
+ {
+  "debut": 194.66,
+  "fin": 194.86,
+  "locuteur": "042",
+  "texte": "ouais"
+ },
+ {
+  "debut": 195.98,
+  "fin": 196.23,
+  "locuteur": "043",
+  "texte": "oui"
+ },
+ {
+  "debut": 196.31,
+  "fin": 197.24,
+  "locuteur": "044",
+  "texte": "mail puis harcèlement"
+ },
+ {
+  "debut": 196.42,
+  "fin": 196.59,
+  "locuteur": "045",
+  "texte": "mh"
+ },
+ {
+  "debut": 198.24,
+  "fin": 200.71,
+  "locuteur": "045",
+  "texte": "harcelement"
+ },
+ {
+  "debut": 201.77,
+  "fin": 207.95,
+  "locuteur": "044",
+  "texte": "ok mail puis harcèlement peut-être pour ta nièce euh on passerait d'abord par une mise en contact euh"
+ },
+ {
+  "debut": 206.12,
+  "fin": 206.57,
+  "locuteur": "042",
+  "texte": "oui"
+ },
+ {
+  "debut": 208.07,
+  "fin": 208.41,
+  "locuteur": "042",
+  "texte": "bien sûr"
+ },
+ {
+  "debut": 209.63,
+  "fin": 211.6,
+  "locuteur": "043",
+  "texte": "non mais je la connais aussi donc ça devrait le faire"
+ },
+ {
+  "debut": 210.69,
+  "fin": 211.06,
+  "locuteur": "042",
+  "texte": "oui"
+ },
+ {
+  "debut": 211.7,
+  "fin": 212.49,
+  "locuteur": "044",
+  "texte": "ah ouais ouais ok"
+ },
+ {
+  "debut": 212.15,
+  "fin": 212.41,
+  "locuteur": "042",
+  "texte": "oui"
+ },
+ {
+  "debut": 212.66,
+  "fin": 212.77,
+  "locuteur": "043",
+  "texte": "mh"
+ },
+ {
+  "debut": 214.38,
+  "fin": 216.03,
+  "locuteur": "044",
+  "texte": "on contact direct en fait tu veux"
+ },
+ {
+  "debut": 215.86,
+  "fin": 216.15,
+  "locuteur": "042",
+  "texte": "oui"
+ },
+ {
+  "debut": 217.94,
+  "fin": 220.74,
+  "locuteur": "044",
+  "texte": "ok euh tâche deux maintenant qu on a les invités"
+ },
+ {
+  "debut": 221.7,
+  "fin": 224.3,
+  "locuteur": "044",
+  "texte": "qu est ce qu il va nous falloir la salle"
+ },
+ {
+  "debut": 222.63,
+  "fin": 223.6,
+  "locuteur": "045",
+  "texte": "ben la salle"
+ },
+ {
+  "debut": 223.7,
+  "fin": 224.46,
+  "locuteur": "042",
+  "texte": "ouais ça"
+ },
+ {
+  "debut": 225.12,
+  "fin": 228.31,
+  "locuteur": "044",
+  "texte": "donc euh réservation d une salle pour les deux jours"
+ },
+ {
+  "debut": 227.74,
+  "fin": 231.61,
+  "locuteur": "042",
+  "texte": "et et là oui après communiquer effectivement sur l'évènement pour euh"
+ },
+ {
+  "debut": 232.25,
+  "fin": 232.7,
+  "locuteur": "044",
+  "texte": "mh"
+ },
+ {
+  "debut": 232.49,
+  "fin": 234.29,
+  "locuteur": "042",
+  "texte": "pour peut-être voir le retour avant non"
+ },
+ {
+  "debut": 235.2,
+  "fin": 246.13,
+  "locuteur": "042",
+  "texte": "est-ce que ça non il faut aussi dans quel sens il faut s y prendre parce que c'est ce que tu disais tout à l heure qu avant d avoir la salle il faut peut-être savoir si il y a du monde intéressé ou pas"
+ },
+ {
+  "debut": 236.25,
+  "fin": 238.33,
+  "locuteur": "044",
+  "texte": "ah c'est peut-être plus intéressant au niveau business euh"
+ },
+ {
+  "debut": 240.84,
+  "fin": 243.14,
+  "locuteur": "044",
+  "texte": "si on a la salle mais qu on a personne qui vient"
+ },
+ {
+  "debut": 244.5,
+  "fin": 244.88,
+  "locuteur": "044",
+  "texte": "c'est vrai"
+ },
+ {
+  "debut": 246.68,
+  "fin": 247.23,
+  "locuteur": "044",
+  "texte": "c'est vrai c'est vrai"
+ },
+ {
+  "debut": 247.75,
+  "fin": 248.93,
+  "locuteur": "045",
+  "texte": "faire un petit sondage"
+ },
+ {
+  "debut": 248.85,
+  "fin": 253.69,
+  "locuteur": "042",
+  "texte": "oui voilà lancer ça via les réseaux sociaux ou ouais"
+ },
+ {
+  "debut": 249.88,
+  "fin": 251.19,
+  "locuteur": "044",
+  "texte": "donc d'abord euh"
+ },
+ {
+  "debut": 250.82,
+  "fin": 252.7,
+  "locuteur": "045",
+  "texte": "un petit sondage en avant-première ouais"
+ },
+ {
+  "debut": 252.57,
+  "fin": 254.38,
+  "locuteur": "044",
+  "texte": "lancer des pré réservations"
+ },
+ {
+  "debut": 253.53,
+  "fin": 257.89,
+  "locuteur": "045",
+  "texte": "et si on organise un événement comme ça avec telle et telle personne est-ce que ça vous intéresserait"
+ },
+ {
+  "debut": 255.26,
+  "fin": 255.84,
+  "locuteur": "042",
+  "texte": "voilà"
+ },
+ {
+  "debut": 257.55,
+  "fin": 259.65,
+  "locuteur": "042",
+  "texte": "ouais peut-être faire un petit sondage"
+ },
+ {
+  "debut": 257.68,
+  "fin": 259.04,
+  "locuteur": "044",
+  "texte": "euh sonder"
+ },
+ {
+  "debut": 258.04,
+  "fin": 258.4,
+  "locuteur": "043",
+  "texte": "oui"
+ },
+ {
+  "debut": 259.9,
+  "fin": 260.22,
+  "locuteur": "045",
+  "texte": "ouais"
+ },
+ {
+  "debut": 259.96,
+  "fin": 263.39,
+  "locuteur": "044",
+  "texte": "est-ce que ce serait pas carrément la première chose à faire en fait parce que si on contacte les invités"
+ },
+ {
+  "debut": 261.84,
+  "fin": 264.71,
+  "locuteur": "045",
+  "texte": "si si si c'est la première chose à faire"
+ },
+ {
+  "debut": 262.84,
+  "fin": 264.13,
+  "locuteur": "042",
+  "texte": "ouais ouais"
+ },
+ {
+  "debut": 263.89,
+  "fin": 266.12,
+  "locuteur": "044",
+  "texte": "et que au final on a personne"
+ },
+ {
+  "debut": 265.4,
+  "fin": 267.09,
+  "locuteur": "042",
+  "texte": "c'est vrai tu as raison mh"
+ },
+ {
+  "debut": 266.25,
+  "fin": 268.79,
+  "locuteur": "045",
+  "texte": "ouais demander si ça intéresse des gens et du coup"
+ },
+ {
+  "debut": 268.23,
+  "fin": 268.54,
+  "locuteur": "042",
+  "texte": "ouais"
+ },
+ {
+  "debut": 270.45,
+  "fin": 271.76,
+  "locuteur": "044",
+  "texte": "donc du coup on va faire ça"
+ },
+ {
+  "debut": 273.34,
+  "fin": 274.91,
+  "locuteur": "044",
+  "texte": "donc on ferait des sondages"
+ },
+ {
+  "debut": 275.61,
+  "fin": 280.38,
+  "locuteur": "044",
+  "texte": "euh des peut-être des pré réservations pour voir si on a du monde qui est déjà prêt à s engager à venir"
+ },
+ {
+  "debut": 279.26,
+  "fin": 279.63,
+  "locuteur": "042",
+  "texte": "ouais je"
+ },
+ {
+  "debut": 281.89,
+  "fin": 281.99,
+  "locuteur": "045",
+  "texte": "mhm"
+ },
+ {
+  "debut": 282.57,
+  "fin": 287.2,
+  "locuteur": "044",
+  "texte": "euh sous quel enfin qui déjà qui voudrait s en occuper de ces sondages"
+ },
+ {
+  "debut": 288.84,
+  "fin": 289.97,
+  "locuteur": "042",
+  "texte": "moi je veux bien hein"
+ },
+ {
+  "debut": 290.31,
+  "fin": 294.49,
+  "locuteur": "044",
+  "texte": "donc ok sonder et euh et mettre à disposition des pré réservations"
+ },
+ {
+  "debut": 294.37,
+  "fin": 294.64,
+  "locuteur": "042",
+  "texte": "mh"
+ },
+ {
+  "debut": 296.77,
+  "fin": 297.64,
+  "locuteur": "044",
+  "texte": "par anne"
+ },
+ {
+  "debut": 298.14,
+  "fin": 298.36,
+  "locuteur": "044",
+  "texte": "tac"
+ },
+ {
+  "debut": 299.13,
+  "fin": 302.7,
+  "locuteur": "045",
+  "texte": "comme ça regarde que si tu prends son dé on ne pourra plus jouer au monopoly"
+ },
+ {
+  "debut": 306.75,
+  "fin": 307.61,
+  "locuteur": "044",
+  "texte": "pré réservation"
+ },
+ {
+  "debut": 307.98,
+  "fin": 310.69,
+  "locuteur": "043",
+  "texte": "bon il pourrait tricher toi t as dit ça"
+ },
+ {
+  "debut": 310.96,
+  "fin": 312.14,
+  "locuteur": "044",
+  "texte": "hum"
+ },
+ {
+  "debut": 313.29,
+  "fin": 322.15,
+  "locuteur": "044",
+  "texte": "on va avoir une date approximative de début pour les préservations je pense est ce qu on peut le faire dès maintenant peut-être le faire un peu plus proche de la date ben du coup si on veut"
+ },
+ {
+  "debut": 321.85,
+  "fin": 327.96,
+  "locuteur": "042",
+  "texte": "ouais mais en même temps c'est vrai que si on doit réserver la salle et tout peut-être faut peut-être le prévoir dès maintenant quoi"
+ },
+ {
+  "debut": 321.98,
+  "fin": 322.4,
+  "locuteur": "045",
+  "texte": "mhm"
+ },
+ {
+  "debut": 322.69,
+  "fin": 323.17,
+  "locuteur": "044",
+  "texte": "si on veut le faire"
+ },
+ {
+  "debut": 326.44,
+  "fin": 328.33,
+  "locuteur": "044",
+  "texte": "mh bien à l avance donc c'est dès maintenant hein"
+ },
+ {
+  "debut": 328.31,
+  "fin": 331.91,
+  "locuteur": "045",
+  "texte": "c'est dès maintenant parce qu il faudra contacter les invités dès maintenant"
+ },
+ {
+  "debut": 329.22,
+  "fin": 329.7,
+  "locuteur": "042",
+  "texte": "ouais"
+ },
+ {
+  "debut": 331.24,
+  "fin": 331.55,
+  "locuteur": "044",
+  "texte": "ouais"
+ },
+ {
+  "debut": 332.46,
+  "fin": 340.07,
+  "locuteur": "045",
+  "texte": "donc le sondage mais le sondage par contre ne pas le dater sur la demande quoi c'est-à-dire s'il y a un truc comme ça qui se crée est-ce que ça intéresserait des gens quoi puis voilà"
+ },
+ {
+  "debut": 332.66,
+  "fin": 334.36,
+  "locuteur": "044",
+  "texte": "c'est le plus important puisqu'on fait en premier"
+ },
+ {
+  "debut": 336.01,
+  "fin": 339.69,
+  "locuteur": "042",
+  "texte": "oui voilà oui mh voilà c'est ça"
+ },
+ {
+  "debut": 336.17,
+  "fin": 336.43,
+  "locuteur": "044",
+  "texte": "ouais"
+ },
+ {
+  "debut": 340.61,
+  "fin": 340.94,
+  "locuteur": "044",
+  "texte": "mhm"
+ },
+ {
+  "debut": 343.2,
+  "fin": 343.92,
+  "locuteur": "044",
+  "texte": "ok"
+ },
+ {
+  "debut": 345.13,
+  "fin": 350.18,
+  "locuteur": "044",
+  "texte": "donc on met à dispo des préservations dès maintenants fait par anne et euh on le date pas"
+ },
+ {
+  "debut": 350.94,
+  "fin": 352.05,
+  "locuteur": "044",
+  "texte": "euh ok"
+ },
+ {
+  "debut": 354.61,
+  "fin": 363.32,
+  "locuteur": "044",
+  "texte": "ensuite donc en deuxième on aurait le contact des invités qui sera fait par maman donc là on aurait des personnes qui vont venir des invités à mettre en contact et enfin on peut arriver sur la salle"
+ },
+ {
+  "debut": 357.24,
+  "fin": 357.5,
+  "locuteur": "042",
+  "texte": "mh"
+ },
+ {
+  "debut": 363.67,
+  "fin": 363.91,
+  "locuteur": "042",
+  "texte": "mh"
+ },
+ {
+  "debut": 363.87,
+  "fin": 365.59,
+  "locuteur": "045",
+  "texte": "ouais on va enfin arriver sur la salle"
+ },
+ {
+  "debut": 365.61,
+  "fin": 370.91,
+  "locuteur": "044",
+  "texte": "réservation d une salle hum donc on avait dit la salle c'était quoi l exemple que t avais donné"
+ },
+ {
+  "debut": 371.06,
+  "fin": 371.8,
+  "locuteur": "045",
+  "texte": "palais des congrès"
+ },
+ {
+  "debut": 371.66,
+  "fin": 372.97,
+  "locuteur": "044",
+  "texte": "palais des congrès c'est pas mal hein je pense"
+ },
+ {
+  "debut": 373.07,
+  "fin": 373.4,
+  "locuteur": "043",
+  "texte": "mh"
+ },
+ {
+  "debut": 373.1,
+  "fin": 373.36,
+  "locuteur": "042",
+  "texte": "ouais"
+ },
+ {
+  "debut": 373.13,
+  "fin": 374.08,
+  "locuteur": "045",
+  "texte": "ouais c'est bien ouais"
+ },
+ {
+  "debut": 374.19,
+  "fin": 374.96,
+  "locuteur": "044",
+  "texte": "donc une salle"
+ },
+ {
+  "debut": 375.61,
+  "fin": 376.45,
+  "locuteur": "044",
+  "texte": "palais des congrès"
+ },
+ {
+  "debut": 377.62,
+  "fin": 378.61,
+  "locuteur": "044",
+  "texte": "euh"
+ },
+ {
+  "debut": 379.21,
+  "fin": 385.42,
+  "locuteur": "044",
+  "texte": "networking pour euh pour réussir à avoir cette salle peut-être parce que je pense que ça doit pas être si facile"
+ },
+ {
+  "debut": 382.68,
+  "fin": 383.09,
+  "locuteur": "045",
+  "texte": "hum hum"
+ },
+ {
+  "debut": 382.97,
+  "fin": 383.31,
+  "locuteur": "042",
+  "texte": "ouais"
+ },
+ {
+  "debut": 385.65,
+  "fin": 387.48,
+  "locuteur": "045",
+  "texte": "et non on fait bien de s y prendre un an à l avance quand même"
+ },
+ {
+  "debut": 387.3,
+  "fin": 388.18,
+  "locuteur": "042",
+  "texte": "oui je pense"
+ },
+ {
+  "debut": 387.66,
+  "fin": 387.88,
+  "locuteur": "044",
+  "texte": "mh"
+ },
+ {
+  "debut": 389.49,
+  "fin": 394.56,
+  "locuteur": "044",
+  "texte": "et hum qui qui pourrait s occuper de choper cette salle"
+ },
+ {
+  "debut": 389.99,
+  "fin": 391.29,
+  "locuteur": "045",
+  "texte": "et c'est pas gagné"
+ },
+ {
+  "debut": 391.32,
+  "fin": 392.61,
+  "locuteur": "042",
+  "texte": "non non c'est pas gagné"
+ },
+ {
+  "debut": 394.75,
+  "fin": 395.34,
+  "locuteur": "045",
+  "texte": "je m en occupe"
+ },
+ {
+  "debut": 395.73,
+  "fin": 397.35,
+  "locuteur": "044",
+  "texte": "aller c'est pour christophe"
+ },
+ {
+  "debut": 398.83,
+  "fin": 400.26,
+  "locuteur": "044",
+  "texte": "à partir de dès maintenant"
+ },
+ {
+  "debut": 400.78,
+  "fin": 402.08,
+  "locuteur": "044",
+  "texte": "dès que c'est possible"
+ },
+ {
+  "debut": 402.38,
+  "fin": 402.66,
+  "locuteur": "045",
+  "texte": "ouais"
+ },
+ {
+  "debut": 403.27,
+  "fin": 406.61,
+  "locuteur": "044",
+  "texte": "en fait toutes les toutes les trucs temporels ça va être dès maintenant parce que"
+ },
+ {
+  "debut": 408.2,
+  "fin": 409.04,
+  "locuteur": "044",
+  "texte": "faut faire les choses quoi"
+ },
+ {
+  "debut": 410.08,
+  "fin": 410.32,
+  "locuteur": "044",
+  "texte": "ok"
+ }
+]

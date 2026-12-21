@@ -1,0 +1,206 @@
+[
+ {
+  "debut": 0.6,
+  "fin": 9.92,
+  "locuteur": "Andry",
+  "texte": "Bon, on commence ? Il est neuf heures cinq. Euh, trois points ce matin : l'avancement du sprint, le bug de connexion, et la démo client. Fanja, tu commences ?"
+ },
+ {
+  "debut": 10.52,
+  "fin": 24.35,
+  "locuteur": "Fanja",
+  "texte": "Oui. Alors, l'écran de recherche des lignes est terminé. On peut chercher un arrêt par son nom, et ça affiche les lignes qui passent. Sur les trois cent quarante arrêts, tout s'affiche correctement. Les tests passent à quatre-vingt-cinq pour cent."
+ },
+ {
+  "debut": 24.95,
+  "fin": 28.57,
+  "locuteur": "Andry",
+  "texte": "Quatre-vingt-cinq, c'est bien. Et les quinze pour cent qui restent ?"
+ },
+ {
+  "debut": 29.17,
+  "fin": 40.53,
+  "locuteur": "Fanja",
+  "texte": "C'est surtout le bug de connexion. Sur Android 12, quand il n'y a pas de réseau, l'application plante au lieu d'afficher le message d'erreur. Ça vient de l'appel à l'API au démarrage."
+ },
+ {
+  "debut": 41.13,
+  "fin": 44.9,
+  "locuteur": "Hery",
+  "texte": "Ah oui, je l'ai eu aussi sur mon téléphone, hier."
+ },
+ {
+  "debut": 45.5,
+  "fin": 47.34,
+  "locuteur": "Andry",
+  "texte": "Et les favoris, où on en est ?"
+ },
+ {
+  "debut": 47.94,
+  "fin": 56.78,
+  "locuteur": "Fanja",
+  "texte": "Les favoris marchent. On peut enregistrer jusqu'à dix arrêts. Il reste juste l'icône à changer, mais c'est Hery qui l'a déjà refaite."
+ },
+ {
+  "debut": 57.38,
+  "fin": 69.6,
+  "locuteur": "Hery",
+  "texte": "Oui, et sinon, on a fait tester l'appli à cinq étudiants la semaine dernière. Ils trouvent la recherche claire. Par contre, ils voudraient voir l'heure du prochain bus."
+ },
+ {
+  "debut": 70.2,
+  "fin": 75.43,
+  "locuteur": "Andry",
+  "texte": "Hmm, l'heure du prochain bus… on n'a pas les données en temps réel. Ça, ce n'est pas pour cette version."
+ },
+ {
+  "debut": 76.03,
+  "fin": 83.09,
+  "locuteur": "Andry",
+  "texte": "Bon. Revenons au bug. C'est bloquant pour la démo, ça. Fanja, tu peux corriger ce bug d'ici mercredi ?"
+ },
+ {
+  "debut": 83.69,
+  "fin": 85.92,
+  "locuteur": "Fanja",
+  "texte": "Oui, d'ici mercredi c'est faisable."
+ },
+ {
+  "debut": 86.52,
+  "fin": 88.67,
+  "locuteur": "Andry",
+  "texte": "Parfait. Euh… Hery, côté design ?"
+ },
+ {
+  "debut": 89.27,
+  "fin": 99.65,
+  "locuteur": "Hery",
+  "texte": "Alors, j'ai fini les icônes des lignes. Et, euh, j'avais une idée : refaire toute l'interface en mode sombre avant la démo. Ça ferait plus moderne."
+ },
+ {
+  "debut": 100.25,
+  "fin": 108.15,
+  "locuteur": "Andry",
+  "texte": "Hmm. Toute l'interface, avant la démo… Non. On n'a pas le temps, on laisse tomber pour l'instant. On en parlera pour la version suivante."
+ },
+ {
+  "debut": 108.75,
+  "fin": 110.05,
+  "locuteur": "Hery",
+  "texte": "Bon, d'accord."
+ },
+ {
+  "debut": 110.65,
+  "fin": 116.93,
+  "locuteur": "Andry",
+  "texte": "Par contre, il nous faut les maquettes de l'écran d'accueil. Hery, tu peux les préparer avant le 10 décembre ?"
+ },
+ {
+  "debut": 117.53,
+  "fin": 120.55,
+  "locuteur": "Hery",
+  "texte": "Avant le 10 décembre, oui, pas de souci."
+ },
+ {
+  "debut": 121.15,
+  "fin": 124.61,
+  "locuteur": "Fanja",
+  "texte": "Et le paiement mobile ? Le client en parlait la dernière fois."
+ },
+ {
+  "debut": 125.21,
+  "fin": 135.12,
+  "locuteur": "Andry",
+  "texte": "Justement. J'ai regardé : l'intégration demande au moins trois semaines. Donc on sort le paiement mobile de la version 1.2. C'est décidé, on le garde pour la version 2."
+ },
+ {
+  "debut": 135.72,
+  "fin": 138.86,
+  "locuteur": "Fanja",
+  "texte": "Ça me va, ça me laisse du temps pour la stabilité."
+ },
+ {
+  "debut": 139.46,
+  "fin": 145.77,
+  "locuteur": "Hery",
+  "texte": "Et la liste des arrêts ? Elle date de l'an dernier, il y a des arrêts qui ont changé de place."
+ },
+ {
+  "debut": 146.37,
+  "fin": 151.64,
+  "locuteur": "Andry",
+  "texte": "Oui, quelqu'un devra mettre à jour la liste des arrêts. Mais pas cette semaine, on a la démo."
+ },
+ {
+  "debut": 152.24,
+  "fin": 152.87,
+  "locuteur": "Hery",
+  "texte": "OK."
+ },
+ {
+  "debut": 153.47,
+  "fin": 159.64,
+  "locuteur": "Andry",
+  "texte": "Dernier point, la démo. Elle est fixée au vendredi 11 décembre, à quatorze heures, chez le client."
+ },
+ {
+  "debut": 160.24,
+  "fin": 162.58,
+  "locuteur": "Hery",
+  "texte": "On leur montre quoi, exactement ?"
+ },
+ {
+  "debut": 163.18,
+  "fin": 171.96,
+  "locuteur": "Andry",
+  "texte": "La recherche des lignes, les favoris, et le nouvel écran d'accueil si les maquettes sont prêtes. Pas plus. Vingt minutes de démo, puis les questions."
+ },
+ {
+  "debut": 172.56,
+  "fin": 174.95,
+  "locuteur": "Fanja",
+  "texte": "Andry, tu envoies l'invitation au client ?"
+ },
+ {
+  "debut": 175.55,
+  "fin": 178.28,
+  "locuteur": "Andry",
+  "texte": "Oui, je l'envoie aujourd'hui, avec l'ordre du jour."
+ },
+ {
+  "debut": 178.88,
+  "fin": 180.79,
+  "locuteur": "Fanja",
+  "texte": "Et on fait une répétition avant ?"
+ },
+ {
+  "debut": 181.39,
+  "fin": 184.14,
+  "locuteur": "Andry",
+  "texte": "Euh, peut-être. On verra selon l'avancement du bug."
+ },
+ {
+  "debut": 184.74,
+  "fin": 195.77,
+  "locuteur": "Andry",
+  "texte": "Bon, je résume : Fanja corrige le bug Android d'ici mercredi, Hery fait les maquettes avant le 10, moi j'envoie l'invitation aujourd'hui, et le paiement mobile passe en version 2. C'est bon pour tout le monde ?"
+ },
+ {
+  "debut": 196.37,
+  "fin": 196.65,
+  "locuteur": "Fanja",
+  "texte": "Oui."
+ },
+ {
+  "debut": 197.25,
+  "fin": 198.5,
+  "locuteur": "Hery",
+  "texte": "Oui, c'est bon."
+ },
+ {
+  "debut": 199.1,
+  "fin": 200.96,
+  "locuteur": "Andry",
+  "texte": "Merci, bonne semaine."
+ }
+]

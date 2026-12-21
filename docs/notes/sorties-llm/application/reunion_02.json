@@ -1,0 +1,3666 @@
+{
+  "identifiant": "2026-12-02-organisation-de-la-journee-portes-ouvertes",
+  "titre": "Organisation de la journée portes ouvertes",
+  "date_reunion": "2026-12-02",
+  "participants": [
+    "Miora",
+    "Tsiry",
+    "Lalaina",
+    "Rado"
+  ],
+  "fichier_audio": "audio.wav",
+  "transcription": {
+    "fichier_audio": "C:\\Users\\Niaina Mamihasina\\my folder\\self\\nlp-arato\\data\\sorties\\2026-12-02-organisation-de-la-journee-portes-ouvertes\\audio.wav",
+    "modele": "small",
+    "langue": "fr",
+    "duree_audio": 217.9209375,
+    "duree_traitement": 238.2200959000038,
+    "duree_diarisation": 63.159351600013906,
+    "segments": [
+      {
+        "debut": 0.24,
+        "fin": 8.66,
+        "texte": "Bonjour à tous, merci d'être venus. On a quatre points pour la journée porte ouverte, le budget, le programme, la communication et la logistique.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 0.24,
+            "fin": 0.98,
+            "texte": " Bonjour"
+          },
+          {
+            "debut": 0.98,
+            "fin": 1.22,
+            "texte": " à"
+          },
+          {
+            "debut": 1.22,
+            "fin": 1.48,
+            "texte": " tous,"
+          },
+          {
+            "debut": 1.72,
+            "fin": 1.88,
+            "texte": " merci"
+          },
+          {
+            "debut": 1.88,
+            "fin": 2.18,
+            "texte": " d"
+          },
+          {
+            "debut": 2.18,
+            "fin": 2.28,
+            "texte": "'être"
+          },
+          {
+            "debut": 2.28,
+            "fin": 2.82,
+            "texte": " venus."
+          },
+          {
+            "debut": 2.98,
+            "fin": 3.04,
+            "texte": " On"
+          },
+          {
+            "debut": 3.04,
+            "fin": 3.14,
+            "texte": " a"
+          },
+          {
+            "debut": 3.14,
+            "fin": 3.38,
+            "texte": " quatre"
+          },
+          {
+            "debut": 3.38,
+            "fin": 3.72,
+            "texte": " points"
+          },
+          {
+            "debut": 3.72,
+            "fin": 3.9,
+            "texte": " pour"
+          },
+          {
+            "debut": 3.9,
+            "fin": 4.04,
+            "texte": " la"
+          },
+          {
+            "debut": 4.04,
+            "fin": 4.22,
+            "texte": " journée"
+          },
+          {
+            "debut": 4.22,
+            "fin": 4.6,
+            "texte": " porte"
+          },
+          {
+            "debut": 4.6,
+            "fin": 5.32,
+            "texte": " ouverte,"
+          },
+          {
+            "debut": 5.4,
+            "fin": 5.48,
+            "texte": " le"
+          },
+          {
+            "debut": 5.48,
+            "fin": 5.82,
+            "texte": " budget,"
+          },
+          {
+            "debut": 6.22,
+            "fin": 6.28,
+            "texte": " le"
+          },
+          {
+            "debut": 6.28,
+            "fin": 6.66,
+            "texte": " programme,"
+          },
+          {
+            "debut": 6.86,
+            "fin": 6.98,
+            "texte": " la"
+          },
+          {
+            "debut": 6.98,
+            "fin": 7.48,
+            "texte": " communication"
+          },
+          {
+            "debut": 7.48,
+            "fin": 7.8,
+            "texte": " et"
+          },
+          {
+            "debut": 7.8,
+            "fin": 7.92,
+            "texte": " la"
+          },
+          {
+            "debut": 7.92,
+            "fin": 8.66,
+            "texte": " logistique."
+          }
+        ]
+      },
+      {
+        "debut": 8.94,
+        "fin": 15.04,
+        "texte": "D'abord, j'ai vu l'administration hier, la journée aura lieu le samedi 19 décembre, de 9 heures à 16 heures.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 8.94,
+            "fin": 9.14,
+            "texte": " D"
+          },
+          {
+            "debut": 9.14,
+            "fin": 9.44,
+            "texte": "'abord,"
+          },
+          {
+            "debut": 9.68,
+            "fin": 9.74,
+            "texte": " j"
+          },
+          {
+            "debut": 9.74,
+            "fin": 9.78,
+            "texte": "'ai"
+          },
+          {
+            "debut": 9.78,
+            "fin": 9.92,
+            "texte": " vu"
+          },
+          {
+            "debut": 9.92,
+            "fin": 10.04,
+            "texte": " l"
+          },
+          {
+            "debut": 10.04,
+            "fin": 10.74,
+            "texte": "'administration"
+          },
+          {
+            "debut": 10.74,
+            "fin": 11.0,
+            "texte": " hier,"
+          },
+          {
+            "debut": 11.22,
+            "fin": 11.28,
+            "texte": " la"
+          },
+          {
+            "debut": 11.28,
+            "fin": 11.48,
+            "texte": " journée"
+          },
+          {
+            "debut": 11.48,
+            "fin": 11.9,
+            "texte": " aura"
+          },
+          {
+            "debut": 11.9,
+            "fin": 12.14,
+            "texte": " lieu"
+          },
+          {
+            "debut": 12.14,
+            "fin": 12.28,
+            "texte": " le"
+          },
+          {
+            "debut": 12.28,
+            "fin": 12.64,
+            "texte": " samedi"
+          },
+          {
+            "debut": 12.64,
+            "fin": 13.1,
+            "texte": " 19"
+          },
+          {
+            "debut": 13.1,
+            "fin": 13.74,
+            "texte": " décembre,"
+          },
+          {
+            "debut": 13.92,
+            "fin": 14.02,
+            "texte": " de"
+          },
+          {
+            "debut": 14.02,
+            "fin": 14.22,
+            "texte": " 9"
+          },
+          {
+            "debut": 14.22,
+            "fin": 14.38,
+            "texte": " heures"
+          },
+          {
+            "debut": 14.38,
+            "fin": 14.56,
+            "texte": " à"
+          },
+          {
+            "debut": 14.56,
+            "fin": 14.78,
+            "texte": " 16"
+          },
+          {
+            "debut": 14.78,
+            "fin": 15.04,
+            "texte": " heures."
+          }
+        ]
+      },
+      {
+        "debut": 15.64,
+        "fin": 18.2,
+        "texte": "Super, c'est sûr, alors ?",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 15.64,
+            "fin": 16.08,
+            "texte": " Super,"
+          },
+          {
+            "debut": 16.4,
+            "fin": 16.66,
+            "texte": " c"
+          },
+          {
+            "debut": 16.66,
+            "fin": 16.68,
+            "texte": "'est"
+          },
+          {
+            "debut": 16.68,
+            "fin": 16.98,
+            "texte": " sûr,"
+          },
+          {
+            "debut": 17.18,
+            "fin": 17.4,
+            "texte": " alors"
+          },
+          {
+            "debut": 17.4,
+            "fin": 18.2,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 18.2,
+        "fin": 21.86,
+        "texte": "Oui, c'est confirmé pour le 19. C'est l'heure, le budget.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 18.2,
+            "fin": 18.5,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 18.7,
+            "fin": 18.78,
+            "texte": " c"
+          },
+          {
+            "debut": 18.78,
+            "fin": 18.8,
+            "texte": "'est"
+          },
+          {
+            "debut": 18.8,
+            "fin": 19.38,
+            "texte": " confirmé"
+          },
+          {
+            "debut": 19.38,
+            "fin": 19.6,
+            "texte": " pour"
+          },
+          {
+            "debut": 19.6,
+            "fin": 19.7,
+            "texte": " le"
+          },
+          {
+            "debut": 19.7,
+            "fin": 20.04,
+            "texte": " 19."
+          },
+          {
+            "debut": 20.56,
+            "fin": 20.86,
+            "texte": " C"
+          },
+          {
+            "debut": 20.86,
+            "fin": 20.9,
+            "texte": "'est"
+          },
+          {
+            "debut": 20.9,
+            "fin": 21.08,
+            "texte": " l"
+          },
+          {
+            "debut": 21.08,
+            "fin": 21.14,
+            "texte": "'heure,"
+          },
+          {
+            "debut": 21.34,
+            "fin": 21.48,
+            "texte": " le"
+          },
+          {
+            "debut": 21.48,
+            "fin": 21.86,
+            "texte": " budget."
+          }
+        ]
+      },
+      {
+        "debut": 22.62,
+        "fin": 33.06,
+        "texte": "Alors, on a 1 200 000 agiris au total. Il y a la subvention de l'école et heur, ce qui reste de la vente des t-shirts. On attend à peu près 150 visiteurs.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 22.62,
+            "fin": 23.1,
+            "texte": " Alors,"
+          },
+          {
+            "debut": 23.48,
+            "fin": 23.62,
+            "texte": " on"
+          },
+          {
+            "debut": 23.62,
+            "fin": 23.78,
+            "texte": " a"
+          },
+          {
+            "debut": 23.78,
+            "fin": 23.9,
+            "texte": " 1"
+          },
+          {
+            "debut": 23.9,
+            "fin": 24.26,
+            "texte": " 200"
+          },
+          {
+            "debut": 24.26,
+            "fin": 24.64,
+            "texte": " 000"
+          },
+          {
+            "debut": 24.64,
+            "fin": 25.14,
+            "texte": " agiris"
+          },
+          {
+            "debut": 25.14,
+            "fin": 25.26,
+            "texte": " au"
+          },
+          {
+            "debut": 25.26,
+            "fin": 25.62,
+            "texte": " total."
+          },
+          {
+            "debut": 25.92,
+            "fin": 26.02,
+            "texte": " Il"
+          },
+          {
+            "debut": 26.02,
+            "fin": 26.24,
+            "texte": " y"
+          },
+          {
+            "debut": 26.24,
+            "fin": 26.32,
+            "texte": " a"
+          },
+          {
+            "debut": 26.32,
+            "fin": 26.42,
+            "texte": " la"
+          },
+          {
+            "debut": 26.42,
+            "fin": 26.98,
+            "texte": " subvention"
+          },
+          {
+            "debut": 26.98,
+            "fin": 27.16,
+            "texte": " de"
+          },
+          {
+            "debut": 27.16,
+            "fin": 27.28,
+            "texte": " l"
+          },
+          {
+            "debut": 27.28,
+            "fin": 27.5,
+            "texte": "'école"
+          },
+          {
+            "debut": 27.5,
+            "fin": 27.82,
+            "texte": " et"
+          },
+          {
+            "debut": 27.82,
+            "fin": 28.2,
+            "texte": " heur,"
+          },
+          {
+            "debut": 28.38,
+            "fin": 28.5,
+            "texte": " ce"
+          },
+          {
+            "debut": 28.5,
+            "fin": 28.72,
+            "texte": " qui"
+          },
+          {
+            "debut": 28.72,
+            "fin": 29.0,
+            "texte": " reste"
+          },
+          {
+            "debut": 29.0,
+            "fin": 29.24,
+            "texte": " de"
+          },
+          {
+            "debut": 29.24,
+            "fin": 29.36,
+            "texte": " la"
+          },
+          {
+            "debut": 29.36,
+            "fin": 29.56,
+            "texte": " vente"
+          },
+          {
+            "debut": 29.56,
+            "fin": 29.74,
+            "texte": " des"
+          },
+          {
+            "debut": 29.74,
+            "fin": 29.92,
+            "texte": " t"
+          },
+          {
+            "debut": 29.92,
+            "fin": 30.18,
+            "texte": "-shirts."
+          },
+          {
+            "debut": 30.68,
+            "fin": 30.82,
+            "texte": " On"
+          },
+          {
+            "debut": 30.82,
+            "fin": 31.14,
+            "texte": " attend"
+          },
+          {
+            "debut": 31.14,
+            "fin": 31.36,
+            "texte": " à"
+          },
+          {
+            "debut": 31.36,
+            "fin": 31.52,
+            "texte": " peu"
+          },
+          {
+            "debut": 31.52,
+            "fin": 31.8,
+            "texte": " près"
+          },
+          {
+            "debut": 31.8,
+            "fin": 32.22,
+            "texte": " 150"
+          },
+          {
+            "debut": 32.22,
+            "fin": 33.06,
+            "texte": " visiteurs."
+          }
+        ]
+      },
+      {
+        "debut": 34.06,
+        "fin": 38.46,
+        "texte": "Est-ce qu'on pourrait faire venir un groupe de musique ? Un vrai concert s'attirait du monde.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 34.06,
+            "fin": 34.06,
+            "texte": " Est"
+          },
+          {
+            "debut": 34.06,
+            "fin": 34.16,
+            "texte": "-ce"
+          },
+          {
+            "debut": 34.16,
+            "fin": 34.26,
+            "texte": " qu"
+          },
+          {
+            "debut": 34.26,
+            "fin": 34.28,
+            "texte": "'on"
+          },
+          {
+            "debut": 34.28,
+            "fin": 34.5,
+            "texte": " pourrait"
+          },
+          {
+            "debut": 34.5,
+            "fin": 34.74,
+            "texte": " faire"
+          },
+          {
+            "debut": 34.74,
+            "fin": 35.0,
+            "texte": " venir"
+          },
+          {
+            "debut": 35.0,
+            "fin": 35.24,
+            "texte": " un"
+          },
+          {
+            "debut": 35.24,
+            "fin": 35.46,
+            "texte": " groupe"
+          },
+          {
+            "debut": 35.46,
+            "fin": 35.66,
+            "texte": " de"
+          },
+          {
+            "debut": 35.66,
+            "fin": 36.02,
+            "texte": " musique"
+          },
+          {
+            "debut": 36.02,
+            "fin": 36.4,
+            "texte": " ?"
+          },
+          {
+            "debut": 36.4,
+            "fin": 36.52,
+            "texte": " Un"
+          },
+          {
+            "debut": 36.52,
+            "fin": 36.72,
+            "texte": " vrai"
+          },
+          {
+            "debut": 36.72,
+            "fin": 37.14,
+            "texte": " concert"
+          },
+          {
+            "debut": 37.14,
+            "fin": 37.64,
+            "texte": " s"
+          },
+          {
+            "debut": 37.64,
+            "fin": 38.02,
+            "texte": "'attirait"
+          },
+          {
+            "debut": 38.02,
+            "fin": 38.16,
+            "texte": " du"
+          },
+          {
+            "debut": 38.16,
+            "fin": 38.46,
+            "texte": " monde."
+          }
+        ]
+      },
+      {
+        "debut": 39.42,
+        "fin": 45.22,
+        "texte": "J'ai demandé, un groupe, c'est 900 000 agiris. À lui seul, ça prendrait les trois quarts du budget.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 39.42,
+            "fin": 39.66,
+            "texte": " J"
+          },
+          {
+            "debut": 39.66,
+            "fin": 39.76,
+            "texte": "'ai"
+          },
+          {
+            "debut": 39.76,
+            "fin": 40.14,
+            "texte": " demandé,"
+          },
+          {
+            "debut": 40.52,
+            "fin": 40.72,
+            "texte": " un"
+          },
+          {
+            "debut": 40.72,
+            "fin": 41.1,
+            "texte": " groupe,"
+          },
+          {
+            "debut": 41.24,
+            "fin": 41.46,
+            "texte": " c"
+          },
+          {
+            "debut": 41.46,
+            "fin": 41.5,
+            "texte": "'est"
+          },
+          {
+            "debut": 41.5,
+            "fin": 41.74,
+            "texte": " 900"
+          },
+          {
+            "debut": 41.74,
+            "fin": 42.06,
+            "texte": " 000"
+          },
+          {
+            "debut": 42.06,
+            "fin": 42.48,
+            "texte": " agiris."
+          },
+          {
+            "debut": 42.66,
+            "fin": 42.82,
+            "texte": " À"
+          },
+          {
+            "debut": 42.82,
+            "fin": 42.98,
+            "texte": " lui"
+          },
+          {
+            "debut": 42.98,
+            "fin": 43.32,
+            "texte": " seul,"
+          },
+          {
+            "debut": 43.64,
+            "fin": 43.78,
+            "texte": " ça"
+          },
+          {
+            "debut": 43.78,
+            "fin": 44.18,
+            "texte": " prendrait"
+          },
+          {
+            "debut": 44.18,
+            "fin": 44.28,
+            "texte": " les"
+          },
+          {
+            "debut": 44.28,
+            "fin": 44.52,
+            "texte": " trois"
+          },
+          {
+            "debut": 44.52,
+            "fin": 44.74,
+            "texte": " quarts"
+          },
+          {
+            "debut": 44.74,
+            "fin": 44.92,
+            "texte": " du"
+          },
+          {
+            "debut": 44.92,
+            "fin": 45.22,
+            "texte": " budget."
+          }
+        ]
+      },
+      {
+        "debut": 46.0,
+        "fin": 48.78,
+        "texte": "Oui, c'est trop cher. On ne fait pas de concert.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 46.0,
+            "fin": 46.42,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 46.76,
+            "fin": 46.84,
+            "texte": " c"
+          },
+          {
+            "debut": 46.84,
+            "fin": 46.88,
+            "texte": "'est"
+          },
+          {
+            "debut": 46.88,
+            "fin": 47.12,
+            "texte": " trop"
+          },
+          {
+            "debut": 47.12,
+            "fin": 47.44,
+            "texte": " cher."
+          },
+          {
+            "debut": 47.7,
+            "fin": 47.76,
+            "texte": " On"
+          },
+          {
+            "debut": 47.76,
+            "fin": 47.9,
+            "texte": " ne"
+          },
+          {
+            "debut": 47.9,
+            "fin": 48.08,
+            "texte": " fait"
+          },
+          {
+            "debut": 48.08,
+            "fin": 48.32,
+            "texte": " pas"
+          },
+          {
+            "debut": 48.32,
+            "fin": 48.46,
+            "texte": " de"
+          },
+          {
+            "debut": 48.46,
+            "fin": 48.78,
+            "texte": " concert."
+          }
+        ]
+      },
+      {
+        "debut": 48.78,
+        "fin": 49.68,
+        "texte": "On",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 48.78,
+            "fin": 49.68,
+            "texte": " On"
+          }
+        ]
+      },
+      {
+        "debut": 49.68,
+        "fin": 59.46,
+        "texte": "pourrait faire une scène ouverte à la place. Les étudiants qui jouent d'un instrument passent chacun leur tour. Ça ne coûte rien.",
+        "locuteur": "Locuteur 4",
+        "mots": [
+          {
+            "debut": 49.68,
+            "fin": 50.08,
+            "texte": " pourrait"
+          },
+          {
+            "debut": 50.08,
+            "fin": 50.48,
+            "texte": " faire"
+          },
+          {
+            "debut": 50.48,
+            "fin": 50.78,
+            "texte": " une"
+          },
+          {
+            "debut": 50.78,
+            "fin": 51.18,
+            "texte": " scène"
+          },
+          {
+            "debut": 51.18,
+            "fin": 52.08,
+            "texte": " ouverte"
+          },
+          {
+            "debut": 52.08,
+            "fin": 52.4,
+            "texte": " à"
+          },
+          {
+            "debut": 52.4,
+            "fin": 52.5,
+            "texte": " la"
+          },
+          {
+            "debut": 52.5,
+            "fin": 53.04,
+            "texte": " place."
+          },
+          {
+            "debut": 53.62,
+            "fin": 53.74,
+            "texte": " Les"
+          },
+          {
+            "debut": 53.74,
+            "fin": 54.56,
+            "texte": " étudiants"
+          },
+          {
+            "debut": 54.56,
+            "fin": 54.82,
+            "texte": " qui"
+          },
+          {
+            "debut": 54.82,
+            "fin": 55.14,
+            "texte": " jouent"
+          },
+          {
+            "debut": 55.14,
+            "fin": 55.24,
+            "texte": " d"
+          },
+          {
+            "debut": 55.24,
+            "fin": 55.36,
+            "texte": "'un"
+          },
+          {
+            "debut": 55.36,
+            "fin": 55.86,
+            "texte": " instrument"
+          },
+          {
+            "debut": 55.86,
+            "fin": 56.54,
+            "texte": " passent"
+          },
+          {
+            "debut": 56.54,
+            "fin": 56.98,
+            "texte": " chacun"
+          },
+          {
+            "debut": 56.98,
+            "fin": 57.32,
+            "texte": " leur"
+          },
+          {
+            "debut": 57.32,
+            "fin": 57.64,
+            "texte": " tour."
+          },
+          {
+            "debut": 58.16,
+            "fin": 58.46,
+            "texte": " Ça"
+          },
+          {
+            "debut": 58.46,
+            "fin": 58.68,
+            "texte": " ne"
+          },
+          {
+            "debut": 58.68,
+            "fin": 59.02,
+            "texte": " coûte"
+          },
+          {
+            "debut": 59.02,
+            "fin": 59.46,
+            "texte": " rien."
+          }
+        ]
+      },
+      {
+        "debut": 60.02,
+        "fin": 62.04,
+        "texte": "Ça me plait, tout le monde est d'accord.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 60.02,
+            "fin": 60.28,
+            "texte": " Ça"
+          },
+          {
+            "debut": 60.28,
+            "fin": 60.42,
+            "texte": " me"
+          },
+          {
+            "debut": 60.42,
+            "fin": 60.72,
+            "texte": " plait,"
+          },
+          {
+            "debut": 60.84,
+            "fin": 60.96,
+            "texte": " tout"
+          },
+          {
+            "debut": 60.96,
+            "fin": 61.12,
+            "texte": " le"
+          },
+          {
+            "debut": 61.12,
+            "fin": 61.4,
+            "texte": " monde"
+          },
+          {
+            "debut": 61.4,
+            "fin": 61.7,
+            "texte": " est"
+          },
+          {
+            "debut": 61.7,
+            "fin": 61.82,
+            "texte": " d"
+          },
+          {
+            "debut": 61.82,
+            "fin": 62.04,
+            "texte": "'accord."
+          }
+        ]
+      },
+      {
+        "debut": 62.9,
+        "fin": 63.18,
+        "texte": "Oui.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 62.9,
+            "fin": 63.18,
+            "texte": " Oui."
+          }
+        ]
+      },
+      {
+        "debut": 64.0,
+        "fin": 64.86,
+        "texte": "Oui, oui.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 64.0,
+            "fin": 64.38,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 64.58,
+            "fin": 64.86,
+            "texte": " oui."
+          }
+        ]
+      },
+      {
+        "debut": 65.6,
+        "fin": 67.92,
+        "texte": "Alors, on part sur la scène ouverte.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 65.6,
+            "fin": 65.92,
+            "texte": " Alors,"
+          },
+          {
+            "debut": 66.3,
+            "fin": 66.38,
+            "texte": " on"
+          },
+          {
+            "debut": 66.38,
+            "fin": 66.72,
+            "texte": " part"
+          },
+          {
+            "debut": 66.72,
+            "fin": 67.0,
+            "texte": " sur"
+          },
+          {
+            "debut": 67.0,
+            "fin": 67.16,
+            "texte": " la"
+          },
+          {
+            "debut": 67.16,
+            "fin": 67.38,
+            "texte": " scène"
+          },
+          {
+            "debut": 67.38,
+            "fin": 67.92,
+            "texte": " ouverte."
+          }
+        ]
+      },
+      {
+        "debut": 68.7,
+        "fin": 71.8,
+        "texte": "Et le reste du programme, on garde ce qu'on avait dit.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 68.7,
+            "fin": 68.84,
+            "texte": " Et"
+          },
+          {
+            "debut": 68.84,
+            "fin": 69.04,
+            "texte": " le"
+          },
+          {
+            "debut": 69.04,
+            "fin": 69.28,
+            "texte": " reste"
+          },
+          {
+            "debut": 69.28,
+            "fin": 69.56,
+            "texte": " du"
+          },
+          {
+            "debut": 69.56,
+            "fin": 70.04,
+            "texte": " programme,"
+          },
+          {
+            "debut": 70.42,
+            "fin": 70.48,
+            "texte": " on"
+          },
+          {
+            "debut": 70.48,
+            "fin": 70.84,
+            "texte": " garde"
+          },
+          {
+            "debut": 70.84,
+            "fin": 71.12,
+            "texte": " ce"
+          },
+          {
+            "debut": 71.12,
+            "fin": 71.24,
+            "texte": " qu"
+          },
+          {
+            "debut": 71.24,
+            "fin": 71.3,
+            "texte": "'on"
+          },
+          {
+            "debut": 71.3,
+            "fin": 71.54,
+            "texte": " avait"
+          },
+          {
+            "debut": 71.54,
+            "fin": 71.8,
+            "texte": " dit."
+          }
+        ]
+      },
+      {
+        "debut": 72.6,
+        "fin": 73.9,
+        "texte": "Le matin, des",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 72.6,
+            "fin": 73.04,
+            "texte": " Le"
+          },
+          {
+            "debut": 73.04,
+            "fin": 73.48,
+            "texte": " matin,"
+          },
+          {
+            "debut": 73.76,
+            "fin": 73.9,
+            "texte": " des"
+          }
+        ]
+      },
+      {
+        "debut": 73.9,
+        "fin": 78.1,
+        "texte": "visites et guidées désalent toutes les heures. L'après-midi, la scène ouverte.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 73.9,
+            "fin": 74.26,
+            "texte": " visites"
+          },
+          {
+            "debut": 74.26,
+            "fin": 74.44,
+            "texte": " et"
+          },
+          {
+            "debut": 74.44,
+            "fin": 74.84,
+            "texte": " guidées"
+          },
+          {
+            "debut": 74.84,
+            "fin": 75.54,
+            "texte": " désalent"
+          },
+          {
+            "debut": 75.54,
+            "fin": 75.74,
+            "texte": " toutes"
+          },
+          {
+            "debut": 75.74,
+            "fin": 75.98,
+            "texte": " les"
+          },
+          {
+            "debut": 75.98,
+            "fin": 76.3,
+            "texte": " heures."
+          },
+          {
+            "debut": 76.46,
+            "fin": 76.54,
+            "texte": " L"
+          },
+          {
+            "debut": 76.54,
+            "fin": 76.66,
+            "texte": "'après"
+          },
+          {
+            "debut": 76.66,
+            "fin": 77.0,
+            "texte": "-midi,"
+          },
+          {
+            "debut": 77.26,
+            "fin": 77.38,
+            "texte": " la"
+          },
+          {
+            "debut": 77.38,
+            "fin": 77.48,
+            "texte": " scène"
+          },
+          {
+            "debut": 77.48,
+            "fin": 78.1,
+            "texte": " ouverte."
+          }
+        ]
+      },
+      {
+        "debut": 78.32,
+        "fin": 83.24,
+        "texte": "Et toute la journée, les stands des quatre filières informatiques gestionnt droit et touristes.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 78.32,
+            "fin": 78.38,
+            "texte": " Et"
+          },
+          {
+            "debut": 78.38,
+            "fin": 78.58,
+            "texte": " toute"
+          },
+          {
+            "debut": 78.58,
+            "fin": 78.76,
+            "texte": " la"
+          },
+          {
+            "debut": 78.76,
+            "fin": 78.98,
+            "texte": " journée,"
+          },
+          {
+            "debut": 79.26,
+            "fin": 79.34,
+            "texte": " les"
+          },
+          {
+            "debut": 79.34,
+            "fin": 79.52,
+            "texte": " stands"
+          },
+          {
+            "debut": 79.52,
+            "fin": 79.78,
+            "texte": " des"
+          },
+          {
+            "debut": 79.78,
+            "fin": 79.96,
+            "texte": " quatre"
+          },
+          {
+            "debut": 79.96,
+            "fin": 80.48,
+            "texte": " filières"
+          },
+          {
+            "debut": 80.48,
+            "fin": 81.32,
+            "texte": " informatiques"
+          },
+          {
+            "debut": 81.32,
+            "fin": 82.18,
+            "texte": " gestionnt"
+          },
+          {
+            "debut": 82.18,
+            "fin": 82.36,
+            "texte": " droit"
+          },
+          {
+            "debut": 82.36,
+            "fin": 82.64,
+            "texte": " et"
+          },
+          {
+            "debut": 82.64,
+            "fin": 83.24,
+            "texte": " touristes."
+          }
+        ]
+      },
+      {
+        "debut": 83.8,
+        "fin": 89.48,
+        "texte": "Sans le concert, il nous reste à peu près 1 million pour la sonneau, la découle et les flailleux. Ça passe.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 83.8,
+            "fin": 84.24,
+            "texte": " Sans"
+          },
+          {
+            "debut": 84.24,
+            "fin": 84.38,
+            "texte": " le"
+          },
+          {
+            "debut": 84.38,
+            "fin": 84.84,
+            "texte": " concert,"
+          },
+          {
+            "debut": 85.18,
+            "fin": 85.22,
+            "texte": " il"
+          },
+          {
+            "debut": 85.22,
+            "fin": 85.4,
+            "texte": " nous"
+          },
+          {
+            "debut": 85.4,
+            "fin": 85.72,
+            "texte": " reste"
+          },
+          {
+            "debut": 85.72,
+            "fin": 85.9,
+            "texte": " à"
+          },
+          {
+            "debut": 85.9,
+            "fin": 86.02,
+            "texte": " peu"
+          },
+          {
+            "debut": 86.02,
+            "fin": 86.22,
+            "texte": " près"
+          },
+          {
+            "debut": 86.22,
+            "fin": 86.44,
+            "texte": " 1"
+          },
+          {
+            "debut": 86.44,
+            "fin": 86.64,
+            "texte": " million"
+          },
+          {
+            "debut": 86.64,
+            "fin": 86.86,
+            "texte": " pour"
+          },
+          {
+            "debut": 86.86,
+            "fin": 87.02,
+            "texte": " la"
+          },
+          {
+            "debut": 87.02,
+            "fin": 87.38,
+            "texte": " sonneau,"
+          },
+          {
+            "debut": 87.54,
+            "fin": 87.64,
+            "texte": " la"
+          },
+          {
+            "debut": 87.64,
+            "fin": 88.06,
+            "texte": " découle"
+          },
+          {
+            "debut": 88.06,
+            "fin": 88.2,
+            "texte": " et"
+          },
+          {
+            "debut": 88.2,
+            "fin": 88.34,
+            "texte": " les"
+          },
+          {
+            "debut": 88.34,
+            "fin": 88.78,
+            "texte": " flailleux."
+          },
+          {
+            "debut": 89.02,
+            "fin": 89.1,
+            "texte": " Ça"
+          },
+          {
+            "debut": 89.1,
+            "fin": 89.48,
+            "texte": " passe."
+          }
+        ]
+      },
+      {
+        "debut": 90.14,
+        "fin": 95.02,
+        "texte": "Par contre, pour la scène ouverte, il faut une sonneau. Je peux demander des deux vies.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 90.14,
+            "fin": 90.34,
+            "texte": " Par"
+          },
+          {
+            "debut": 90.34,
+            "fin": 90.72,
+            "texte": " contre,"
+          },
+          {
+            "debut": 90.88,
+            "fin": 90.98,
+            "texte": " pour"
+          },
+          {
+            "debut": 90.98,
+            "fin": 91.12,
+            "texte": " la"
+          },
+          {
+            "debut": 91.12,
+            "fin": 91.32,
+            "texte": " scène"
+          },
+          {
+            "debut": 91.32,
+            "fin": 91.92,
+            "texte": " ouverte,"
+          },
+          {
+            "debut": 92.1,
+            "fin": 92.16,
+            "texte": " il"
+          },
+          {
+            "debut": 92.16,
+            "fin": 92.48,
+            "texte": " faut"
+          },
+          {
+            "debut": 92.48,
+            "fin": 92.76,
+            "texte": " une"
+          },
+          {
+            "debut": 92.76,
+            "fin": 93.22,
+            "texte": " sonneau."
+          },
+          {
+            "debut": 93.48,
+            "fin": 93.7,
+            "texte": " Je"
+          },
+          {
+            "debut": 93.7,
+            "fin": 93.9,
+            "texte": " peux"
+          },
+          {
+            "debut": 93.9,
+            "fin": 94.34,
+            "texte": " demander"
+          },
+          {
+            "debut": 94.34,
+            "fin": 94.58,
+            "texte": " des"
+          },
+          {
+            "debut": 94.58,
+            "fin": 94.76,
+            "texte": " deux"
+          },
+          {
+            "debut": 94.76,
+            "fin": 95.02,
+            "texte": " vies."
+          }
+        ]
+      },
+      {
+        "debut": 95.8,
+        "fin": 100.46,
+        "texte": "Oui, ça irait. Tu nous ramènes trois deux vies pour la sonneau d'ici, le 12 décembre.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 95.8,
+            "fin": 96.06,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 96.32,
+            "fin": 96.44,
+            "texte": " ça"
+          },
+          {
+            "debut": 96.44,
+            "fin": 96.82,
+            "texte": " irait."
+          },
+          {
+            "debut": 97.0,
+            "fin": 97.0,
+            "texte": " Tu"
+          },
+          {
+            "debut": 97.0,
+            "fin": 97.1,
+            "texte": " nous"
+          },
+          {
+            "debut": 97.1,
+            "fin": 97.44,
+            "texte": " ramènes"
+          },
+          {
+            "debut": 97.44,
+            "fin": 97.68,
+            "texte": " trois"
+          },
+          {
+            "debut": 97.68,
+            "fin": 97.9,
+            "texte": " deux"
+          },
+          {
+            "debut": 97.9,
+            "fin": 98.12,
+            "texte": " vies"
+          },
+          {
+            "debut": 98.12,
+            "fin": 98.32,
+            "texte": " pour"
+          },
+          {
+            "debut": 98.32,
+            "fin": 98.5,
+            "texte": " la"
+          },
+          {
+            "debut": 98.5,
+            "fin": 98.84,
+            "texte": " sonneau"
+          },
+          {
+            "debut": 98.84,
+            "fin": 98.94,
+            "texte": " d"
+          },
+          {
+            "debut": 98.94,
+            "fin": 99.2,
+            "texte": "'ici,"
+          },
+          {
+            "debut": 99.52,
+            "fin": 99.64,
+            "texte": " le"
+          },
+          {
+            "debut": 99.64,
+            "fin": 99.86,
+            "texte": " 12"
+          },
+          {
+            "debut": 99.86,
+            "fin": 100.46,
+            "texte": " décembre."
+          }
+        ]
+      },
+      {
+        "debut": 101.06,
+        "fin": 103.5,
+        "texte": "D'accord. Trois de vies d'ici, le 12.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 101.06,
+            "fin": 101.54,
+            "texte": " D"
+          },
+          {
+            "debut": 101.54,
+            "fin": 101.9,
+            "texte": "'accord."
+          },
+          {
+            "debut": 102.2,
+            "fin": 102.44,
+            "texte": " Trois"
+          },
+          {
+            "debut": 102.44,
+            "fin": 102.54,
+            "texte": " de"
+          },
+          {
+            "debut": 102.54,
+            "fin": 102.68,
+            "texte": " vies"
+          },
+          {
+            "debut": 102.68,
+            "fin": 102.82,
+            "texte": " d"
+          },
+          {
+            "debut": 102.82,
+            "fin": 103.06,
+            "texte": "'ici,"
+          },
+          {
+            "debut": 103.2,
+            "fin": 103.3,
+            "texte": " le"
+          },
+          {
+            "debut": 103.3,
+            "fin": 103.5,
+            "texte": " 12."
+          }
+        ]
+      },
+      {
+        "debut": 104.4,
+        "fin": 105.06,
+        "texte": "Passons à",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 104.4,
+            "fin": 104.84,
+            "texte": " Passons"
+          },
+          {
+            "debut": 104.84,
+            "fin": 105.06,
+            "texte": " à"
+          }
+        ]
+      },
+      {
+        "debut": 105.06,
+        "fin": 108.18,
+        "texte": "la communication. L'ALENA, tu devais faire les affiches.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 105.06,
+            "fin": 105.14,
+            "texte": " la"
+          },
+          {
+            "debut": 105.14,
+            "fin": 105.62,
+            "texte": " communication."
+          },
+          {
+            "debut": 106.12,
+            "fin": 106.2,
+            "texte": " L"
+          },
+          {
+            "debut": 106.2,
+            "fin": 106.5,
+            "texte": "'ALENA,"
+          },
+          {
+            "debut": 106.74,
+            "fin": 106.84,
+            "texte": " tu"
+          },
+          {
+            "debut": 106.84,
+            "fin": 107.12,
+            "texte": " devais"
+          },
+          {
+            "debut": 107.12,
+            "fin": 107.42,
+            "texte": " faire"
+          },
+          {
+            "debut": 107.42,
+            "fin": 107.58,
+            "texte": " les"
+          },
+          {
+            "debut": 107.58,
+            "fin": 108.18,
+            "texte": " affiches."
+          }
+        ]
+      },
+      {
+        "debut": 108.86,
+        "fin": 114.74,
+        "texte": "Oui, justement. Je n'aurai pas le temps. J'ai mes examens toute la semaine prochaine. Je suis désolée.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 108.86,
+            "fin": 109.1,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 109.24,
+            "fin": 109.62,
+            "texte": " justement."
+          },
+          {
+            "debut": 110.24,
+            "fin": 110.34,
+            "texte": " Je"
+          },
+          {
+            "debut": 110.34,
+            "fin": 110.44,
+            "texte": " n"
+          },
+          {
+            "debut": 110.44,
+            "fin": 110.6,
+            "texte": "'aurai"
+          },
+          {
+            "debut": 110.6,
+            "fin": 110.78,
+            "texte": " pas"
+          },
+          {
+            "debut": 110.78,
+            "fin": 110.94,
+            "texte": " le"
+          },
+          {
+            "debut": 110.94,
+            "fin": 111.22,
+            "texte": " temps."
+          },
+          {
+            "debut": 111.44,
+            "fin": 111.48,
+            "texte": " J"
+          },
+          {
+            "debut": 111.48,
+            "fin": 111.54,
+            "texte": "'ai"
+          },
+          {
+            "debut": 111.54,
+            "fin": 111.7,
+            "texte": " mes"
+          },
+          {
+            "debut": 111.7,
+            "fin": 112.2,
+            "texte": " examens"
+          },
+          {
+            "debut": 112.2,
+            "fin": 112.46,
+            "texte": " toute"
+          },
+          {
+            "debut": 112.46,
+            "fin": 112.66,
+            "texte": " la"
+          },
+          {
+            "debut": 112.66,
+            "fin": 112.9,
+            "texte": " semaine"
+          },
+          {
+            "debut": 112.9,
+            "fin": 113.32,
+            "texte": " prochaine."
+          },
+          {
+            "debut": 113.82,
+            "fin": 114.0,
+            "texte": " Je"
+          },
+          {
+            "debut": 114.0,
+            "fin": 114.2,
+            "texte": " suis"
+          },
+          {
+            "debut": 114.2,
+            "fin": 114.74,
+            "texte": " désolée."
+          }
+        ]
+      },
+      {
+        "debut": 115.4,
+        "fin": 118.2,
+        "texte": "Pas le souci. Rado, tu peux reprendre les affiches.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 115.4,
+            "fin": 115.58,
+            "texte": " Pas"
+          },
+          {
+            "debut": 115.58,
+            "fin": 115.7,
+            "texte": " le"
+          },
+          {
+            "debut": 115.7,
+            "fin": 116.0,
+            "texte": " souci."
+          },
+          {
+            "debut": 116.32,
+            "fin": 116.6,
+            "texte": " Rado,"
+          },
+          {
+            "debut": 116.74,
+            "fin": 116.84,
+            "texte": " tu"
+          },
+          {
+            "debut": 116.84,
+            "fin": 117.0,
+            "texte": " peux"
+          },
+          {
+            "debut": 117.0,
+            "fin": 117.48,
+            "texte": " reprendre"
+          },
+          {
+            "debut": 117.48,
+            "fin": 117.7,
+            "texte": " les"
+          },
+          {
+            "debut": 117.7,
+            "fin": 118.2,
+            "texte": " affiches."
+          }
+        ]
+      },
+      {
+        "debut": 118.96,
+        "fin": 122.3,
+        "texte": "Oui, je reprends. Je les fais pour lundi prochain.",
+        "locuteur": "Locuteur 4",
+        "mots": [
+          {
+            "debut": 118.96,
+            "fin": 119.38,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 119.62,
+            "fin": 119.8,
+            "texte": " je"
+          },
+          {
+            "debut": 119.8,
+            "fin": 120.42,
+            "texte": " reprends."
+          },
+          {
+            "debut": 120.54,
+            "fin": 120.74,
+            "texte": " Je"
+          },
+          {
+            "debut": 120.74,
+            "fin": 120.94,
+            "texte": " les"
+          },
+          {
+            "debut": 120.94,
+            "fin": 121.2,
+            "texte": " fais"
+          },
+          {
+            "debut": 121.2,
+            "fin": 121.46,
+            "texte": " pour"
+          },
+          {
+            "debut": 121.46,
+            "fin": 121.82,
+            "texte": " lundi"
+          },
+          {
+            "debut": 121.82,
+            "fin": 122.3,
+            "texte": " prochain."
+          }
+        ]
+      },
+      {
+        "debut": 123.08,
+        "fin": 127.74,
+        "texte": "Par contre, la publication sur la page Facebook du BD de Ça, je peux la faire.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 123.08,
+            "fin": 123.32,
+            "texte": " Par"
+          },
+          {
+            "debut": 123.32,
+            "fin": 123.64,
+            "texte": " contre,"
+          },
+          {
+            "debut": 124.06,
+            "fin": 124.16,
+            "texte": " la"
+          },
+          {
+            "debut": 124.16,
+            "fin": 124.56,
+            "texte": " publication"
+          },
+          {
+            "debut": 124.56,
+            "fin": 125.08,
+            "texte": " sur"
+          },
+          {
+            "debut": 125.08,
+            "fin": 125.24,
+            "texte": " la"
+          },
+          {
+            "debut": 125.24,
+            "fin": 125.46,
+            "texte": " page"
+          },
+          {
+            "debut": 125.46,
+            "fin": 125.88,
+            "texte": " Facebook"
+          },
+          {
+            "debut": 125.88,
+            "fin": 126.08,
+            "texte": " du"
+          },
+          {
+            "debut": 126.08,
+            "fin": 126.36,
+            "texte": " BD"
+          },
+          {
+            "debut": 126.36,
+            "fin": 126.56,
+            "texte": " de"
+          },
+          {
+            "debut": 126.56,
+            "fin": 126.78,
+            "texte": " Ça,"
+          },
+          {
+            "debut": 127.04,
+            "fin": 127.12,
+            "texte": " je"
+          },
+          {
+            "debut": 127.12,
+            "fin": 127.28,
+            "texte": " peux"
+          },
+          {
+            "debut": 127.28,
+            "fin": 127.44,
+            "texte": " la"
+          },
+          {
+            "debut": 127.44,
+            "fin": 127.74,
+            "texte": " faire."
+          }
+        ]
+      },
+      {
+        "debut": 127.74,
+        "fin": 131.94,
+        "texte": "Je la publie dans deux semaines. Comme ça, c'est frais dans la tête des gens.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 127.74,
+            "fin": 128.28,
+            "texte": " Je"
+          },
+          {
+            "debut": 128.28,
+            "fin": 128.4,
+            "texte": " la"
+          },
+          {
+            "debut": 128.4,
+            "fin": 128.74,
+            "texte": " publie"
+          },
+          {
+            "debut": 128.74,
+            "fin": 128.92,
+            "texte": " dans"
+          },
+          {
+            "debut": 128.92,
+            "fin": 129.24,
+            "texte": " deux"
+          },
+          {
+            "debut": 129.24,
+            "fin": 129.88,
+            "texte": " semaines."
+          },
+          {
+            "debut": 130.22,
+            "fin": 130.42,
+            "texte": " Comme"
+          },
+          {
+            "debut": 130.42,
+            "fin": 130.64,
+            "texte": " ça,"
+          },
+          {
+            "debut": 130.72,
+            "fin": 130.74,
+            "texte": " c"
+          },
+          {
+            "debut": 130.74,
+            "fin": 130.82,
+            "texte": "'est"
+          },
+          {
+            "debut": 130.82,
+            "fin": 131.02,
+            "texte": " frais"
+          },
+          {
+            "debut": 131.02,
+            "fin": 131.14,
+            "texte": " dans"
+          },
+          {
+            "debut": 131.14,
+            "fin": 131.26,
+            "texte": " la"
+          },
+          {
+            "debut": 131.26,
+            "fin": 131.44,
+            "texte": " tête"
+          },
+          {
+            "debut": 131.44,
+            "fin": 131.72,
+            "texte": " des"
+          },
+          {
+            "debut": 131.72,
+            "fin": 131.94,
+            "texte": " gens."
+          }
+        ]
+      },
+      {
+        "debut": 132.8,
+        "fin": 134.24,
+        "texte": "Parfait. Et les anciens,",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 132.8,
+            "fin": 133.24,
+            "texte": " Parfait."
+          },
+          {
+            "debut": 133.56,
+            "fin": 133.62,
+            "texte": " Et"
+          },
+          {
+            "debut": 133.62,
+            "fin": 133.8,
+            "texte": " les"
+          },
+          {
+            "debut": 133.8,
+            "fin": 134.24,
+            "texte": " anciens,"
+          }
+        ]
+      },
+      {
+        "debut": 134.48,
+        "fin": 134.86,
+        "texte": "elle les veut.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 134.48,
+            "fin": 134.58,
+            "texte": " elle"
+          },
+          {
+            "debut": 134.58,
+            "fin": 134.74,
+            "texte": " les"
+          },
+          {
+            "debut": 134.74,
+            "fin": 134.86,
+            "texte": " veut."
+          }
+        ]
+      },
+      {
+        "debut": 135.1,
+        "fin": 138.3,
+        "texte": "Ce serait bien qu'il y en ait d'où, ou trois qui viennent témoigner.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 135.1,
+            "fin": 135.2,
+            "texte": " Ce"
+          },
+          {
+            "debut": 135.2,
+            "fin": 135.5,
+            "texte": " serait"
+          },
+          {
+            "debut": 135.5,
+            "fin": 135.72,
+            "texte": " bien"
+          },
+          {
+            "debut": 135.72,
+            "fin": 135.92,
+            "texte": " qu"
+          },
+          {
+            "debut": 135.92,
+            "fin": 135.94,
+            "texte": "'il"
+          },
+          {
+            "debut": 135.94,
+            "fin": 136.1,
+            "texte": " y"
+          },
+          {
+            "debut": 136.1,
+            "fin": 136.18,
+            "texte": " en"
+          },
+          {
+            "debut": 136.18,
+            "fin": 136.34,
+            "texte": " ait"
+          },
+          {
+            "debut": 136.34,
+            "fin": 136.48,
+            "texte": " d"
+          },
+          {
+            "debut": 136.48,
+            "fin": 136.56,
+            "texte": "'où,"
+          },
+          {
+            "debut": 136.66,
+            "fin": 136.78,
+            "texte": " ou"
+          },
+          {
+            "debut": 136.78,
+            "fin": 137.18,
+            "texte": " trois"
+          },
+          {
+            "debut": 137.18,
+            "fin": 137.46,
+            "texte": " qui"
+          },
+          {
+            "debut": 137.46,
+            "fin": 137.72,
+            "texte": " viennent"
+          },
+          {
+            "debut": 137.72,
+            "fin": 138.3,
+            "texte": " témoigner."
+          }
+        ]
+      },
+      {
+        "debut": 139.12,
+        "fin": 142.12,
+        "texte": "Miura, tu contêtes les anciens. Tu les connais mieux que nous.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 139.12,
+            "fin": 139.52,
+            "texte": " Miura,"
+          },
+          {
+            "debut": 139.8,
+            "fin": 139.92,
+            "texte": " tu"
+          },
+          {
+            "debut": 139.92,
+            "fin": 140.26,
+            "texte": " contêtes"
+          },
+          {
+            "debut": 140.26,
+            "fin": 140.44,
+            "texte": " les"
+          },
+          {
+            "debut": 140.44,
+            "fin": 140.86,
+            "texte": " anciens."
+          },
+          {
+            "debut": 141.02,
+            "fin": 141.1,
+            "texte": " Tu"
+          },
+          {
+            "debut": 141.1,
+            "fin": 141.26,
+            "texte": " les"
+          },
+          {
+            "debut": 141.26,
+            "fin": 141.5,
+            "texte": " connais"
+          },
+          {
+            "debut": 141.5,
+            "fin": 141.78,
+            "texte": " mieux"
+          },
+          {
+            "debut": 141.78,
+            "fin": 141.92,
+            "texte": " que"
+          },
+          {
+            "debut": 141.92,
+            "fin": 142.12,
+            "texte": " nous."
+          }
+        ]
+      },
+      {
+        "debut": 142.88,
+        "fin": 145.88,
+        "texte": "Oui, je m'en occupe. La logistique, maintenant.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 142.88,
+            "fin": 143.22,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 143.38,
+            "fin": 143.5,
+            "texte": " je"
+          },
+          {
+            "debut": 143.5,
+            "fin": 143.6,
+            "texte": " m"
+          },
+          {
+            "debut": 143.6,
+            "fin": 143.66,
+            "texte": "'en"
+          },
+          {
+            "debut": 143.66,
+            "fin": 144.18,
+            "texte": " occupe."
+          },
+          {
+            "debut": 144.38,
+            "fin": 144.5,
+            "texte": " La"
+          },
+          {
+            "debut": 144.5,
+            "fin": 145.38,
+            "texte": " logistique,"
+          },
+          {
+            "debut": 145.5,
+            "fin": 145.88,
+            "texte": " maintenant."
+          }
+        ]
+      },
+      {
+        "debut": 146.22,
+        "fin": 146.66,
+        "texte": "Alors,",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 146.22,
+            "fin": 146.66,
+            "texte": " Alors,"
+          }
+        ]
+      },
+      {
+        "debut": 147.98,
+        "fin": 153.9,
+        "texte": "on a besoin de l'enfibé pour la scène ouverte et de citables pour les stands des filières.",
+        "locuteur": "Locuteur 4",
+        "mots": [
+          {
+            "debut": 147.98,
+            "fin": 148.16,
+            "texte": " on"
+          },
+          {
+            "debut": 148.16,
+            "fin": 148.34,
+            "texte": " a"
+          },
+          {
+            "debut": 148.34,
+            "fin": 148.78,
+            "texte": " besoin"
+          },
+          {
+            "debut": 148.78,
+            "fin": 149.02,
+            "texte": " de"
+          },
+          {
+            "debut": 149.02,
+            "fin": 149.14,
+            "texte": " l"
+          },
+          {
+            "debut": 149.14,
+            "fin": 149.68,
+            "texte": "'enfibé"
+          },
+          {
+            "debut": 149.68,
+            "fin": 149.88,
+            "texte": " pour"
+          },
+          {
+            "debut": 149.88,
+            "fin": 150.06,
+            "texte": " la"
+          },
+          {
+            "debut": 150.06,
+            "fin": 150.42,
+            "texte": " scène"
+          },
+          {
+            "debut": 150.42,
+            "fin": 151.28,
+            "texte": " ouverte"
+          },
+          {
+            "debut": 151.28,
+            "fin": 151.5,
+            "texte": " et"
+          },
+          {
+            "debut": 151.5,
+            "fin": 151.7,
+            "texte": " de"
+          },
+          {
+            "debut": 151.7,
+            "fin": 152.26,
+            "texte": " citables"
+          },
+          {
+            "debut": 152.26,
+            "fin": 152.54,
+            "texte": " pour"
+          },
+          {
+            "debut": 152.54,
+            "fin": 152.72,
+            "texte": " les"
+          },
+          {
+            "debut": 152.72,
+            "fin": 153.04,
+            "texte": " stands"
+          },
+          {
+            "debut": 153.04,
+            "fin": 153.34,
+            "texte": " des"
+          },
+          {
+            "debut": 153.34,
+            "fin": 153.9,
+            "texte": " filières."
+          }
+        ]
+      },
+      {
+        "debut": 153.9,
+        "fin": 159.08,
+        "texte": "J'ai déjà réservé les citables auprès du club de théâtre. C'est fait.",
+        "locuteur": "Locuteur 4",
+        "mots": [
+          {
+            "debut": 153.9,
+            "fin": 154.52,
+            "texte": " J"
+          },
+          {
+            "debut": 154.52,
+            "fin": 154.68,
+            "texte": "'ai"
+          },
+          {
+            "debut": 154.68,
+            "fin": 155.04,
+            "texte": " déjà"
+          },
+          {
+            "debut": 155.04,
+            "fin": 155.68,
+            "texte": " réservé"
+          },
+          {
+            "debut": 155.68,
+            "fin": 155.84,
+            "texte": " les"
+          },
+          {
+            "debut": 155.84,
+            "fin": 156.38,
+            "texte": " citables"
+          },
+          {
+            "debut": 156.38,
+            "fin": 156.86,
+            "texte": " auprès"
+          },
+          {
+            "debut": 156.86,
+            "fin": 157.12,
+            "texte": " du"
+          },
+          {
+            "debut": 157.12,
+            "fin": 157.5,
+            "texte": " club"
+          },
+          {
+            "debut": 157.5,
+            "fin": 157.78,
+            "texte": " de"
+          },
+          {
+            "debut": 157.78,
+            "fin": 158.42,
+            "texte": " théâtre."
+          },
+          {
+            "debut": 158.54,
+            "fin": 158.76,
+            "texte": " C"
+          },
+          {
+            "debut": 158.76,
+            "fin": 158.84,
+            "texte": "'est"
+          },
+          {
+            "debut": 158.84,
+            "fin": 159.08,
+            "texte": " fait."
+          }
+        ]
+      },
+      {
+        "debut": 159.22,
+        "fin": 165.68,
+        "texte": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre.",
+        "locuteur": "Locuteur 4",
+        "mots": [
+          {
+            "debut": 159.22,
+            "fin": 159.32,
+            "texte": " Il"
+          },
+          {
+            "debut": 159.32,
+            "fin": 159.6,
+            "texte": " faut"
+          },
+          {
+            "debut": 159.6,
+            "fin": 160.08,
+            "texte": " demander"
+          },
+          {
+            "debut": 160.08,
+            "fin": 160.26,
+            "texte": " l"
+          },
+          {
+            "debut": 160.26,
+            "fin": 160.96,
+            "texte": "'autorisation"
+          },
+          {
+            "debut": 160.96,
+            "fin": 161.3,
+            "texte": " à"
+          },
+          {
+            "debut": 161.3,
+            "fin": 161.42,
+            "texte": " l"
+          },
+          {
+            "debut": 161.42,
+            "fin": 162.24,
+            "texte": "'administration"
+          },
+          {
+            "debut": 162.24,
+            "fin": 162.56,
+            "texte": " pour"
+          },
+          {
+            "debut": 162.56,
+            "fin": 162.7,
+            "texte": " l"
+          },
+          {
+            "debut": 162.7,
+            "fin": 163.02,
+            "texte": "'enfi"
+          },
+          {
+            "debut": 163.02,
+            "fin": 163.24,
+            "texte": " et"
+          },
+          {
+            "debut": 163.24,
+            "fin": 163.86,
+            "texte": " rapidement"
+          },
+          {
+            "debut": 163.86,
+            "fin": 164.26,
+            "texte": " parce"
+          },
+          {
+            "debut": 164.26,
+            "fin": 164.42,
+            "texte": " qu"
+          },
+          {
+            "debut": 164.42,
+            "fin": 164.48,
+            "texte": "'ils"
+          },
+          {
+            "debut": 164.48,
+            "fin": 164.76,
+            "texte": " sont"
+          },
+          {
+            "debut": 164.76,
+            "fin": 164.98,
+            "texte": " lents"
+          },
+          {
+            "debut": 164.98,
+            "fin": 165.18,
+            "texte": " à"
+          },
+          {
+            "debut": 165.18,
+            "fin": 165.68,
+            "texte": " répondre."
+          }
+        ]
+      },
+      {
+        "debut": 166.5,
+        "fin": 168.02,
+        "texte": "Ils sont nos pubs.",
+        "locuteur": "Locuteur 4",
+        "mots": [
+          {
+            "debut": 166.5,
+            "fin": 166.64,
+            "texte": " Ils"
+          },
+          {
+            "debut": 166.64,
+            "fin": 166.82,
+            "texte": " sont"
+          },
+          {
+            "debut": 166.82,
+            "fin": 167.04,
+            "texte": " nos"
+          },
+          {
+            "debut": 167.04,
+            "fin": 168.02,
+            "texte": " pubs."
+          }
+        ]
+      },
+      {
+        "debut": 168.04,
+        "fin": 170.62,
+        "texte": "Pas moi. J'ai déjà les affiches.",
+        "locuteur": "Locuteur 4",
+        "mots": [
+          {
+            "debut": 168.04,
+            "fin": 168.3,
+            "texte": " Pas"
+          },
+          {
+            "debut": 168.3,
+            "fin": 168.78,
+            "texte": " moi."
+          },
+          {
+            "debut": 169.1,
+            "fin": 169.16,
+            "texte": " J"
+          },
+          {
+            "debut": 169.16,
+            "fin": 169.24,
+            "texte": "'ai"
+          },
+          {
+            "debut": 169.24,
+            "fin": 169.62,
+            "texte": " déjà"
+          },
+          {
+            "debut": 169.62,
+            "fin": 169.82,
+            "texte": " les"
+          },
+          {
+            "debut": 169.82,
+            "fin": 170.62,
+            "texte": " affiches."
+          }
+        ]
+      },
+      {
+        "debut": 171.4,
+        "fin": 173.86,
+        "texte": "Moi, je ne connais personne à l'administration.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 171.4,
+            "fin": 171.7,
+            "texte": " Moi,"
+          },
+          {
+            "debut": 171.98,
+            "fin": 172.06,
+            "texte": " je"
+          },
+          {
+            "debut": 172.06,
+            "fin": 172.16,
+            "texte": " ne"
+          },
+          {
+            "debut": 172.16,
+            "fin": 172.4,
+            "texte": " connais"
+          },
+          {
+            "debut": 172.4,
+            "fin": 172.88,
+            "texte": " personne"
+          },
+          {
+            "debut": 172.88,
+            "fin": 173.04,
+            "texte": " à"
+          },
+          {
+            "debut": 173.04,
+            "fin": 173.14,
+            "texte": " l"
+          },
+          {
+            "debut": 173.14,
+            "fin": 173.86,
+            "texte": "'administration."
+          }
+        ]
+      },
+      {
+        "debut": 174.56,
+        "fin": 175.82,
+        "texte": "Bon, on verra qu'il y a un contact.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 174.56,
+            "fin": 174.94,
+            "texte": " Bon,"
+          },
+          {
+            "debut": 175.08,
+            "fin": 175.2,
+            "texte": " on"
+          },
+          {
+            "debut": 175.2,
+            "fin": 175.26,
+            "texte": " verra"
+          },
+          {
+            "debut": 175.26,
+            "fin": 175.4,
+            "texte": " qu"
+          },
+          {
+            "debut": 175.4,
+            "fin": 175.4,
+            "texte": "'il"
+          },
+          {
+            "debut": 175.4,
+            "fin": 175.44,
+            "texte": " y"
+          },
+          {
+            "debut": 175.44,
+            "fin": 175.44,
+            "texte": " a"
+          },
+          {
+            "debut": 175.44,
+            "fin": 175.52,
+            "texte": " un"
+          },
+          {
+            "debut": 175.52,
+            "fin": 175.82,
+            "texte": " contact."
+          }
+        ]
+      },
+      {
+        "debut": 176.22,
+        "fin": 177.74,
+        "texte": "Mais il faut le faire rapidement.",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 176.22,
+            "fin": 176.38,
+            "texte": " Mais"
+          },
+          {
+            "debut": 176.38,
+            "fin": 176.6,
+            "texte": " il"
+          },
+          {
+            "debut": 176.6,
+            "fin": 176.86,
+            "texte": " faut"
+          },
+          {
+            "debut": 176.86,
+            "fin": 177.0,
+            "texte": " le"
+          },
+          {
+            "debut": 177.0,
+            "fin": 177.18,
+            "texte": " faire"
+          },
+          {
+            "debut": 177.18,
+            "fin": 177.74,
+            "texte": " rapidement."
+          }
+        ]
+      },
+      {
+        "debut": 178.68,
+        "fin": 181.86,
+        "texte": "Et la buvette, on vend des boissons ou pas ?",
+        "locuteur": "Locuteur 3",
+        "mots": [
+          {
+            "debut": 178.68,
+            "fin": 178.82,
+            "texte": " Et"
+          },
+          {
+            "debut": 178.82,
+            "fin": 178.98,
+            "texte": " la"
+          },
+          {
+            "debut": 178.98,
+            "fin": 179.34,
+            "texte": " buvette,"
+          },
+          {
+            "debut": 179.7,
+            "fin": 179.8,
+            "texte": " on"
+          },
+          {
+            "debut": 179.8,
+            "fin": 179.98,
+            "texte": " vend"
+          },
+          {
+            "debut": 179.98,
+            "fin": 180.2,
+            "texte": " des"
+          },
+          {
+            "debut": 180.2,
+            "fin": 180.7,
+            "texte": " boissons"
+          },
+          {
+            "debut": 180.7,
+            "fin": 180.94,
+            "texte": " ou"
+          },
+          {
+            "debut": 180.94,
+            "fin": 181.22,
+            "texte": " pas"
+          },
+          {
+            "debut": 181.22,
+            "fin": 181.86,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 181.86,
+        "fin": 185.96,
+        "texte": "Si on vend, il faut une caisse, quelqu'un pour tenir le stand toute la journée.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 181.86,
+            "fin": 182.14,
+            "texte": " Si"
+          },
+          {
+            "debut": 182.14,
+            "fin": 182.3,
+            "texte": " on"
+          },
+          {
+            "debut": 182.3,
+            "fin": 182.54,
+            "texte": " vend,"
+          },
+          {
+            "debut": 182.76,
+            "fin": 182.86,
+            "texte": " il"
+          },
+          {
+            "debut": 182.86,
+            "fin": 183.04,
+            "texte": " faut"
+          },
+          {
+            "debut": 183.04,
+            "fin": 183.32,
+            "texte": " une"
+          },
+          {
+            "debut": 183.32,
+            "fin": 183.78,
+            "texte": " caisse,"
+          },
+          {
+            "debut": 183.94,
+            "fin": 184.08,
+            "texte": " quelqu"
+          },
+          {
+            "debut": 184.08,
+            "fin": 184.26,
+            "texte": "'un"
+          },
+          {
+            "debut": 184.26,
+            "fin": 184.44,
+            "texte": " pour"
+          },
+          {
+            "debut": 184.44,
+            "fin": 184.76,
+            "texte": " tenir"
+          },
+          {
+            "debut": 184.76,
+            "fin": 184.98,
+            "texte": " le"
+          },
+          {
+            "debut": 184.98,
+            "fin": 185.22,
+            "texte": " stand"
+          },
+          {
+            "debut": 185.22,
+            "fin": 185.48,
+            "texte": " toute"
+          },
+          {
+            "debut": 185.48,
+            "fin": 185.72,
+            "texte": " la"
+          },
+          {
+            "debut": 185.72,
+            "fin": 185.96,
+            "texte": " journée."
+          }
+        ]
+      },
+      {
+        "debut": 186.56,
+        "fin": 190.18,
+        "texte": "On en reparle la semaine prochaine. On n'a pas assez d'infos.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 186.56,
+            "fin": 186.84,
+            "texte": " On"
+          },
+          {
+            "debut": 186.84,
+            "fin": 186.98,
+            "texte": " en"
+          },
+          {
+            "debut": 186.98,
+            "fin": 187.4,
+            "texte": " reparle"
+          },
+          {
+            "debut": 187.4,
+            "fin": 187.56,
+            "texte": " la"
+          },
+          {
+            "debut": 187.56,
+            "fin": 187.84,
+            "texte": " semaine"
+          },
+          {
+            "debut": 187.84,
+            "fin": 188.34,
+            "texte": " prochaine."
+          },
+          {
+            "debut": 188.68,
+            "fin": 188.76,
+            "texte": " On"
+          },
+          {
+            "debut": 188.76,
+            "fin": 188.88,
+            "texte": " n"
+          },
+          {
+            "debut": 188.88,
+            "fin": 188.9,
+            "texte": "'a"
+          },
+          {
+            "debut": 188.9,
+            "fin": 189.16,
+            "texte": " pas"
+          },
+          {
+            "debut": 189.16,
+            "fin": 189.64,
+            "texte": " assez"
+          },
+          {
+            "debut": 189.64,
+            "fin": 189.82,
+            "texte": " d"
+          },
+          {
+            "debut": 189.82,
+            "fin": 190.18,
+            "texte": "'infos."
+          }
+        ]
+      },
+      {
+        "debut": 190.94,
+        "fin": 197.58,
+        "texte": "Bon, je récapitue. La journée a lieu le samedi 19 décembre. On fait une scène ouverte et pas de concert.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 190.94,
+            "fin": 191.24,
+            "texte": " Bon,"
+          },
+          {
+            "debut": 191.52,
+            "fin": 191.62,
+            "texte": " je"
+          },
+          {
+            "debut": 191.62,
+            "fin": 192.34,
+            "texte": " récapitue."
+          },
+          {
+            "debut": 192.76,
+            "fin": 192.88,
+            "texte": " La"
+          },
+          {
+            "debut": 192.88,
+            "fin": 193.14,
+            "texte": " journée"
+          },
+          {
+            "debut": 193.14,
+            "fin": 193.42,
+            "texte": " a"
+          },
+          {
+            "debut": 193.42,
+            "fin": 193.66,
+            "texte": " lieu"
+          },
+          {
+            "debut": 193.66,
+            "fin": 193.86,
+            "texte": " le"
+          },
+          {
+            "debut": 193.86,
+            "fin": 194.26,
+            "texte": " samedi"
+          },
+          {
+            "debut": 194.26,
+            "fin": 194.7,
+            "texte": " 19"
+          },
+          {
+            "debut": 194.7,
+            "fin": 195.38,
+            "texte": " décembre."
+          },
+          {
+            "debut": 195.54,
+            "fin": 195.58,
+            "texte": " On"
+          },
+          {
+            "debut": 195.58,
+            "fin": 195.74,
+            "texte": " fait"
+          },
+          {
+            "debut": 195.74,
+            "fin": 195.9,
+            "texte": " une"
+          },
+          {
+            "debut": 195.9,
+            "fin": 196.08,
+            "texte": " scène"
+          },
+          {
+            "debut": 196.08,
+            "fin": 196.68,
+            "texte": " ouverte"
+          },
+          {
+            "debut": 196.68,
+            "fin": 196.9,
+            "texte": " et"
+          },
+          {
+            "debut": 196.9,
+            "fin": 197.04,
+            "texte": " pas"
+          },
+          {
+            "debut": 197.04,
+            "fin": 197.18,
+            "texte": " de"
+          },
+          {
+            "debut": 197.18,
+            "fin": 197.58,
+            "texte": " concert."
+          }
+        ]
+      },
+      {
+        "debut": 197.84,
+        "fin": 200.86,
+        "texte": "Saïri ramène trois de vie pour la sonode ici le 12.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 197.84,
+            "fin": 198.26,
+            "texte": " Saïri"
+          },
+          {
+            "debut": 198.26,
+            "fin": 198.86,
+            "texte": " ramène"
+          },
+          {
+            "debut": 198.86,
+            "fin": 199.16,
+            "texte": " trois"
+          },
+          {
+            "debut": 199.16,
+            "fin": 199.3,
+            "texte": " de"
+          },
+          {
+            "debut": 199.3,
+            "fin": 199.48,
+            "texte": " vie"
+          },
+          {
+            "debut": 199.48,
+            "fin": 199.66,
+            "texte": " pour"
+          },
+          {
+            "debut": 199.66,
+            "fin": 199.8,
+            "texte": " la"
+          },
+          {
+            "debut": 199.8,
+            "fin": 200.18,
+            "texte": " sonode"
+          },
+          {
+            "debut": 200.18,
+            "fin": 200.5,
+            "texte": " ici"
+          },
+          {
+            "debut": 200.5,
+            "fin": 200.66,
+            "texte": " le"
+          },
+          {
+            "debut": 200.66,
+            "fin": 200.86,
+            "texte": " 12."
+          }
+        ]
+      },
+      {
+        "debut": 201.26,
+        "fin": 205.98,
+        "texte": "Rado fait les affiches pour lundi prochain. La Lena publit sur Facebook dans deux semaines.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 201.26,
+            "fin": 201.6,
+            "texte": " Rado"
+          },
+          {
+            "debut": 201.6,
+            "fin": 201.82,
+            "texte": " fait"
+          },
+          {
+            "debut": 201.82,
+            "fin": 201.96,
+            "texte": " les"
+          },
+          {
+            "debut": 201.96,
+            "fin": 202.48,
+            "texte": " affiches"
+          },
+          {
+            "debut": 202.48,
+            "fin": 202.66,
+            "texte": " pour"
+          },
+          {
+            "debut": 202.66,
+            "fin": 202.92,
+            "texte": " lundi"
+          },
+          {
+            "debut": 202.92,
+            "fin": 203.38,
+            "texte": " prochain."
+          },
+          {
+            "debut": 203.6,
+            "fin": 203.64,
+            "texte": " La"
+          },
+          {
+            "debut": 203.64,
+            "fin": 203.82,
+            "texte": " Lena"
+          },
+          {
+            "debut": 203.82,
+            "fin": 204.36,
+            "texte": " publit"
+          },
+          {
+            "debut": 204.36,
+            "fin": 204.52,
+            "texte": " sur"
+          },
+          {
+            "debut": 204.52,
+            "fin": 204.94,
+            "texte": " Facebook"
+          },
+          {
+            "debut": 204.94,
+            "fin": 205.42,
+            "texte": " dans"
+          },
+          {
+            "debut": 205.42,
+            "fin": 205.66,
+            "texte": " deux"
+          },
+          {
+            "debut": 205.66,
+            "fin": 205.98,
+            "texte": " semaines."
+          }
+        ]
+      },
+      {
+        "debut": 206.28,
+        "fin": 207.92,
+        "texte": "Et moi, je contacte les anciens.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 206.28,
+            "fin": 206.36,
+            "texte": " Et"
+          },
+          {
+            "debut": 206.36,
+            "fin": 206.62,
+            "texte": " moi,"
+          },
+          {
+            "debut": 206.8,
+            "fin": 206.9,
+            "texte": " je"
+          },
+          {
+            "debut": 206.9,
+            "fin": 207.38,
+            "texte": " contacte"
+          },
+          {
+            "debut": 207.38,
+            "fin": 207.52,
+            "texte": " les"
+          },
+          {
+            "debut": 207.52,
+            "fin": 207.92,
+            "texte": " anciens."
+          }
+        ]
+      },
+      {
+        "debut": 207.92,
+        "fin": 213.74,
+        "texte": "Il arreste l'autorisation pour l'enfi à faire rapidement et la buvette qu'on verra la semaine prochaine.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 207.92,
+            "fin": 208.18,
+            "texte": " Il"
+          },
+          {
+            "debut": 208.18,
+            "fin": 208.66,
+            "texte": " arreste"
+          },
+          {
+            "debut": 208.66,
+            "fin": 208.76,
+            "texte": " l"
+          },
+          {
+            "debut": 208.76,
+            "fin": 209.46,
+            "texte": "'autorisation"
+          },
+          {
+            "debut": 209.46,
+            "fin": 209.92,
+            "texte": " pour"
+          },
+          {
+            "debut": 209.92,
+            "fin": 210.06,
+            "texte": " l"
+          },
+          {
+            "debut": 210.06,
+            "fin": 210.36,
+            "texte": "'enfi"
+          },
+          {
+            "debut": 210.36,
+            "fin": 210.6,
+            "texte": " à"
+          },
+          {
+            "debut": 210.6,
+            "fin": 210.84,
+            "texte": " faire"
+          },
+          {
+            "debut": 210.84,
+            "fin": 211.38,
+            "texte": " rapidement"
+          },
+          {
+            "debut": 211.38,
+            "fin": 211.66,
+            "texte": " et"
+          },
+          {
+            "debut": 211.66,
+            "fin": 211.82,
+            "texte": " la"
+          },
+          {
+            "debut": 211.82,
+            "fin": 212.26,
+            "texte": " buvette"
+          },
+          {
+            "debut": 212.26,
+            "fin": 212.46,
+            "texte": " qu"
+          },
+          {
+            "debut": 212.46,
+            "fin": 212.52,
+            "texte": "'on"
+          },
+          {
+            "debut": 212.52,
+            "fin": 212.84,
+            "texte": " verra"
+          },
+          {
+            "debut": 212.84,
+            "fin": 212.94,
+            "texte": " la"
+          },
+          {
+            "debut": 212.94,
+            "fin": 213.18,
+            "texte": " semaine"
+          },
+          {
+            "debut": 213.18,
+            "fin": 213.74,
+            "texte": " prochaine."
+          }
+        ]
+      },
+      {
+        "debut": 214.32,
+        "fin": 215.24,
+        "texte": "C'est de l'heure.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 214.32,
+            "fin": 214.86,
+            "texte": " C"
+          },
+          {
+            "debut": 214.86,
+            "fin": 214.94,
+            "texte": "'est"
+          },
+          {
+            "debut": 214.94,
+            "fin": 215.04,
+            "texte": " de"
+          },
+          {
+            "debut": 215.04,
+            "fin": 215.08,
+            "texte": " l"
+          },
+          {
+            "debut": 215.08,
+            "fin": 215.24,
+            "texte": "'heure."
+          }
+        ]
+      },
+      {
+        "debut": 215.88,
+        "fin": 216.94,
+        "texte": "Merci à tous.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 215.88,
+            "fin": 216.42,
+            "texte": " Merci"
+          },
+          {
+            "debut": 216.42,
+            "fin": 216.74,
+            "texte": " à"
+          },
+          {
+            "debut": 216.74,
+            "fin": 216.94,
+            "texte": " tous."
+          }
+        ]
+      }
+    ],
+    "noms_locuteurs": {
+      "Locuteur 1": "Miora",
+      "Locuteur 2": "Tsiry",
+      "Locuteur 3": "Lalaina",
+      "Locuteur 4": "Rado"
+    },
+    "origine_noms": {
+      "Locuteur 1": "validation",
+      "Locuteur 2": "validation",
+      "Locuteur 3": "validation",
+      "Locuteur 4": "validation"
+    },
+    "corrections": 0
+  },
+  "compte_rendu": {
+    "contexte": "Compte rendu de la réunion du mercredi 2 décembre 2026",
+    "points_discutes": [
+      "On a quatre points pour la journée porte ouverte, le budget, le programme, la communication et la logistique.",
+      "D'abord, j'ai vu l'administration hier, la journée aura lieu le samedi 19 décembre, de 9 heures à 16 heures.",
+      "Oui, c'est confirmé pour le 19.",
+      "C'est l'heure, le budget.",
+      "On attend à peu près 150 visiteurs.",
+      "Est-ce qu'on pourrait faire venir un groupe de musique ?",
+      "Oui, c'est trop cher.",
+      "On pourrait faire une scène ouverte à la place.",
+      "Alors, on part sur la scène ouverte.",
+      "Et le reste du programme, on garde ce qu'on avait dit.",
+      "Sans le concert, il nous reste à peu près 1 million pour la sonneau, la découle et les flailleux.",
+      "Pour la scène ouverte, il faut une sonneau.",
+      "Tu nous ramènes trois de vie pour la sonneau d'ici, le 12 décembre.",
+      "Rado, tu peux reprendre les affiches.",
+      "Je les fais pour lundi prochain.",
+      "Je la publie dans deux semaines.",
+      "Ce serait bien qu'il y en ait d'où, ou trois qui viennent témoigner.",
+      "Oui, je m'en occupe.",
+      "Alors, on a besoin de l'enfibé pour la scène ouverte et de citables pour les stands des filières.",
+      "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre."
+    ],
+    "decisions": [
+      {
+        "description": "La journée porte ouverte aura lieu le samedi 19 décembre de 9h à 16h",
+        "extrait_source": "D'abord, j'ai vu l'administration hier, la journée aura lieu le samedi 19 décembre, de 9 heures à 16 heures."
+      },
+      {
+        "description": "On fait une scène ouverte et pas de concert",
+        "extrait_source": "Rado, tu peux reprendre les affiches. Rado, tu peux reprendre les affiches."
+      },
+      {
+        "description": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre",
+        "extrait_source": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre."
+      },
+      {
+        "description": "On part sur la scène ouverte",
+        "extrait_source": "On part sur la scène ouverte."
+      },
+      {
+        "description": "On fait une scène ouverte et pas de concert",
+        "extrait_source": "On fait une scène ouverte et pas de concert."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Rado fait les affiches pour lundi prochain",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Rado, tu peux reprendre les affiches. Je les fais pour lundi prochain."
+      },
+      {
+        "description": "La Lena publit sur Facebook dans deux semaines",
+        "responsable": null,
+        "echeance": "2026-12-16",
+        "echeance_texte": "dans deux semaines",
+        "extrait_source": "Je la publie dans deux semaines."
+      },
+      {
+        "description": "Oui, je m'en occupe",
+        "responsable": "Miora",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Oui, je m'en occupe."
+      },
+      {
+        "description": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre."
+      }
+    ]
+  },
+  "origine_compte_rendu": "modele",
+  "modele_llm": "qwen2.5:3b",
+  "duree_synthese": 641.1335480999842,
+  "exemple": false,
+  "valide": false
+}

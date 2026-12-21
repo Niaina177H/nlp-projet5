@@ -9,6 +9,7 @@ from __future__ import annotations
 import gc
 import os
 import time
+from collections.abc import Callable
 from functools import lru_cache
 from pathlib import Path
 from typing import TYPE_CHECKING
@@ -55,7 +56,19 @@ def liberer_modeles() -> None:
     gc.collect()
 
 
-def transcrire(chemin_audio: str | Path, settings: Settings | None = None) -> Transcription:
+def modele_present(settings: Settings | None = None) -> bool:
+    """Les poids du modèle Whisper configuré sont-ils déjà téléchargés ?"""
+    s = settings or get_settings()
+    motif = f"models--*--faster-whisper-{s.whisper_model}/snapshots/*/model.bin"
+    return any(s.whisper_model_dir.glob(motif))
+
+
+def transcrire(
+    chemin_audio: str | Path,
+    settings: Settings | None = None,
+    progression: Callable[[float], None] | None = None,
+) -> Transcription:
+    """Transcrit l'audio. `progression` reçoit la part de l'audio déjà traitée, de 0 à 1."""
     s = settings or get_settings()
     modele = charger_modele(
         s.whisper_model,
@@ -75,17 +88,20 @@ def transcrire(chemin_audio: str | Path, settings: Settings | None = None) -> Tr
         vad_filter=True,
         word_timestamps=s.whisper_mots,
     )
-    resultat = [
-        Segment(
-            debut=seg.start,
-            fin=seg.end,
-            texte=seg.text.strip(),
-            mots=[Mot(debut=m.start, fin=m.end, texte=m.word) for m in seg.words]
-            if seg.words
-            else None,
+    resultat = []
+    for seg in segments:
+        resultat.append(
+            Segment(
+                debut=seg.start,
+                fin=seg.end,
+                texte=seg.text.strip(),
+                mots=[Mot(debut=m.start, fin=m.end, texte=m.word) for m in seg.words]
+                if seg.words
+                else None,
+            )
         )
-        for seg in segments
-    ]
+        if progression and info.duration:
+            progression(min(seg.end / info.duration, 1.0))
 
     return Transcription(
         fichier_audio=str(chemin_audio),

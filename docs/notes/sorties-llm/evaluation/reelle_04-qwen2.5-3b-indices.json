@@ -1,0 +1,65 @@
+{
+  "reunion": "reelle_04",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "Whisper small",
+  "duree_s": 280.0,
+  "genere_le": "2026-12-19T00:15:18",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Discussion sur la sélection des films pour une exposition cinématographique",
+    "points_discutes": [
+      "Proposer de mettre en avant l'action d'une personne simple qui a changé une vision du monde (phrase 2)",
+      "Proposer de mettre en avant les femmes après (phrase 6)",
+      "Proposer de mettre en avant l'histoire et le suspense alternés (phrase 27)",
+      "Proposer de rester sur l'histoire plutôt que le suspense (phrase 46)",
+      "Proposer de choisir un sujet plus actuel (phrase 70)",
+      "Proposer de ne pas choisir un sujet déjà vu (phrase 105)",
+      "Proposer de mettre en place des événements entre chaque film (phrase 109)"
+    ],
+    "decisions": [
+      {
+        "description": "Maintenir l'idée d'intégrer l'action d'une personne simple dans la réflexion",
+        "extrait_source": "Oui. Et vous voulez les mettre d'affilés ? Deux sur les femmes après ? Non peut-être alternées ou... (phrase 6)"
+      },
+      {
+        "description": "Maintenir l'idée d'intégrer l'histoire et le suspense alternés",
+        "extrait_source": "Donc autant rester plutôt peut-être que sur l'historique. (phrase 46)"
+      },
+      {
+        "description": "Proposer de choisir un sujet plus actuel",
+        "extrait_source": "Alors, peut-être pas ce qu'on a déjà vu, mais en tout cas... (phrase 70)"
+      },
+      {
+        "description": "Proposer de mettre en place des événements entre chaque film",
+        "extrait_source": "Donc, on pourrait avoir des petits événements entre chaque film de Termed. (phrase 109)"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Écrire comment Park",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Et alors on finit par quelque chose de plus ? Il y a a deux encore. (phrase 27)"
+      },
+      {
+        "description": "Écrire les films",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "J'envoie les films, (phrase 30)"
+      },
+      {
+        "description": "Écrire l'ordre des films",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "À part qu'on finit les sortes titaniques, oui, histoire d'endormir à la fin. (phrase 109)"
+      }
+    ]
+  }
+}

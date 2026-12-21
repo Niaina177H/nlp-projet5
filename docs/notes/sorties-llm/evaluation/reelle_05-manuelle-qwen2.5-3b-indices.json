@@ -1,0 +1,65 @@
+{
+  "reunion": "reelle_05",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "transcription manuelle",
+  "duree_s": 392.7,
+  "genere_le": "2026-12-19T11:38:17",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Planification d'une journée d'écologie",
+    "points_discutes": [
+      "Rejeter la date du dix mai en raison de la proximité avec le bac",
+      "Contacter le lycée pour savoir si des activités peuvent être organisées là-bas",
+      "Contacter des intervenants pour des conférences",
+      "Déterminer la place des conférences (matin) et des activités (après-midi)",
+      "Imprimer des posters",
+      "Commander des fournitures pour la ferme"
+    ],
+    "decisions": [
+      {
+        "description": "Choisir une date pour l'événement",
+        "extrait_source": "dix mai donc on va devoir un peu se répartir les tâches on avait parlé de posters on avait parlé de petites activités on avait parlé de conférences euh faut voir un peu qui euh qui veut prendre en charge quoi"
+      },
+      {
+        "description": "Contacter le lycée pour savoir si des activités peuvent être organisées là-bas",
+        "extrait_source": "du coup je pense que le première chose à faire c'est surtout contacter le lycée ouais pour savoir si c'est déjà possible de le faire là-bas donc ça je peux m en charger parce que ben je connais"
+      },
+      {
+        "description": "Contacter des intervenants pour des conférences",
+        "extrait_source": "euh est ce qu il y a quelque chose dont t as envie de t occuper euh ben à la limite ça m intéresserait de contacter les intervenants euh qui vont faire des conférences"
+      },
+      {
+        "description": "Déterminer la place des conférences (matin) et des activités (après-midi)",
+        "extrait_source": "euh et comme généralement on a le temps je pense qu on peut déjà commencer à en parler un petit peu euh vous voyez quoi plus comme comme vision euh ben au mieux en fait je pense que ce serait bien d avoir les deux après il faut voir en fait si c'est possible avec le temps"
+      },
+      {
+        "description": "Imprimer des posters",
+        "extrait_source": "euh pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu on pourra réutiliser à chaque événement il existe même des posters qui sont sur tissu ça plairait moins pour le coup"
+      },
+      {
+        "description": "Commander des fournitures pour la ferme",
+        "extrait_source": "euh au pire s ils ont question ils viennent demander est-ce qu il y a quelqu'un qui connait une ferme aux alentours euh euh alors du coup oui ok il y a une ferme pas loin euh qui je pense peut nous fournir pour euh l événement"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Imprimer des posters",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "euh pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu on pourra réutiliser à chaque événement il existe même des posters qui sont sur tissu ça plairait moins pour le coup"
+      },
+      {
+        "description": "Commander des fournitures pour la ferme",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "euh au pire s ils ont question ils viennent demander est-ce qu il y a quelqu'un qui connait une ferme aux alentours euh euh alors du coup oui ok il y a une ferme pas loin euh qui je pense peut nous fournir pour euh l événement"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "reunion": "reunion_04",
+  "modele": "qwen2.5:3b",
+  "indices": false,
+  "transcription": "dialogue du scénario",
+  "duree_s": 472.9,
+  "genere_le": "2026-12-18T19:11:44",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Comité d'administration",
+    "points_discutes": [
+      "Rapport sur la panne de mardi",
+      "Proposition de migration de la paie",
+      "Proposition de sauvegardes",
+      "Proposition de passer sur Google Drive",
+      "Proposition de formation sur Karama",
+      "Proposition de procédure en cas de panne"
+    ],
+    "decisions": [
+      {
+        "description": "Configurer une alerte pour le RAID dès que le disque dépasse 80%",
+        "extrait_source": "Voahangy : Et aujourd'hui, c'est réglé ?\nMamy : Oui, j'ai déjà libéré de la place et remplacé le disque défectueux mercredi. Tout fonctionne normalement.\nVoahangy : Bien. Mais il ne faut pas que ça se reproduise. Je veux qu'on soit prévenus avant que le disque soit plein. On met en place une alerte dès que le disque dépasse quatre-vingts pour cent. C'est décidé."
+      },
+      {
+        "description": "Faire un test de restauration complet d'ici la fin du mois",
+        "extrait_source": "Voahangy : Mamy, la dernière fois qu'on a testé une restauration, c'était quand ?\nMamy : Euh… honnêtement, il y a six mois. Les sauvegardes tournent toutes les nuits, mais on ne vérifie pas qu'on peut vraiment les restaurer.\nVoahangy : Ça, ça m'inquiète. Il faut faire un test de restauration complet d'ici la fin du mois. Je m'en occupe."
+      },
+      {
+        "description": "Haingo envoie la liste des salariés dès que possible",
+        "extrait_source": "Voahangy : Haingo, tu peux nous envoyer cette liste ?\nHaingo : Oui, je vous l'envoie dès que possible."
+      },
+      {
+        "description": "Sitraka forme Haingo mardi après-midi",
+        "extrait_source": "Voahangy : Mamy, tu peux la former mardi ?\nMamy : Mardi, je suis en congé. Mais Sitraka connaît bien le logiciel, il l'a utilisé dans son ancien poste.\nVoahangy : D'accord, alors c'est Sitraka qui forme Haingo, mardi."
+      },
+      {
+        "description": "Noter la question sur le VPN",
+        "extrait_source": "Voahangy : Mamy, la dernière fois qu'on a testé une restauration, c'était quand ?\nMamy : Euh… honnêtement, il y a six mois. Les sauvegardes tournent toutes les nuits, mais on ne vérifie pas qu'on peut vraiment les restaurer.\nVoahangy : Ça, ça m'inquiète. Il faut faire un test de restauration complet d'ici la fin du mois. Je m'en occupe.\nVoahangy : On note la question."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Configurer une alerte pour le RAID dès que le disque dépasse 80%",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Voahangy : Et aujourd'hui, c'est réglé ?\nMamy : Oui, j'ai déjà libéré de la place et remplacé le disque défectueux mercredi. Tout fonctionne normalement.\nVoahangy : Bien. Mais il ne faut pas que ça se reproduise. Je veux qu'on soit prévenus avant que le disque soit plein. On met en place une alerte dès que le disque dépasse quatre-vingts pour cent. C'est décidé."
+      },
+      {
+        "description": "Faire un test de restauration complet d'ici la fin du mois",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Voahangy : Mamy, la dernière fois qu'on a testé une restauration, c'était quand ?\nMamy : Euh… honnêtement, il y a six mois. Les sauvegardes tournent toutes les nuits, mais on ne vérifie pas qu'on peut vraiment les restaurer.\nVoahangy : Ça, ça m'inquiète. Il faut faire un test de restauration complet d'ici la fin du mois. Je m'en occupe."
+      },
+      {
+        "description": "Haingo envoie la liste des salariés dès que possible",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Voahangy : Haingo, tu peux nous envoyer cette liste ?\nHaingo : Oui, je vous l'envoie dès que possible."
+      },
+      {
+        "description": "Sitraka forme Haingo mardi après-midi",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Voahangy : Mamy, tu peux la former mardi ?\nMamy : Mardi, je suis en congé. Mais Sitraka connaît bien le logiciel, il l'a utilisé dans son ancien poste.\nVoahangy : D'accord, alors c'est Sitraka qui forme Haingo, mardi."
+      },
+      {
+        "description": "Noter la question sur le VPN",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Voahangy : Mamy, la dernière fois qu'on a testé une restauration, c'était quand ?\nMamy : Euh… honnêtement, il y a six mois. Les sauvegardes tournent toutes les nuits, mais on ne vérifie pas qu'on peut vraiment les restaurer.\nVoahangy : Ça, ça m'inquiète. Il faut faire un test de restauration complet d'ici la fin du mois. Je m'en occupe.\nVoahangy : On note la question."
+      }
+    ]
+  }
+}

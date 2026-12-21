@@ -1,0 +1,92 @@
+{
+  "id": "CRenregistrement",
+  "name": "Compte rendu : enregistrement des tâches",
+  "active": true,
+  "nodes": [
+    {
+      "id": "4b0f6a1e-6f43-4d0a-9a51-2f1c3e7a0b01",
+      "name": "Compte rendu validé",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 0],
+      "webhookId": "9d3c6a52-1b7e-4f0e-8a77-6c2d1e5f3a10",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "taches",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "notes": "Appelé par l'application (bouton « Envoyer au suivi ») avec la réunion et ses tâches validées. Contrat dans n8n/README.md."
+    },
+    {
+      "id": "4b0f6a1e-6f43-4d0a-9a51-2f1c3e7a0b02",
+      "name": "Enregistrer en base",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [260, 0],
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/reunions",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.body) }}",
+        "options": {
+          "timeout": 10000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true
+            }
+          }
+        }
+      },
+      "notes": "API locale (compte-rendu api) : seule à écrire dans SQLite, selon schema.sql. Répond 201, 409 si la réunion est déjà enregistrée, 422 si le JSON ne respecte pas le contrat."
+    },
+    {
+      "id": "4b0f6a1e-6f43-4d0a-9a51-2f1c3e7a0b03",
+      "name": "Réponse de l'API",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [520, -100],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json.body) }}",
+        "options": {
+          "responseCode": "={{ $json.statusCode }}"
+        }
+      }
+    },
+    {
+      "id": "4b0f6a1e-6f43-4d0a-9a51-2f1c3e7a0b04",
+      "name": "API injoignable",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [520, 100],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{\"message\": \"API locale injoignable : la lancer avec « compte-rendu api ».\"}",
+        "options": {
+          "responseCode": 503
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Compte rendu validé": {
+      "main": [
+        [{ "node": "Enregistrer en base", "type": "main", "index": 0 }]
+      ]
+    },
+    "Enregistrer en base": {
+      "main": [
+        [{ "node": "Réponse de l'API", "type": "main", "index": 0 }],
+        [{ "node": "API injoignable", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

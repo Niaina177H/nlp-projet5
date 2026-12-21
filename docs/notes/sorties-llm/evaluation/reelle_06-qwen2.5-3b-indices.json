@@ -1,0 +1,141 @@
+{
+  "reunion": "reelle_06",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "Whisper small",
+  "duree_s": 435.9,
+  "genere_le": "2026-12-19T09:08:50",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Discussion sur les tâches et les responsabilités pour l'organisation d'un événement musical",
+    "points_discutes": [
+      "La nécessité de réservé la salle et de vérifier si elle travaille avec d'autres entreprises",
+      "La nécessité de commencer à réfléchir à la communication pour l'événement",
+      "La nécessité de contacter des entreprises pour la sécurité, le bar, le ménage et les ingénieurs du son",
+      "La nécessité de chercher d'autres entreprises pour certaines tâches",
+      "La nécessité de commencer à réfléchir à la communication pour l'événement",
+      "La nécessité de prendre en charge la communication avec les deux têtes d'affiche",
+      "La nécessité de déléguer certaines tâches à des stagiaires ou des bénévoles",
+      "La nécessité de savoir quel est le niveau de responsabilité de chaque personne",
+      "La nécessité de savoir combien de personnes seront nécessaires pour le recrutement",
+      "La nécessité de savoir quel est le niveau de responsabilité de la sous-traitance"
+    ],
+    "decisions": [
+      {
+        "description": "Commencer à réservé la salle et à vérifier si elle travaille avec d'autres entreprises",
+        "extrait_source": "Je pense qu'il faut voir si cette salle travaille par exemple avec d'autres associations, par exemple souvent le bar, c'est une autre entreprise que la salle elle-même. Donc savoir si c'est à nous de communiquer avec ces autres entreprises, par exemple pour la sécurité, pour le bar, pour le ménage, pour les ingénieurs du son, est-ce que c'est la salle qui s'occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge."
+      },
+      {
+        "description": "Commencer à réfléchir à la communication pour l'événement",
+        "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement. Et donc au niveau de la communication, en parallèle tout de suite, mais ça peut être carrément quelqu'un de l'association, prendre un premier contact avec nos deux têtes d'affiche, donc avec nos deux gros artistes. Et c'est toi qui t'en charge ? Je me charge oui éventuellement de ça. Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Parce que moi aussi je vais parler de... Moi je vais dire l'occasion de matériel. Donc il faut voir aussi à ce niveau-là. Là aussi il faut voir à ce niveau-là. Là je pense que ça aussi, il faut voir ça six mois avant. Ça, tu t'en charges alors? Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Contacter des entreprises pour la sécurité, le bar, le ménage et les ingénieurs du son",
+        "extrait_source": "Donc savoir si c'est à nous de communiquer avec ces autres entreprises, par exemple pour la sécurité, pour le bar, pour le ménage, pour les ingénieurs du son, est-ce que c'est la salle qui s'occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge."
+      },
+      {
+        "description": "Chercher d'autres entreprises pour certaines tâches",
+        "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement."
+      },
+      {
+        "description": "Commencer à réfléchir à la communication pour l'événement",
+        "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement. Et donc au niveau de la communication, en parallèle tout de suite, mais ça peut être carrément quelqu'un de l'association, prendre un premier contact avec nos deux têtes d'affiche, donc avec nos deux gros artistes. Et c'est toi qui t'en charge ? Je me charge oui éventuellement de ça. Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Parce que moi aussi je vais parler de... Moi je vais dire l'occasion de matériel. Donc il faut voir aussi à ce niveau-là. Là aussi il faut voir à ce niveau-là. Là je pense que ça aussi, il faut voir ça six mois avant. Ça, tu t'en charges alors? Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Tâche à être prise en charge par Simon",
+        "extrait_source": "Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger."
+      },
+      {
+        "description": "Déléguer certaines tâches à des stagiaires ou des bénévoles",
+        "extrait_source": "Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Et après tu peux déléguer... Parce que moi aussi je vais parler de... Pas de problème. Parce qu'il y a cette boîte qui s'en charge assez niveau-là. Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Déterminer le niveau de responsabilité de chaque personne",
+        "extrait_source": "Et après tu peux déléguer... Parce que moi aussi je vais parler de... Pas de problème. Parce qu'il y a cette boîte qui s'en charge assez niveau-là. Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Déterminer combien de personnes seront nécessaires pour le recrutement",
+        "extrait_source": "Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Déterminer le niveau de responsabilité de la sous-traitance",
+        "extrait_source": "Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Réservé la salle et vérifier si elle travaille avec d'autres entreprises",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Je pense qu'il faut voir si cette salle travaille par exemple avec d'autres associations, par exemple souvent le bar, c'est une autre entreprise que la salle elle-même. Donc savoir si c'est à nous de communiquer avec ces autres entreprises, par exemple pour la sécurité, pour le bar, pour le ménage, pour les ingénieurs du son, est-ce que c'est la salle qui s'occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge."
+      },
+      {
+        "description": "Commencer à réfléchir à la communication pour l'événement",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement. Et donc au niveau de la communication, en parallèle tout de suite, mais ça peut être carrément quelqu'un de l'association, prendre un premier contact avec nos deux têtes d'affiche, donc avec nos deux gros artistes. Et c'est toi qui t'en charge ? Je me charge oui éventuellement de ça. Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Parce que moi aussi je vais parler de... Moi je vais dire l'occasion de matériel. Donc il faut voir aussi à ce niveau-là. Là aussi il faut voir à ce niveau-là. Là je pense que ça aussi, il faut voir ça six mois avant. Ça, tu t'en charges alors? Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Contacter des entreprises pour la sécurité, le bar, le ménage et les ingénieurs du son",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Donc savoir si c'est à nous de communiquer avec ces autres entreprises, par exemple pour la sécurité, pour le bar, pour le ménage, pour les ingénieurs du son, est-ce que c'est la salle qui s'occupe de tout ou est-ce que c'est à nous en fait de prendre ça en charge."
+      },
+      {
+        "description": "Chercher d'autres entreprises pour certaines tâches",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement."
+      },
+      {
+        "description": "Commencer à réfléchir à la communication pour l'événement",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "La deuxième chose, ça serait de commencer à réfléchir à la communication pour l'événement. Et donc au niveau de la communication, en parallèle tout de suite, mais ça peut être carrément quelqu'un de l'association, prendre un premier contact avec nos deux têtes d'affiche, donc avec nos deux gros artistes. Et c'est toi qui t'en charge ? Je me charge oui éventuellement de ça. Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Parce que moi aussi je vais parler de... Moi je vais dire l'occasion de matériel. Donc il faut voir aussi à ce niveau-là. Là aussi il faut voir à ce niveau-là. Là je pense que ça aussi, il faut voir ça six mois avant. Ça, tu t'en charges alors? Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Tâche à être prise en charge par Simon",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger."
+      },
+      {
+        "description": "Déléguer certaines tâches à des stagiaires ou des bénévoles",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Si il faut contacter des entreprises, pour la sécurité etc., ça sera pour être quand même complètement aussi déstagiaire ou des gens de l'association qui pourront s'en charger. Et après tu peux déléguer... Parce que moi aussi je vais parler de... Pas de problème. Parce qu'il y a cette boîte qui s'en charge assez niveau-là. Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Déterminer le niveau de responsabilité de chaque personne",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Et après tu peux déléguer... Parce que moi aussi je vais parler de... Pas de problème. Parce qu'il y a cette boîte qui s'en charge assez niveau-là. Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Déterminer combien de personnes seront nécessaires pour le recrutement",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Il faut se caniser à ce niveau-là, comment on va recoutement, combien de personnes ont besoin. Parce que s'il faut les fromer... Ça, ça va dépendre du budget. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      },
+      {
+        "description": "Déterminer le niveau de responsabilité de la sous-traitance",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Je pense que c'est vrai qu'une détache, ce serait quand même de voir le comptable de l'association pour qu'il nous dise qu'on a un budget prévisionnel. Ça, il faut faire ça peut-être. Pour le budget prévisionnel, ça sera le comptable."
+      }
+    ]
+  }
+}

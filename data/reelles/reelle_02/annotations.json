@@ -1,0 +1,64 @@
+{
+  "id": "reelle_02",
+  "titre": "Planification d'un événement : date, invités, sondage et salle",
+  "date_reunion": null,
+  "participants": [
+    { "nom": "Marie", "role": "Participante, contacte les invités (044 l'appelle aussi « maman »)" },
+    { "nom": "Anne", "role": "Participante, chargée du sondage et des préréservations" },
+    { "nom": "Christophe", "role": "Participant, chargé de réserver la salle" }
+  ],
+  "compte_rendu": {
+    "contexte": "Quatre personnes préparent ensemble un événement avec trois invités, dont Jeff Bezos. En début de réunion, elles fixent la date de l'événement puis dressent la liste des tâches, avec pour chacune une date approximative de début et la personne qui s'en charge.",
+    "points_discutes": [
+      "Date de l'événement : un samedi de juin 2022, plutôt début juin, car la fin juin est chargée et il faut éviter la fête de la musique ; le premier samedi de juin 2022 tombe le 4",
+      "Méthode : pour chaque tâche, un nom, une date approximative de début et une personne en charge ; la consigne impose une date à trois semaines au moins",
+      "Ordre des tâches : la salle d'abord (première idée), puis les invités d'abord, et finalement un sondage en premier, pour vérifier que le public suit avant de contacter les invités et de réserver la salle",
+      "Les trois invités contactés par la même personne, qui pourra s'appuyer sur la venue des uns pour convaincre les autres et répercuter leurs demandes",
+      "Jeff Bezos contacté d'abord par mail, puis relancé (téléphone, visite) jusqu'à ce qu'il réponde ; une mise en contact pour la nièce est proposée puis jugée inutile, elle sera contactée directement",
+      "Sondage par les réseaux sociaux, sans donner de date (« si un événement comme ça se crée, est-ce que ça vous intéresserait »), avec des préréservations pour voir qui est prêt à s'engager",
+      "Salle : le Palais des congrès, pour les deux jours ; il faudra faire jouer le réseau pour l'obtenir, et s'y prendre un an à l'avance n'est pas de trop",
+      "Toutes les tâches de cette première série commencent dès maintenant"
+    ],
+    "decisions": [
+      {
+        "description": "L'événement aura lieu le samedi 4 juin 2022, premier samedi de juin",
+        "extrait_source": "juin le quatre alors ce sera le quatre parfait"
+      },
+      {
+        "description": "Les trois invités seront contactés par une seule et même personne",
+        "extrait_source": "les trois personnes seront contactées par la même le même membre de ce de cette organisation"
+      },
+      {
+        "description": "Le sondage sur l'intérêt du public passe en premier, avant le contact des invités et la réservation de la salle",
+        "extrait_source": "est-ce que ce serait pas carrément la première chose à faire en fait parce que si on contacte les invités si si si c'est la première chose à faire"
+      },
+      {
+        "description": "La salle retenue est le Palais des congrès",
+        "extrait_source": "donc une salle palais des congrès"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Lancer un sondage, par exemple sur les réseaux sociaux, pour savoir si l'événement intéresse, et ouvrir des préréservations",
+        "responsable": "Anne",
+        "echeance": null,
+        "echeance_texte": "dès maintenant",
+        "extrait_source": "donc on met à dispo des préservations dès maintenants fait par anne"
+      },
+      {
+        "description": "Contacter les trois invités : Jeff Bezos d'abord par mail puis en le relançant jusqu'à ce qu'il réponde, la nièce directement",
+        "responsable": "Marie",
+        "echeance": null,
+        "echeance_texte": "dès maintenant",
+        "extrait_source": "le contact des invités qui sera fait par maman"
+      },
+      {
+        "description": "Réserver une salle au Palais des congrès pour les deux jours, en faisant jouer le réseau pour l'obtenir",
+        "responsable": "Christophe",
+        "echeance": null,
+        "echeance_texte": "à partir de dès maintenant, dès que c'est possible",
+        "extrait_source": "je m en occupe aller c'est pour christophe"
+      }
+    ]
+  }
+}

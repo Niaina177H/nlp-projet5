@@ -1,0 +1,248 @@
+[
+ {
+  "debut": 0.6,
+  "fin": 12.14,
+  "locuteur": "Voahangy",
+  "texte": "Bon, on peut commencer. Merci d'être là. Ordre du jour : on revient sur la panne de mardi, ensuite les sauvegardes, puis la migration de la paie avec Haingo. Mamy, tu nous racontes ce qui s'est passé mardi ?"
+ },
+ {
+  "debut": 12.74,
+  "fin": 28.98,
+  "locuteur": "Mamy",
+  "texte": "Oui. Alors mardi matin, vers neuf heures, le serveur de fichiers est tombé. Le disque principal était plein, à cent pour cent. Plus personne ne pouvait enregistrer ses documents. Ça a duré jusqu'à quatorze heures, donc cinq heures de coupure, et à peu près quarante personnes touchées."
+ },
+ {
+  "debut": 29.58,
+  "fin": 33.82,
+  "locuteur": "Haingo",
+  "texte": "Ah oui, chez nous aux RH, on ne pouvait plus rien ouvrir. On a dû…"
+ },
+ {
+  "debut": 34.42,
+  "fin": 39.34,
+  "locuteur": "Voahangy",
+  "texte": "Oui, je sais, désolée pour ça. Et les utilisateurs, on les a prévenus comment ?"
+ },
+ {
+  "debut": 39.94,
+  "fin": 44.72,
+  "locuteur": "Mamy",
+  "texte": "Par téléphone, un par un. Ça m'a pris presque une heure, pendant que j'essayais de réparer."
+ },
+ {
+  "debut": 45.32,
+  "fin": 50.41,
+  "locuteur": "Haingo",
+  "texte": "Et nous, on a dû envoyer les bulletins de paie par mail, un par un, depuis un autre poste."
+ },
+ {
+  "debut": 51.01,
+  "fin": 53.85,
+  "locuteur": "Voahangy",
+  "texte": "D'accord. Mamy, c'était quoi, la cause ?"
+ },
+ {
+  "debut": 54.45,
+  "fin": 63.71,
+  "locuteur": "Mamy",
+  "texte": "Des vidéos. Quelqu'un avait copié deux téraoctets de vidéos de formation sur le partage commun. Le RAID n'a pas supporté, et un des disques était déjà fatigué."
+ },
+ {
+  "debut": 64.31,
+  "fin": 66.1,
+  "locuteur": "Voahangy",
+  "texte": "Et aujourd'hui, c'est réglé ?"
+ },
+ {
+  "debut": 66.7,
+  "fin": 73.08,
+  "locuteur": "Mamy",
+  "texte": "Oui, j'ai déjà libéré de la place et remplacé le disque défectueux mercredi. Tout fonctionne normalement."
+ },
+ {
+  "debut": 73.68,
+  "fin": 85.15,
+  "locuteur": "Voahangy",
+  "texte": "Bien. Mais il ne faut pas que ça se reproduise. Je veux qu'on soit prévenus avant que le disque soit plein. On met en place une alerte dès que le disque dépasse quatre-vingts pour cent. C'est décidé."
+ },
+ {
+  "debut": 85.75,
+  "fin": 86.64,
+  "locuteur": "Mamy",
+  "texte": "D'accord."
+ },
+ {
+  "debut": 87.24,
+  "fin": 89.85,
+  "locuteur": "Voahangy",
+  "texte": "Mamy, tu configures l'alerte pour demain matin ?"
+ },
+ {
+  "debut": 90.45,
+  "fin": 99.94,
+  "locuteur": "Mamy",
+  "texte": "Oui, demain matin, c'est faisable. Euh, sinon, j'avais une proposition. On pourrait tout passer sur Google Drive, dans le cloud. Plus de problème de disque."
+ },
+ {
+  "debut": 100.54,
+  "fin": 106.02,
+  "locuteur": "Voahangy",
+  "texte": "Non. Les données RH et la paie ne sortent pas de nos serveurs. C'est hors de question."
+ },
+ {
+  "debut": 106.62,
+  "fin": 111.13,
+  "locuteur": "Haingo",
+  "texte": "Oui, pour nous, ce n'est pas possible. Il y a les salaires, les dossiers médicaux…"
+ },
+ {
+  "debut": 111.73,
+  "fin": 113.83,
+  "locuteur": "Mamy",
+  "texte": "OK, OK, c'était une idée."
+ },
+ {
+  "debut": 114.43,
+  "fin": 120.63,
+  "locuteur": "Voahangy",
+  "texte": "Deuxième point, les sauvegardes. Mamy, la dernière fois qu'on a testé une restauration, c'était quand ?"
+ },
+ {
+  "debut": 121.23,
+  "fin": 127.55,
+  "locuteur": "Mamy",
+  "texte": "Euh… honnêtement, il y a six mois. Les sauvegardes tournent toutes les nuits, mais on ne vérifie pas qu'on peut vraiment les restaurer."
+ },
+ {
+  "debut": 128.15,
+  "fin": 134.56,
+  "locuteur": "Voahangy",
+  "texte": "Ça, ça m'inquiète. Il faut faire un test de restauration complet d'ici la fin du mois. Je m'en occupe."
+ },
+ {
+  "debut": 135.16,
+  "fin": 137.02,
+  "locuteur": "Mamy",
+  "texte": "Je peux t'aider, si tu veux."
+ },
+ {
+  "debut": 137.62,
+  "fin": 144.2,
+  "locuteur": "Voahangy",
+  "texte": "Merci. Et il faudrait aussi rédiger une procédure en cas de panne, pour que tout le monde sache qui appeler."
+ },
+ {
+  "debut": 144.8,
+  "fin": 147.92,
+  "locuteur": "Haingo",
+  "texte": "Ah oui, mardi, personne ne savait qui contacter."
+ },
+ {
+  "debut": 148.52,
+  "fin": 154.02,
+  "locuteur": "Voahangy",
+  "texte": "On verra qui la rédige au prochain comité. Troisième point, la migration de la paie. Haingo ?"
+ },
+ {
+  "debut": 154.62,
+  "fin": 163.08,
+  "locuteur": "Haingo",
+  "texte": "Oui. Alors, on change de logiciel de paie, on passe sur Karama. Le fournisseur nous propose janvier ou février pour la bascule."
+ },
+ {
+  "debut": 163.68,
+  "fin": 164.96,
+  "locuteur": "Voahangy",
+  "texte": "Janvier ou février ?"
+ },
+ {
+  "debut": 165.56,
+  "fin": 169.93,
+  "locuteur": "Haingo",
+  "texte": "On ne sait pas encore. Ça dépend de leur planning, ils doivent nous répondre."
+ },
+ {
+  "debut": 170.53,
+  "fin": 173.62,
+  "locuteur": "Voahangy",
+  "texte": "Bon, la date reste ouverte pour l'instant."
+ },
+ {
+  "debut": 174.22,
+  "fin": 179.48,
+  "locuteur": "Haingo",
+  "texte": "Par contre, il faut vérifier la liste des salariés avant l'import. On en a quarante-deux."
+ },
+ {
+  "debut": 180.08,
+  "fin": 182.71,
+  "locuteur": "Voahangy",
+  "texte": "Haingo, tu peux nous envoyer cette liste ?"
+ },
+ {
+  "debut": 183.31,
+  "fin": 185.51,
+  "locuteur": "Haingo",
+  "texte": "Oui, je vous l'envoie dès que possible."
+ },
+ {
+  "debut": 186.11,
+  "fin": 191.34,
+  "locuteur": "Voahangy",
+  "texte": "Et il faudra former Haingo et son équipe sur Karama. Mamy, tu peux la former mardi ?"
+ },
+ {
+  "debut": 191.94,
+  "fin": 198.03,
+  "locuteur": "Mamy",
+  "texte": "Mardi, je suis en congé. Mais Sitraka connaît bien le logiciel, il l'a utilisé dans son ancien poste."
+ },
+ {
+  "debut": 198.63,
+  "fin": 202.38,
+  "locuteur": "Voahangy",
+  "texte": "D'accord, alors c'est Sitraka qui forme Haingo, mardi."
+ },
+ {
+  "debut": 202.98,
+  "fin": 207.48,
+  "locuteur": "Haingo",
+  "texte": "Mardi après-midi, si possible. Le matin, on a la clôture."
+ },
+ {
+  "debut": 208.08,
+  "fin": 210.12,
+  "locuteur": "Voahangy",
+  "texte": "Mardi après-midi, c'est noté."
+ },
+ {
+  "debut": 210.72,
+  "fin": 216.13,
+  "locuteur": "Haingo",
+  "texte": "Pardon, juste une question… Pour le VPN, on aura aussi accès à Karama depuis la maison ?"
+ },
+ {
+  "debut": 216.73,
+  "fin": 220.42,
+  "locuteur": "Mamy",
+  "texte": "Euh… je ne sais pas encore. Il faut voir avec le fournisseur."
+ },
+ {
+  "debut": 221.02,
+  "fin": 244.8,
+  "locuteur": "Voahangy",
+  "texte": "On note la question. Bon, je résume. La panne est réglée. Mamy configure l'alerte à quatre-vingts pour cent demain matin. Je fais le test de restauration d'ici la fin du mois. Pas de cloud pour les données RH. Haingo envoie la liste des salariés dès que possible, et Sitraka forme Haingo mardi après-midi. La date de bascule et la procédure en cas de panne, on les reverra."
+ },
+ {
+  "debut": 245.4,
+  "fin": 246.15,
+  "locuteur": "Mamy",
+  "texte": "Ça marche."
+ },
+ {
+  "debut": 246.75,
+  "fin": 247.59,
+  "locuteur": "Haingo",
+  "texte": "Merci."
+ }
+]

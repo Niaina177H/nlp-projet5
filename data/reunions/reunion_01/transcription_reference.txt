@@ -1,3 +1,34 @@
-Remplacer ce texte par la transcription exacte de audio.wav, faite à l'écoute.
-Écrire ce qui est dit, hésitations comprises (« euh » inclus ou exclus, mais de la même façon pour toutes les réunions).
-Ne pas indiquer les noms des locuteurs ni d'horodatage : le WER se calcule sur le texte seul.
+Bon, on commence ? Il est neuf heures cinq. Euh, trois points ce matin : l'avancement du sprint, le bug de connexion, et la démo client. Fanja, tu commences ?
+Oui. Alors, l'écran de recherche des lignes est terminé. On peut chercher un arrêt par son nom, et ça affiche les lignes qui passent. Sur les trois cent quarante arrêts, tout s'affiche correctement. Les tests passent à quatre-vingt-cinq pour cent.
+Quatre-vingt-cinq, c'est bien. Et les quinze pour cent qui restent ?
+C'est surtout le bug de connexion. Sur Android 12, quand il n'y a pas de réseau, l'application plante au lieu d'afficher le message d'erreur. Ça vient de l'appel à l'API au démarrage.
+Ah oui, je l'ai eu aussi sur mon téléphone, hier.
+Et les favoris, où on en est ?
+Les favoris marchent. On peut enregistrer jusqu'à dix arrêts. Il reste juste l'icône à changer, mais c'est Hery qui l'a déjà refaite.
+Oui, et sinon, on a fait tester l'appli à cinq étudiants la semaine dernière. Ils trouvent la recherche claire. Par contre, ils voudraient voir l'heure du prochain bus.
+Hmm, l'heure du prochain bus… on n'a pas les données en temps réel. Ça, ce n'est pas pour cette version.
+Bon. Revenons au bug. C'est bloquant pour la démo, ça. Fanja, tu peux corriger ce bug d'ici mercredi ?
+Oui, d'ici mercredi c'est faisable.
+Parfait. Euh… Hery, côté design ?
+Alors, j'ai fini les icônes des lignes. Et, euh, j'avais une idée : refaire toute l'interface en mode sombre avant la démo. Ça ferait plus moderne.
+Hmm. Toute l'interface, avant la démo… Non. On n'a pas le temps, on laisse tomber pour l'instant. On en parlera pour la version suivante.
+Bon, d'accord.
+Par contre, il nous faut les maquettes de l'écran d'accueil. Hery, tu peux les préparer avant le 10 décembre ?
+Avant le 10 décembre, oui, pas de souci.
+Et le paiement mobile ? Le client en parlait la dernière fois.
+Justement. J'ai regardé : l'intégration demande au moins trois semaines. Donc on sort le paiement mobile de la version 1.2. C'est décidé, on le garde pour la version 2.
+Ça me va, ça me laisse du temps pour la stabilité.
+Et la liste des arrêts ? Elle date de l'an dernier, il y a des arrêts qui ont changé de place.
+Oui, quelqu'un devra mettre à jour la liste des arrêts. Mais pas cette semaine, on a la démo.
+OK.
+Dernier point, la démo. Elle est fixée au vendredi 11 décembre, à quatorze heures, chez le client.
+On leur montre quoi, exactement ?
+La recherche des lignes, les favoris, et le nouvel écran d'accueil si les maquettes sont prêtes. Pas plus. Vingt minutes de démo, puis les questions.
+Andry, tu envoies l'invitation au client ?
+Oui, je l'envoie aujourd'hui, avec l'ordre du jour.
+Et on fait une répétition avant ?
+Euh, peut-être. On verra selon l'avancement du bug.
+Bon, je résume : Fanja corrige le bug Android d'ici mercredi, Hery fait les maquettes avant le 10, moi j'envoie l'invitation aujourd'hui, et le paiement mobile passe en version 2. C'est bon pour tout le monde ?
+Oui.
+Oui, c'est bon.
+Merci, bonne semaine.

@@ -1,0 +1,80 @@
+{
+  "genere_le": "2026-12-19",
+  "reunions": [
+    {
+      "reunion": "reelle_02",
+      "duree_audio_s": 411.0,
+      "modele": "small",
+      "duree_transcription_s": 552.186721200007,
+      "duree_diarisation_s": 130.87268629999016,
+      "wer": 0.35,
+      "mots_reference": 1420,
+      "substitutions": 147,
+      "suppressions": 306,
+      "insertions": 44,
+      "locuteurs_reference": 4,
+      "locuteurs_trouves": 4,
+      "temps_bien_attribue": 0.9213085764809903
+    },
+    {
+      "reunion": "reelle_03",
+      "duree_audio_s": 377.0,
+      "modele": "small",
+      "duree_transcription_s": 425.3405080999946,
+      "duree_diarisation_s": 103.01409099999,
+      "wer": 0.4150197628458498,
+      "mots_reference": 1771,
+      "substitutions": 142,
+      "suppressions": 579,
+      "insertions": 14,
+      "locuteurs_reference": 4,
+      "locuteurs_trouves": 4,
+      "temps_bien_attribue": 0.8703117939448711
+    },
+    {
+      "reunion": "reelle_04",
+      "duree_audio_s": 420.0,
+      "modele": "small",
+      "duree_transcription_s": 586.0285622999945,
+      "duree_diarisation_s": 99.05781480000587,
+      "wer": 0.34514637904468415,
+      "mots_reference": 1298,
+      "substitutions": 136,
+      "suppressions": 286,
+      "insertions": 26,
+      "locuteurs_reference": 3,
+      "locuteurs_trouves": 3,
+      "temps_bien_attribue": 0.8224081822408182
+    },
+    {
+      "reunion": "reelle_05",
+      "duree_audio_s": 405.0,
+      "modele": "small",
+      "duree_transcription_s": 249.6065716000012,
+      "duree_diarisation_s": 90.71582100000523,
+      "wer": 0.25510204081632654,
+      "mots_reference": 980,
+      "substitutions": 47,
+      "suppressions": 190,
+      "insertions": 13,
+      "locuteurs_reference": 3,
+      "locuteurs_trouves": 3,
+      "temps_bien_attribue": 0.9338103756708409
+    },
+    {
+      "reunion": "reelle_06",
+      "duree_audio_s": 469.0,
+      "modele": "small",
+      "duree_transcription_s": 342.45764999999665,
+      "duree_diarisation_s": 100.212655299998,
+      "wer": 0.3672360248447205,
+      "mots_reference": 1288,
+      "substitutions": 129,
+      "suppressions": 333,
+      "insertions": 11,
+      "locuteurs_reference": 2,
+      "locuteurs_trouves": 2,
+      "temps_bien_attribue": 0.9876632801161102
+    }
+  ]
+}

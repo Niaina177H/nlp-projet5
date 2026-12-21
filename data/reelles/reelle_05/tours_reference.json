@@ -1,0 +1,830 @@
+[
+ {
+  "debut": 1.68,
+  "fin": 10.99,
+  "locuteur": "123",
+  "texte": "alors bonjour à tous euh aujourd'hui on se retrouve pour planifier organiser un peu le projet de la journée de l écologie dont on avait parlé la dernière fois"
+ },
+ {
+  "debut": 11.88,
+  "fin": 14.69,
+  "locuteur": "123",
+  "texte": "alors on doit commencer par choisir une date de l événement"
+ },
+ {
+  "debut": 15.55,
+  "fin": 20.48,
+  "locuteur": "123",
+  "texte": "qui ne sera pas le dix mai parce que ça doit être dans trois semaines maximum minimum ça peut être le dix mai"
+ },
+ {
+  "debut": 21.05,
+  "fin": 21.66,
+  "locuteur": "124",
+  "texte": "ça peut être ouais"
+ },
+ {
+  "debut": 22.16,
+  "fin": 23.37,
+  "locuteur": "123",
+  "texte": "est-ce qu on reste sur le dix mai"
+ },
+ {
+  "debut": 24.58,
+  "fin": 29.07,
+  "locuteur": "097",
+  "texte": "je pense que c'est bien parce que ça reste quand même assez éloigné du bac et en même temps"
+ },
+ {
+  "debut": 28.3,
+  "fin": 28.64,
+  "locuteur": "123",
+  "texte": "ouais"
+ },
+ {
+  "debut": 29.37,
+  "fin": 32.72,
+  "locuteur": "124",
+  "texte": "mh ben c'est ouais c'est soit le dix mai soit l année prochaine quoi"
+ },
+ {
+  "debut": 29.85,
+  "fin": 30.61,
+  "locuteur": "123",
+  "texte": "j suis d'accord"
+ },
+ {
+  "debut": 32.78,
+  "fin": 33.22,
+  "locuteur": "097",
+  "texte": "ouais"
+ },
+ {
+  "debut": 32.87,
+  "fin": 33.9,
+  "locuteur": "123",
+  "texte": "ouais ouais ouais"
+ },
+ {
+  "debut": 34.74,
+  "fin": 35.38,
+  "locuteur": "123",
+  "texte": "voilà dix mai"
+ },
+ {
+  "debut": 36.7,
+  "fin": 44.34,
+  "locuteur": "123",
+  "texte": "donc on va devoir un peu se répartir les tâches on avait parlé de posters on avait parlé de petites activités on avait parlé de conférences"
+ },
+ {
+  "debut": 45.03,
+  "fin": 46.77,
+  "locuteur": "123",
+  "texte": "euh faut voir un peu qui euh"
+ },
+ {
+  "debut": 47.98,
+  "fin": 49.01,
+  "locuteur": "123",
+  "texte": "qui veut prendre en charge quoi"
+ },
+ {
+  "debut": 49.6,
+  "fin": 54.0,
+  "locuteur": "097",
+  "texte": "du coup je pense que le première chose à faire c'est surtout contacter le lycée"
+ },
+ {
+  "debut": 54.32,
+  "fin": 54.59,
+  "locuteur": "123",
+  "texte": "ouais"
+ },
+ {
+  "debut": 54.53,
+  "fin": 56.62,
+  "locuteur": "097",
+  "texte": "pour savoir si c'est déjà possible de le faire là-bas"
+ },
+ {
+  "debut": 57.45,
+  "fin": 59.73,
+  "locuteur": "097",
+  "texte": "donc ça je peux m en charger parce que ben je connais"
+ },
+ {
+  "debut": 60.48,
+  "fin": 60.95,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 61.87,
+  "fin": 62.29,
+  "locuteur": "123",
+  "texte": "alors"
+ },
+ {
+  "debut": 68.22,
+  "fin": 68.6,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 71.19,
+  "fin": 72.06,
+  "locuteur": "123",
+  "texte": "euh"
+ },
+ {
+  "debut": 73.04,
+  "fin": 76.32,
+  "locuteur": "123",
+  "texte": "et tu penses qu ils vont être chauds pour faire ce genre de initiative"
+ },
+ {
+  "debut": 76.38,
+  "fin": 79.22,
+  "locuteur": "097",
+  "texte": "je pense ouais ils aiment bien faire des grands événements"
+ },
+ {
+  "debut": 77.31,
+  "fin": 77.67,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 82.53,
+  "fin": 82.81,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 84.19,
+  "fin": 85.06,
+  "locuteur": "123",
+  "texte": "je sais pas écrire"
+ },
+ {
+  "debut": 88.7,
+  "fin": 94.47,
+  "locuteur": "123",
+  "texte": "du coup euh est ce qu il y a quelque chose dont t as envie de t occuper euh"
+ },
+ {
+  "debut": 94.66,
+  "fin": 97.21,
+  "locuteur": "124",
+  "texte": "ben à la limite ça m intéresserait de contacter les intervenants"
+ },
+ {
+  "debut": 97.55,
+  "fin": 99.5,
+  "locuteur": "124",
+  "texte": "euh qui vont faire des conférences"
+ },
+ {
+  "debut": 97.79,
+  "fin": 98.29,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 101.21,
+  "fin": 110.3,
+  "locuteur": "124",
+  "texte": "voir après justement discuter quels euh quels intervenants on prendrait si on prend des scientifiques ou des personnes qui gèrent des associations euh spécialisées là-dedans comme greenpeace ou"
+ },
+ {
+  "debut": 107.51,
+  "fin": 107.91,
+  "locuteur": "123",
+  "texte": "mh"
+ },
+ {
+  "debut": 111.03,
+  "fin": 111.69,
+  "locuteur": "124",
+  "texte": "ou encore d'autres"
+ },
+ {
+  "debut": 112.97,
+  "fin": 113.28,
+  "locuteur": "123",
+  "texte": "mhm"
+ },
+ {
+  "debut": 113.61,
+  "fin": 114.76,
+  "locuteur": "124",
+  "texte": "et euh et voilà"
+ },
+ {
+  "debut": 114.15,
+  "fin": 115.5,
+  "locuteur": "123",
+  "texte": "c'est vrai que c'est une question à se poser"
+ },
+ {
+  "debut": 115.64,
+  "fin": 115.95,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 116.71,
+  "fin": 121.25,
+  "locuteur": "123",
+  "texte": "euh et comme généralement on a le temps je pense qu on peut déjà commencer à en parler un petit peu"
+ },
+ {
+  "debut": 122.03,
+  "fin": 125.12,
+  "locuteur": "123",
+  "texte": "euh vous voyez quoi plus comme"
+ },
+ {
+  "debut": 125.8,
+  "fin": 126.75,
+  "locuteur": "123",
+  "texte": "comme vision euh"
+ },
+ {
+  "debut": 126.96,
+  "fin": 127.97,
+  "locuteur": "124",
+  "texte": "ben"
+ },
+ {
+  "debut": 129.11,
+  "fin": 134.51,
+  "locuteur": "124",
+  "texte": "au mieux en fait je pense que ce serait bien d avoir les deux après il faut voir en fait si c'est possible avec le temps"
+ },
+ {
+  "debut": 132.5,
+  "fin": 132.81,
+  "locuteur": "123",
+  "texte": "mh"
+ },
+ {
+  "debut": 134.94,
+  "fin": 135.29,
+  "locuteur": "123",
+  "texte": "ouais"
+ },
+ {
+  "debut": 135.03,
+  "fin": 137.37,
+  "locuteur": "124",
+  "texte": "et la place que ça prendra parce que je pense que le"
+ },
+ {
+  "debut": 137.78,
+  "fin": 139.68,
+  "locuteur": "124",
+  "texte": "si on met les conférences ce serait bien de le faire le matin"
+ },
+ {
+  "debut": 140.33,
+  "fin": 141.56,
+  "locuteur": "123",
+  "texte": "c'est sûr ouais"
+ },
+ {
+  "debut": 140.37,
+  "fin": 143.9,
+  "locuteur": "124",
+  "texte": "et que l après-midi il y ait des activités parce que sinon ça risque d être rébarbatif"
+ },
+ {
+  "debut": 143.27,
+  "fin": 144.36,
+  "locuteur": "123",
+  "texte": "mh ouais"
+ },
+ {
+  "debut": 145.49,
+  "fin": 146.2,
+  "locuteur": "123",
+  "texte": "c'est pas faux"
+ },
+ {
+  "debut": 147.72,
+  "fin": 150.96,
+  "locuteur": "123",
+  "texte": "après ce qu on peut faire c'est euh avoir"
+ },
+ {
+  "debut": 152.19,
+  "fin": 153.67,
+  "locuteur": "123",
+  "texte": "tout ce qui est scientifique"
+ },
+ {
+  "debut": 154.06,
+  "fin": 155.09,
+  "locuteur": "123",
+  "texte": "euh"
+ },
+ {
+  "debut": 155.93,
+  "fin": 156.88,
+  "locuteur": "123",
+  "texte": "attendez je finis d écrire"
+ },
+ {
+  "debut": 157.83,
+  "fin": 158.63,
+  "locuteur": "123",
+  "texte": "euh"
+ },
+ {
+  "debut": 159.14,
+  "fin": 163.3,
+  "locuteur": "123",
+  "texte": "tout ce qui est scientifique un peu le matin pareil pour pour faire des conférences et hum"
+ },
+ {
+  "debut": 163.77,
+  "fin": 165.03,
+  "locuteur": "123",
+  "texte": "pour les gens qui viennent d asso"
+ },
+ {
+  "debut": 165.66,
+  "fin": 173.06,
+  "locuteur": "123",
+  "texte": "euh les avoir pour nous aider à organiser par exemple les débats les activités comme ça ça fait un truc plus ludique et euh"
+ },
+ {
+  "debut": 174.37,
+  "fin": 181.6,
+  "locuteur": "123",
+  "texte": "parce que je vois mal quelqu'un de enfin un scientifique venir organiser ça et alors qu'une association ils ont peut-être plus l habitude de faire ce genre d activité"
+ },
+ {
+  "debut": 178.05,
+  "fin": 178.27,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 181.93,
+  "fin": 182.22,
+  "locuteur": "097",
+  "texte": "ouais"
+ },
+ {
+  "debut": 182.85,
+  "fin": 183.17,
+  "locuteur": "123",
+  "texte": "mh"
+ },
+ {
+  "debut": 182.91,
+  "fin": 183.16,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 194.02,
+  "fin": 194.33,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 196.23,
+  "fin": 198.81,
+  "locuteur": "123",
+  "texte": "moi ça me dérange pas de faire les posters personnellement"
+ },
+ {
+  "debut": 199.51,
+  "fin": 200.53,
+  "locuteur": "123",
+  "texte": "c'est euh"
+ },
+ {
+  "debut": 201.47,
+  "fin": 205.47,
+  "locuteur": "123",
+  "texte": "après faut voir combien est ce qu on en fait sur euh quel thème du coup"
+ },
+ {
+  "debut": 207.68,
+  "fin": 208.5,
+  "locuteur": "123",
+  "texte": "euh"
+ },
+ {
+  "debut": 210.81,
+  "fin": 211.33,
+  "locuteur": "123",
+  "texte": "du coup"
+ },
+ {
+  "debut": 210.81,
+  "fin": 211.55,
+  "locuteur": "124",
+  "texte": "non sur chaque"
+ },
+ {
+  "debut": 212.24,
+  "fin": 212.49,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 218.31,
+  "fin": 224.19,
+  "locuteur": "123",
+  "texte": "ben je m occupe aussi euh enfin je m occupe de les faire et euh je dirais les imprimer euh"
+ },
+ {
+  "debut": 224.81,
+  "fin": 224.98,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 226.12,
+  "fin": 231.25,
+  "locuteur": "123",
+  "texte": "pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu on pourra réutiliser à chaque événement"
+ },
+ {
+  "debut": 231.81,
+  "fin": 235.42,
+  "locuteur": "123",
+  "texte": "il existe même des posters qui sont sur tissu ça plairait moins pour le coup"
+ },
+ {
+  "debut": 231.95,
+  "fin": 232.5,
+  "locuteur": "124",
+  "texte": "possiblement"
+ },
+ {
+  "debut": 235.98,
+  "fin": 236.31,
+  "locuteur": "097",
+  "texte": "ouais"
+ },
+ {
+  "debut": 235.99,
+  "fin": 237.34,
+  "locuteur": "123",
+  "texte": "euh voilà"
+ },
+ {
+  "debut": 236.8,
+  "fin": 237.08,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 238.53,
+  "fin": 240.75,
+  "locuteur": "123",
+  "texte": "euh bon je m occupe de regarder le prix"
+ },
+ {
+  "debut": 244.56,
+  "fin": 250.78,
+  "locuteur": "123",
+  "texte": "euh je vous dis si c'est vraiment trop cher en tissu on les fait en en papier basique"
+ },
+ {
+  "debut": 251.8,
+  "fin": 252.64,
+  "locuteur": "097",
+  "texte": "après euh"
+ },
+ {
+  "debut": 251.8,
+  "fin": 254.03,
+  "locuteur": "123",
+  "texte": "prendre du papier recyclé à la limite"
+ },
+ {
+  "debut": 254.02,
+  "fin": 258.61,
+  "locuteur": "097",
+  "texte": "si on le fait dans le lycée il n y a pas forcément des gens de l extérieur qui peuvent venir"
+ },
+ {
+  "debut": 259.16,
+  "fin": 262.94,
+  "locuteur": "097",
+  "texte": "donc on n a pas besoin d énormément de posters on peut en imprimer euh"
+ },
+ {
+  "debut": 263.38,
+  "fin": 265.77,
+  "locuteur": "097",
+  "texte": "surtout pour mettre euh devant le lycée"
+ },
+ {
+  "debut": 266.08,
+  "fin": 266.79,
+  "locuteur": "123",
+  "texte": "mhm"
+ },
+ {
+  "debut": 266.73,
+  "fin": 266.98,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 269.38,
+  "fin": 271.23,
+  "locuteur": "123",
+  "texte": "ok hum"
+ },
+ {
+  "debut": 279.58,
+  "fin": 279.86,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 284.4,
+  "fin": 286.73,
+  "locuteur": "123",
+  "texte": "du coup du coup"
+ },
+ {
+  "debut": 287.58,
+  "fin": 291.98,
+  "locuteur": "123",
+  "texte": "hum après euh on avait parlé de quoi d'autre"
+ },
+ {
+  "debut": 294.21,
+  "fin": 295.25,
+  "locuteur": "124",
+  "texte": "et les jeux de rôles"
+ },
+ {
+  "debut": 295.53,
+  "fin": 296.27,
+  "locuteur": "123",
+  "texte": "oui c'est vrai"
+ },
+ {
+  "debut": 297.58,
+  "fin": 298.99,
+  "locuteur": "123",
+  "texte": "des jeux drôles"
+ },
+ {
+  "debut": 301.47,
+  "fin": 303.87,
+  "locuteur": "123",
+  "texte": "euh fresques tout ça"
+ },
+ {
+  "debut": 304.42,
+  "fin": 307.49,
+  "locuteur": "123",
+  "texte": "hum je pense que"
+ },
+ {
+  "debut": 308.56,
+  "fin": 310.47,
+  "locuteur": "123",
+  "texte": "faut juste que quelqu'un aille acheter euh"
+ },
+ {
+  "debut": 311.65,
+  "fin": 314.62,
+  "locuteur": "123",
+  "texte": "on peut envoyer des bénévoles aller acheter et euh"
+ },
+ {
+  "debut": 311.78,
+  "fin": 312.07,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 315.17,
+  "fin": 318.43,
+  "locuteur": "123",
+  "texte": "se faire un petit atelier pour créer tout le matériel un peu"
+ },
+ {
+  "debut": 318.79,
+  "fin": 319.09,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 318.99,
+  "fin": 319.77,
+  "locuteur": "123",
+  "texte": "qu'on utilisera nous"
+ },
+ {
+  "debut": 320.81,
+  "fin": 323.12,
+  "locuteur": "123",
+  "texte": "donc envoyer les bénévoles"
+ },
+ {
+  "debut": 326.86,
+  "fin": 330.82,
+  "locuteur": "123",
+  "texte": "non mais parce que sinon si c'est nous qui font tout pourquoi avoir des bénévoles"
+ },
+ {
+  "debut": 329.16,
+  "fin": 329.45,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 330.38,
+  "fin": 330.66,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 330.64,
+  "fin": 331.47,
+  "locuteur": "097",
+  "texte": "exactement"
+ },
+ {
+  "debut": 333.31,
+  "fin": 334.35,
+  "locuteur": "123",
+  "texte": "non puis en plus euh"
+ },
+ {
+  "debut": 335.98,
+  "fin": 337.91,
+  "locuteur": "123",
+  "texte": "au pire s ils ont question ils viennent demander"
+ },
+ {
+  "debut": 345.0,
+  "fin": 349.3,
+  "locuteur": "123",
+  "texte": "est-ce qu il y a quelqu'un qui connait une ferme aux alentours euh"
+ },
+ {
+  "debut": 351.14,
+  "fin": 352.66,
+  "locuteur": "097",
+  "texte": "euh alors du coup oui"
+ },
+ {
+  "debut": 352.9,
+  "fin": 353.36,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 353.59,
+  "fin": 355.46,
+  "locuteur": "097",
+  "texte": "il y a une ferme pas loin"
+ },
+ {
+  "debut": 356.75,
+  "fin": 357.49,
+  "locuteur": "097",
+  "texte": "euh"
+ },
+ {
+  "debut": 358.41,
+  "fin": 360.63,
+  "locuteur": "097",
+  "texte": "qui je pense peut nous fournir pour euh"
+ },
+ {
+  "debut": 362.03,
+  "fin": 362.75,
+  "locuteur": "097",
+  "texte": "l événement"
+ },
+ {
+  "debut": 363.07,
+  "fin": 363.63,
+  "locuteur": "123",
+  "texte": "ok"
+ },
+ {
+  "debut": 365.69,
+  "fin": 369.17,
+  "locuteur": "097",
+  "texte": "après comme elle est petite faudrait peut-être la prévenir un peu en avance pour euh"
+ },
+ {
+  "debut": 368.55,
+  "fin": 369.36,
+  "locuteur": "123",
+  "texte": "ouais mh"
+ },
+ {
+  "debut": 369.92,
+  "fin": 370.16,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 370.62,
+  "fin": 371.98,
+  "locuteur": "123",
+  "texte": "limite commander"
+ },
+ {
+  "debut": 372.42,
+  "fin": 372.81,
+  "locuteur": "097",
+  "texte": "ouais"
+ },
+ {
+  "debut": 375.08,
+  "fin": 376.35,
+  "locuteur": "123",
+  "texte": "en avance"
+ },
+ {
+  "debut": 375.97,
+  "fin": 377.08,
+  "locuteur": "124",
+  "texte": "c'est quoi comme genre de ferme"
+ },
+ {
+  "debut": 377.89,
+  "fin": 380.23,
+  "locuteur": "097",
+  "texte": "euh c'est une ferme euh"
+ },
+ {
+  "debut": 381.18,
+  "fin": 383.76,
+  "locuteur": "097",
+  "texte": "qui produit ses propres produits mais"
+ },
+ {
+  "debut": 383.86,
+  "fin": 387.27,
+  "locuteur": "097",
+  "texte": "le but d une ferme quoi mais je"
+ },
+ {
+  "debut": 388.98,
+  "fin": 389.81,
+  "locuteur": "097",
+  "texte": "c'est euh"
+ },
+ {
+  "debut": 390.78,
+  "fin": 395.46,
+  "locuteur": "097",
+  "texte": "j'en sais pas trop je c'est juste que je passe devant et qu il y a marqué ferme"
+ },
+ {
+  "debut": 396.03,
+  "fin": 396.28,
+  "locuteur": "124",
+  "texte": "mh"
+ },
+ {
+  "debut": 396.04,
+  "fin": 398.5,
+  "locuteur": "123",
+  "texte": "ok donc on est sûr qu il y a une ferme en tout cas"
+ },
+ {
+  "debut": 398.04,
+  "fin": 398.87,
+  "locuteur": "097",
+  "texte": "voilà"
+ },
+ {
+  "debut": 399.52,
+  "fin": 401.04,
+  "locuteur": "097",
+  "texte": "et qu'elle vend ses produits mais euh"
+ },
+ {
+  "debut": 400.81,
+  "fin": 401.08,
+  "locuteur": "123",
+  "texte": "ouais"
+ },
+ {
+  "debut": 401.84,
+  "fin": 402.23,
+  "locuteur": "123",
+  "texte": "ok"
+ }
+]

@@ -1,0 +1,87 @@
+{
+  "reunion": "reunion_02",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "dialogue du scénario",
+  "duree_s": 406.3,
+  "genere_le": "2026-12-17T23:45:59",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "réunion de planification pour une journée portes ouvertes",
+    "points_discutes": [
+      "proposition : faire venir un groupe de musique pour attirer du monde",
+      "proposition rejetée : faire un concert",
+      "proposition : faire une scène ouverte",
+      "proposition : faire des affiches",
+      "proposition : publier des informations sur Facebook",
+      "proposition : avoir des témoignages d'anciens élèves",
+      "proposition : avoir une buvette"
+    ],
+    "decisions": [
+      {
+        "description": "La journée aura lieu le samedi 19 décembre de neuf heures à seize heures",
+        "extrait_source": "[3]"
+      },
+      {
+        "description": "On fait une scène ouverte et pas de concert",
+        "extrait_source": "[71]"
+      },
+      {
+        "description": "Tsiry ramène trois devis pour la sono d'ici le 12 décembre",
+        "extrait_source": "[35]"
+      },
+      {
+        "description": "Rado fait les affiches pour lundi prochain",
+        "extrait_source": "[44]"
+      },
+      {
+        "description": "Lalaina publie sur Facebook dans deux semaines",
+        "extrait_source": "[48]"
+      },
+      {
+        "description": "Miora contacte les anciens élèves",
+        "extrait_source": "[54]"
+      },
+      {
+        "description": "Il faut demander l'autorisation à l'administration pour l'amphi rapidement",
+        "extrait_source": "[59]"
+      },
+      {
+        "description": "On en reparle la semaine prochaine, on n'a pas assez d'infos",
+        "extrait_source": "[69]"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Rado fait les affiches",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "[44]"
+      },
+      {
+        "description": "Lalaina publie sur Facebook",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "[48]"
+      },
+      {
+        "description": "Miora contacte les anciens élèves",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "[54]"
+      },
+      {
+        "description": "Il faut demander l'autorisation à l'administration pour l'amphi",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "[59]"
+      }
+    ]
+  }
+}

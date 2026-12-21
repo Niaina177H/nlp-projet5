@@ -33,7 +33,9 @@ Pipeline : audio → transcription (faster-whisper) → diarisation, c'est-à-di
 - `diarisation/alignement.py` et `diarisation/noms.py` sont du calcul pur, testé sans modèle ; `diarisation/moteur.py` appelle sherpa-onnx.
 - `schemas.py` définit les modèles partagés. Toute donnée qui circule entre étapes passe par eux.
 - `config.py` lit `.env` (préfixe `CR_`). Les chemins relatifs partent de la racine du projet.
-- `stockage/schema.sql` est la seule définition des tables, pour Python comme pour n8n.
+- `stockage/schema.sql` est la seule définition des tables, pour Python comme pour n8n. n8n n'écrit jamais directement dans la base : ses workflows appellent l'API locale (`automatisation/api.py`, 127.0.0.1:8765), qui valide avec `schemas.Tache`.
+- Interface : `app/streamlit_app.py` (navigation), `app/vues/` (une page par fichier), `app/interface/` (état de session, rendu HTML, CSS). Une réunion en cours est un `schemas.Reunion` enregistré dans `data/sorties/<id>/reunion.json` à chaque étape (`stockage.fichiers`). Les surligneurs ont un sens fixe, dans l'interface comme dans le PDF : jaune = décision, vert = tâche, rose = manque (responsable, échéance, passage). Polices IBM Plex locales dans `app/static/polices/`, jamais de police chargée en ligne.
+- Après une modification de l'interface, la lancer et regarder les écrans (`python scripts/captures.py`, captures dans `docs/rapport/captures/`) : les tests AppTest ne voient ni la mise en page ni le CSS.
 - Corpus fictif : `data/reunions/<id>/` avec des noms de fichiers fixes (voir [data/README.md](data/README.md)). Réunions réelles prises en ligne : `data/reelles/<id>/` (voir [data/reelles/README.md](data/reelles/README.md)), qui servent de jeu de test : ne jamais ajuster le lexique ni les seuils d'après elles.
 - Identifiants métier en français (`Tache`, `responsable`, `echeance`), comme les docstrings et les messages.
 
@@ -50,8 +52,14 @@ Le venv est `.venv` (Python 3.13). Sous Git Bash : `.venv/Scripts/python`, sous 
 - Découper un extrait : `python -m compte_rendu extraire <source> <audio.wav> --debut 12:30 --fin 18:30`
 - WER : `python -m compte_rendu wer <reference.txt> <hypothese.txt|.json>`
 - Repérage par le lexique : `python -m compte_rendu reperer <transcription.txt|.json>`
+- Traiter une réunion comme l'interface : `python -m compte_rendu traiter <audio> --titre T --date AAAA-MM-JJ [--locuteurs N] [--participants "A,B"] [--identifiant id] [--sans-llm]`
+- Évaluer l'extraction : `python -m compte_rendu evaluer [--corpus fictif|fictif-audio|reelles] [--generer]` (tableaux dans `docs/rapport/evaluation/`, sorties du LLM gardées dans `docs/notes/sorties-llm/evaluation/`)
 - Interface : `streamlit run app/streamlit_app.py`
-- n8n : `powershell -ExecutionPolicy Bypass -File scripts/start_n8n.ps1`
+- Captures de l'interface pour le rapport : `python scripts/captures.py --llm docs/notes/sorties-llm/reunion_01-qwen2.5-3b.json` (extra `captures` : Playwright avec le navigateur Edge installé)
+- Audio des réunions fictives par voix de synthèse (Piper, environnement à part sur D:) : `D:/nlp-arato/venv-voix/Scripts/python scripts/voix_synthese.py --voix D:/nlp-arato/voix-synthese [reunion_0X]` ; leurs captures pour le rapport : `cd scripts && python captures_application.py [--validees]` (brouillons du LLM, ou avec `--validees` les réunions relues)
+- Schémas du rapport (HTML dans `docs/rapport/schemas/`, polices locales) rendus en PNG : `python scripts/schemas.py`
+- n8n : `powershell -ExecutionPolicy Bypass -File scripts/start_n8n.ps1` (lance aussi l'API locale) ; import des workflows de `n8n/workflows/`, n8n arrêté : `scripts/importer_workflows.ps1`
+- API locale seule (n8n → SQLite) : `python -m compte_rendu api`
 
 ## Contraintes de la machine
 
@@ -60,7 +68,7 @@ Le venv est `.venv` (Python 3.13). Sous Git Bash : `.venv/Scripts/python`, sous 
 - Éviter que le PC fige (la RAM est la limite). Ces réglages ont été testés le 18/11/2026 : `qwen2.5:3b` a tourné 2 min 30 avec 2,4 Go de RAM, sans que l'utilisateur sente de ralentissement.
   - laisser un thread à Windows : `CR_WHISPER_CPU_THREADS=3`, `CR_OLLAMA_NUM_THREAD=3` ;
   - ne jamais garder Whisper et le LLM en RAM en même temps : appeler `transcription.liberer_modeles()` avant la diarisation et avant l'appel à Ollama ;
-  - passer à chaque requête Ollama `num_thread`, `num_ctx` et `keep_alive` depuis `Settings`. Côté serveur, `OLLAMA_MAX_LOADED_MODELS=1` et `OLLAMA_NUM_PARALLEL=1` sont définis dans les variables utilisateur.
+  - passer à chaque requête Ollama `num_thread`, `num_ctx`, `num_predict` et `keep_alive` depuis `Settings`. Côté serveur, `OLLAMA_MAX_LOADED_MODELS=1` et `OLLAMA_NUM_PARALLEL=1` sont définis dans les variables utilisateur.
 - colibri (moteur pour très gros modèles MoE) a été étudié et écarté pour l'instant : voir [docs/notes/colibri.md](docs/notes/colibri.md).
 - Sous Windows, la console peut être en cp1252 : définir `PYTHONUTF8=1` pour les commandes pip qui affichent de l'Unicode.
 
@@ -76,8 +84,10 @@ Le venv est `.venv` (Python 3.13). Sous Git Bash : `.venv/Scripts/python`, sous 
 
 ## Évaluation (rapport)
 
-- WER : `evaluation/wer.py` (minuscules, ponctuation retirée, accents conservés). Comparer plusieurs tailles de modèle Whisper (WER et temps de calcul) est un bon axe pour le rapport.
+- WER : `evaluation/wer.py` (minuscules, ponctuation retirée, apostrophes et traits d'union remplacés par une espace, accents conservés). Comparer plusieurs tailles de modèle Whisper (WER et temps de calcul) est un bon axe pour le rapport.
 - Extraction des tâches : précision et rappel contre `annotations.json`, en comptant à part les responsables et échéances inventés. Comparer avec et sans indices du lexique.
 - Le lexique reste général : ne jamais y ajouter une formulation recopiée d'une réunion du corpus, sinon l'évaluation mesure le lexique plutôt que le système.
+- Les règles de complétion (`extraction/completion.py`, `extraction/dates.py`) suivent la même règle : générales, mises au point sur le corpus fictif seulement.
+- Annotations des réunions réelles : faites avant d'exécuter le système, de préférence par un sous-agent qui n'a vu aucune sortie (ni `data/sorties/`, ni `docs/notes/sorties-llm/`).
 - Fidélité des synthèses : décisions et points rattachés ou non à la transcription.
 - Diarisation : comparer les responsables trouvés avec et sans locuteurs (cas limite de la réunion 04), et avec ou sans échantillons de voix.

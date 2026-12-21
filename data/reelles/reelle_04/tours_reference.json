@@ -1,0 +1,956 @@
+[
+ {
+  "debut": 0.73,
+  "fin": 1.51,
+  "locuteur": "122",
+  "texte": "il y a euh"
+ },
+ {
+  "debut": 1.24,
+  "fin": 3.73,
+  "locuteur": "100",
+  "texte": "parce que là on parle d une personne qui est extrêmement simple en plus"
+ },
+ {
+  "debut": 4.88,
+  "fin": 9.25,
+  "locuteur": "100",
+  "texte": "comment l action d une personne simple a changé euh une vision du monde"
+ },
+ {
+  "debut": 9.52,
+  "fin": 9.8,
+  "locuteur": "122",
+  "texte": "ouais"
+ },
+ {
+  "debut": 10.55,
+  "fin": 13.67,
+  "locuteur": "122",
+  "texte": "et vous voulez les mettre d'affilée deux sur les femmes après euh"
+ },
+ {
+  "debut": 13.42,
+  "fin": 14.24,
+  "locuteur": "110",
+  "texte": "ah on fait le"
+ },
+ {
+  "debut": 13.51,
+  "fin": 15.63,
+  "locuteur": "100",
+  "texte": "peut-être non peut-être alterné ou"
+ },
+ {
+  "debut": 16.12,
+  "fin": 17.62,
+  "locuteur": "122",
+  "texte": "je le placerais où"
+ },
+ {
+  "debut": 17.72,
+  "fin": 18.6,
+  "locuteur": "110",
+  "texte": "je sais pas"
+ },
+ {
+  "debut": 18.83,
+  "fin": 19.95,
+  "locuteur": "122",
+  "texte": "mh"
+ },
+ {
+  "debut": 22.5,
+  "fin": 25.88,
+  "locuteur": "122",
+  "texte": "de toute façon là le choix n est pas dans l ordre il me semble donc euh"
+ },
+ {
+  "debut": 24.22,
+  "fin": 26.21,
+  "locuteur": "110",
+  "texte": "oui bon ouais on verra"
+ },
+ {
+  "debut": 24.96,
+  "fin": 26.81,
+  "locuteur": "100",
+  "texte": "non ouais non non je faisais pas dans l ordre non"
+ },
+ {
+  "debut": 27.4,
+  "fin": 29.16,
+  "locuteur": "100",
+  "texte": "tu notes et après on va rediscuter le choix"
+ },
+ {
+  "debut": 30.26,
+  "fin": 33.07,
+  "locuteur": "122",
+  "texte": "après en deuxième euh vous l écrivez comment park"
+ },
+ {
+  "debut": 33.52,
+  "fin": 34.14,
+  "locuteur": "100",
+  "texte": "p a r k"
+ },
+ {
+  "debut": 34.33,
+  "fin": 35.37,
+  "locuteur": "110",
+  "texte": "ouais pareil"
+ },
+ {
+  "debut": 34.33,
+  "fin": 35.0,
+  "locuteur": "122",
+  "texte": "ouais k"
+ },
+ {
+  "debut": 37.07,
+  "fin": 39.02,
+  "locuteur": "110",
+  "texte": "et alors on finit par quelque chose de plus"
+ },
+ {
+  "debut": 38.59,
+  "fin": 43.56,
+  "locuteur": "122",
+  "texte": "il y en a deux encore donc euh un dernier historique et puis un suspense"
+ },
+ {
+  "debut": 40.83,
+  "fin": 41.13,
+  "locuteur": "110",
+  "texte": "oui"
+ },
+ {
+  "debut": 45.66,
+  "fin": 49.59,
+  "locuteur": "122",
+  "texte": "ou on enlève suspense et on reste sur le historique parce qu'on a beaucoup de films euh"
+ },
+ {
+  "debut": 48.63,
+  "fin": 49.86,
+  "locuteur": "110",
+  "texte": "beh si tu as s-"
+ },
+ {
+  "debut": 48.79,
+  "fin": 51.71,
+  "locuteur": "100",
+  "texte": "là on a beaucoup de suspens aussi avec l historique"
+ },
+ {
+  "debut": 50.77,
+  "fin": 51.52,
+  "locuteur": "122",
+  "texte": "oui voilà"
+ },
+ {
+  "debut": 51.88,
+  "fin": 58.34,
+  "locuteur": "110",
+  "texte": "ouais si t en as un en particulier on est preneur moi je sais sais plus j en vois des des films alors je retiens même pas leur nom"
+ },
+ {
+  "debut": 53.02,
+  "fin": 54.02,
+  "locuteur": "100",
+  "texte": "ouais voilà ouais"
+ },
+ {
+  "debut": 53.62,
+  "fin": 54.08,
+  "locuteur": "122",
+  "texte": "oh j-"
+ },
+ {
+  "debut": 54.99,
+  "fin": 55.27,
+  "locuteur": "100",
+  "texte": "oui"
+ },
+ {
+  "debut": 58.45,
+  "fin": 68.16,
+  "locuteur": "122",
+  "texte": "mais j avoue que en fait dans tous les films qu on a choisi il y a beaucoup de enfin un long chemin donc il y a du suspens donc autant rester plutôt peut-être que sur l historique"
+ },
+ {
+  "debut": 69.91,
+  "fin": 72.23,
+  "locuteur": "122",
+  "texte": "et enlever je sais pas si on peut choisir qu un seul euh"
+ },
+ {
+  "debut": 72.2,
+  "fin": 73.99,
+  "locuteur": "110",
+  "texte": "si on peut aussi choisir qu un seul thème"
+ },
+ {
+  "debut": 75.44,
+  "fin": 76.69,
+  "locuteur": "122",
+  "texte": "je sais pas ce que vous en pensez"
+ },
+ {
+  "debut": 77.07,
+  "fin": 77.91,
+  "locuteur": "100",
+  "texte": "oui"
+ },
+ {
+  "debut": 78.47,
+  "fin": 79.55,
+  "locuteur": "100",
+  "texte": "on fait ce qu on veut on décide"
+ },
+ {
+  "debut": 79.77,
+  "fin": 83.12,
+  "locuteur": "122",
+  "texte": "oui on est des patrons"
+ },
+ {
+  "debut": 80.04,
+  "fin": 89.57,
+  "locuteur": "110",
+  "texte": "bon alors choisissons euh encore deux films plus ou moins liés à l histoire ou plus ou moins avec du suspense"
+ },
+ {
+  "debut": 81.9,
+  "fin": 82.83,
+  "locuteur": "100",
+  "texte": "voilà beh oui"
+ },
+ {
+  "debut": 84.27,
+  "fin": 84.6,
+  "locuteur": "122",
+  "texte": "oui"
+ },
+ {
+  "debut": 85.17,
+  "fin": 85.41,
+  "locuteur": "100",
+  "texte": "hein"
+ },
+ {
+  "debut": 90.61,
+  "fin": 93.27,
+  "locuteur": "110",
+  "texte": "et de l humour"
+ },
+ {
+  "debut": 91.71,
+  "fin": 93.0,
+  "locuteur": "122",
+  "texte": "oui de l humour"
+ },
+ {
+  "debut": 93.69,
+  "fin": 95.11,
+  "locuteur": "100",
+  "texte": "on est bien servi avec charlie chaplin"
+ },
+ {
+  "debut": 94.67,
+  "fin": 95.5,
+  "locuteur": "122",
+  "texte": "oui c'est vrai"
+ },
+ {
+  "debut": 95.38,
+  "fin": 98.41,
+  "locuteur": "110",
+  "texte": "oui oui là ça va ouais ça ça rendra les choses"
+ },
+ {
+  "debut": 97.2,
+  "fin": 97.83,
+  "locuteur": "122",
+  "texte": "mh"
+ },
+ {
+  "debut": 99.22,
+  "fin": 100.68,
+  "locuteur": "110",
+  "texte": "un peu plus légères euh"
+ },
+ {
+  "debut": 102.34,
+  "fin": 103.55,
+  "locuteur": "110",
+  "texte": "c'est a- c'est appréciable"
+ },
+ {
+  "debut": 105.98,
+  "fin": 110.74,
+  "locuteur": "100",
+  "texte": "après bon l histoire sur le suspense c'est qu on connaît la fin donc l histoire on connaît toujours la fin"
+ },
+ {
+  "debut": 109.98,
+  "fin": 113.34,
+  "locuteur": "122",
+  "texte": "oui oui peut-être qu il faudrait un sujet plus actuel"
+ },
+ {
+  "debut": 111.86,
+  "fin": 112.09,
+  "locuteur": "110",
+  "texte": "ah"
+ },
+ {
+  "debut": 112.33,
+  "fin": 115.87,
+  "locuteur": "100",
+  "texte": "ah ben voilà non une histoire dont on connaît la fin"
+ },
+ {
+  "debut": 116.49,
+  "fin": 120.01,
+  "locuteur": "100",
+  "texte": "qui est aussi une grande romance et qui a été un grand succès"
+ },
+ {
+  "debut": 120.95,
+  "fin": 121.86,
+  "locuteur": "100",
+  "texte": "un bateau qui coule"
+ },
+ {
+  "debut": 122.66,
+  "fin": 128.29,
+  "locuteur": "100",
+  "texte": "titanic ah tiens voilà non pas enfin plus léger c'est pas vrai mais bon"
+ },
+ {
+  "debut": 122.75,
+  "fin": 123.6,
+  "locuteur": "110",
+  "texte": "ah titanic"
+ },
+ {
+  "debut": 123.36,
+  "fin": 124.27,
+  "locuteur": "122",
+  "texte": "ah oui"
+ },
+ {
+  "debut": 128.81,
+  "fin": 131.65,
+  "locuteur": "100",
+  "texte": "on a un événement historique et une romance au passage et"
+ },
+ {
+  "debut": 132.05,
+  "fin": 133.98,
+  "locuteur": "122",
+  "texte": "c'est vrai ça touche à"
+ },
+ {
+  "debut": 134.66,
+  "fin": 136.68,
+  "locuteur": "110",
+  "texte": "oui c'est très bien c'est très bien"
+ },
+ {
+  "debut": 135.07,
+  "fin": 135.75,
+  "locuteur": "122",
+  "texte": "ah ouais"
+ },
+ {
+  "debut": 135.5,
+  "fin": 136.34,
+  "locuteur": "100",
+  "texte": "ça arrache des larmes"
+ },
+ {
+  "debut": 137.21,
+  "fin": 137.9,
+  "locuteur": "122",
+  "texte": "c'est vrai"
+ },
+ {
+  "debut": 137.4,
+  "fin": 146.6,
+  "locuteur": "110",
+  "texte": "par contre il est lent celui-là hein"
+ },
+ {
+  "debut": 139.15,
+  "fin": 148.46,
+  "locuteur": "100",
+  "texte": "ah ouais donc on a fini donc on a fini voilà on a fini c'est bon on n a pas besoin on s arrête là voilà"
+ },
+ {
+  "debut": 141.15,
+  "fin": 148.91,
+  "locuteur": "122",
+  "texte": "oui en fait le 10ème tout le monde sera endormi donc on n en met pas"
+ },
+ {
+  "debut": 148.63,
+  "fin": 149.83,
+  "locuteur": "110",
+  "texte": "ah mais là"
+ },
+ {
+  "debut": 150.53,
+  "fin": 155.93,
+  "locuteur": "122",
+  "texte": "oui c'est très sympa en plus comme film et je pense qu il peut toucher vraiment tout public assez facilement"
+ },
+ {
+  "debut": 158.12,
+  "fin": 166.77,
+  "locuteur": "100",
+  "texte": "ça rentre aussi dans la catégorie historique puisqu on voit euh comment l entêtement et la bêtise d un d'un capitaine va mener à la mort de plusieurs centaines de personnes"
+ },
+ {
+  "debut": 158.22,
+  "fin": 158.88,
+  "locuteur": "110",
+  "texte": "oui"
+ },
+ {
+  "debut": 160.96,
+  "fin": 161.97,
+  "locuteur": "110",
+  "texte": "il est oui"
+ },
+ {
+  "debut": 164.89,
+  "fin": 165.29,
+  "locuteur": "122",
+  "texte": "mh"
+ },
+ {
+  "debut": 167.13,
+  "fin": 167.37,
+  "locuteur": "122",
+  "texte": "oui"
+ },
+ {
+  "debut": 167.87,
+  "fin": 174.01,
+  "locuteur": "110",
+  "texte": "oui et puis ce film il attire toujours hein hein il attire toujours alors peut-être pas ceux qui ont déjà vu mais en en tout cas"
+ },
+ {
+  "debut": 176.35,
+  "fin": 176.48,
+  "locuteur": "110",
+  "texte": "mh"
+ },
+ {
+  "debut": 178.63,
+  "fin": 180.94,
+  "locuteur": "100",
+  "texte": "donc on a organisé nos nos huit films"
+ },
+ {
+  "debut": 180.89,
+  "fin": 182.76,
+  "locuteur": "122",
+  "texte": "euh là on a neuf"
+ },
+ {
+  "debut": 181.25,
+  "fin": 181.71,
+  "locuteur": "110",
+  "texte": "neuf"
+ },
+ {
+  "debut": 182.39,
+  "fin": 182.86,
+  "locuteur": "110",
+  "texte": "neuf"
+ },
+ {
+  "debut": 182.58,
+  "fin": 183.82,
+  "locuteur": "100",
+  "texte": "neuf oh ben c'est bon alors"
+ },
+ {
+  "debut": 184.11,
+  "fin": 185.98,
+  "locuteur": "110",
+  "texte": "c'est bon on s'arrête là"
+ },
+ {
+  "debut": 184.6,
+  "fin": 185.24,
+  "locuteur": "100",
+  "texte": "c'est bon neuf"
+ },
+ {
+  "debut": 185.01,
+  "fin": 186.57,
+  "locuteur": "122",
+  "texte": "on on part sur ceux-là"
+ },
+ {
+  "debut": 186.77,
+  "fin": 187.13,
+  "locuteur": "110",
+  "texte": "ouais"
+ },
+ {
+  "debut": 186.79,
+  "fin": 187.1,
+  "locuteur": "100",
+  "texte": "oui"
+ },
+ {
+  "debut": 187.75,
+  "fin": 188.9,
+  "locuteur": "110",
+  "texte": "il y avait d'autres questions à remplir"
+ },
+ {
+  "debut": 189.04,
+  "fin": 195.1,
+  "locuteur": "122",
+  "texte": "euh non j ai juste expliqué ce choix par rapport au cinéma et j ai marqué que ça devait être une expérience en soi"
+ },
+ {
+  "debut": 195.76,
+  "fin": 197.89,
+  "locuteur": "122",
+  "texte": "due à la beauté du bâtiment et"
+ },
+ {
+  "debut": 195.82,
+  "fin": 196.27,
+  "locuteur": "110",
+  "texte": "oui"
+ },
+ {
+  "debut": 197.42,
+  "fin": 197.86,
+  "locuteur": "110",
+  "texte": "mh mh"
+ },
+ {
+  "debut": 198.6,
+  "fin": 201.36,
+  "locuteur": "122",
+  "texte": "et euh après en fait j arrive pas à voir le"
+ },
+ {
+  "debut": 201.93,
+  "fin": 203.01,
+  "locuteur": "122",
+  "texte": "cadre en entier donc euh"
+ },
+ {
+  "debut": 203.18,
+  "fin": 203.41,
+  "locuteur": "110",
+  "texte": "ah"
+ },
+ {
+  "debut": 204.46,
+  "fin": 208.24,
+  "locuteur": "122",
+  "texte": "vous voyez quelque chose d'autre à rajouter sur l explication du choix du cinéma"
+ },
+ {
+  "debut": 210.59,
+  "fin": 214.49,
+  "locuteur": "100",
+  "texte": "une petite euh enfin pas communauté mais une euh"
+ },
+ {
+  "debut": 214.11,
+  "fin": 214.83,
+  "locuteur": "110",
+  "texte": "intimiste"
+ },
+ {
+  "debut": 215.34,
+  "fin": 220.32,
+  "locuteur": "100",
+  "texte": "voilà euh pour que ça soit voilà un petit cinéma pour que ça soit plus intimiste plus convivial"
+ },
+ {
+  "debut": 216.87,
+  "fin": 217.24,
+  "locuteur": "110",
+  "texte": "un"
+ },
+ {
+  "debut": 220.43,
+  "fin": 221.97,
+  "locuteur": "110",
+  "texte": "convivial mh mh"
+ },
+ {
+  "debut": 221.05,
+  "fin": 221.51,
+  "locuteur": "100",
+  "texte": "voilà"
+ },
+ {
+  "debut": 223.0,
+  "fin": 225.13,
+  "locuteur": "100",
+  "texte": "bon les machines euh"
+ },
+ {
+  "debut": 225.9,
+  "fin": 229.91,
+  "locuteur": "100",
+  "texte": "les machines les usines à gaz c'est bien mais bon des fois c'est bien d avoir des petits trucs conviviaux"
+ },
+ {
+  "debut": 230.62,
+  "fin": 231.07,
+  "locuteur": "110",
+  "texte": "oui oui"
+ },
+ {
+  "debut": 232.13,
+  "fin": 240.81,
+  "locuteur": "100",
+  "texte": "un peu plus facile à organiser moins de d intendance puis euh l environnement du cinéma est aussi intéressant je veux dire tu"
+ },
+ {
+  "debut": 242.38,
+  "fin": 255.89,
+  "locuteur": "100",
+  "texte": "si c'est un cinéma art déco ou art nouveau tu aux pauses parce qu on aura des pauses il faut y penser on peut toujours avoir des intervenants qui nous fassent un cours euh d architecture sur euh sur le bâtiment"
+ },
+ {
+  "debut": 255.11,
+  "fin": 264.11,
+  "locuteur": "110",
+  "texte": "oui l historique du bâtiment on lie euh le réel au au film"
+ },
+ {
+  "debut": 256.33,
+  "fin": 256.63,
+  "locuteur": "122",
+  "texte": "mh"
+ },
+ {
+  "debut": 257.23,
+  "fin": 259.9,
+  "locuteur": "100",
+  "texte": "d historique oui beh oui d historique du bâtiment oui"
+ },
+ {
+  "debut": 262.4,
+  "fin": 262.79,
+  "locuteur": "100",
+  "texte": "beh oui"
+ },
+ {
+  "debut": 265.12,
+  "fin": 265.45,
+  "locuteur": "110",
+  "texte": "mh"
+ },
+ {
+  "debut": 265.62,
+  "fin": 269.23,
+  "locuteur": "122",
+  "texte": "donc on pourrait avoir des petits én- événements entre chaque film"
+ },
+ {
+  "debut": 269.08,
+  "fin": 269.74,
+  "locuteur": "110",
+  "texte": "intermède"
+ },
+ {
+  "debut": 269.87,
+  "fin": 270.39,
+  "locuteur": "100",
+  "texte": "oui voilà"
+ },
+ {
+  "debut": 270.09,
+  "fin": 270.53,
+  "locuteur": "122",
+  "texte": "voilà"
+ },
+ {
+  "debut": 273.03,
+  "fin": 278.44,
+  "locuteur": "110",
+  "texte": "oui c'est important de faire des pauses hein alors que ce soit une pause pipi boisson euh voilà hein"
+ },
+ {
+  "debut": 278.23,
+  "fin": 280.36,
+  "locuteur": "122",
+  "texte": "oui parce que durant un film euh"
+ },
+ {
+  "debut": 280.89,
+  "fin": 286.71,
+  "locuteur": "122",
+  "texte": "de deux heures on peut tenir mais après trois films euh c'est compliqué"
+ },
+ {
+  "debut": 284.54,
+  "fin": 290.85,
+  "locuteur": "100",
+  "texte": "non c'est pas la peine non voilà une petite pause d un quart d heure de vingt minutes une petite pause café de vingt minutes"
+ },
+ {
+  "debut": 293.82,
+  "fin": 298.83,
+  "locuteur": "122",
+  "texte": "donc en plus ça serait plus simple d organiser des des petits stands euh"
+ },
+ {
+  "debut": 300.65,
+  "fin": 303.85,
+  "locuteur": "122",
+  "texte": "dans un cinéma comme tel que dans un grand cinéma"
+ },
+ {
+  "debut": 302.36,
+  "fin": 317.7,
+  "locuteur": "110",
+  "texte": "pourquoi pas oui ou comme tu disais euh un intervenant qui va euh prendre la parole et expliquer euh où sommes nous voilà où sommes nous mais je me souviens avoir visité euh les coulisses d un théâtre ben aux jeux de paume ben c'est super intéressant quoi"
+ },
+ {
+  "debut": 305.05,
+  "fin": 305.49,
+  "locuteur": "122",
+  "texte": "ouais"
+ },
+ {
+  "debut": 309.44,
+  "fin": 311.21,
+  "locuteur": "100",
+  "texte": "oui ben oui tout tout simplement"
+ },
+ {
+  "debut": 318.35,
+  "fin": 318.51,
+  "locuteur": "110",
+  "texte": "mh"
+ },
+ {
+  "debut": 324.34,
+  "fin": 324.8,
+  "locuteur": "122",
+  "texte": "hop"
+ },
+ {
+  "debut": 327.18,
+  "fin": 331.08,
+  "locuteur": "100",
+  "texte": "ah beaucoup de bâtiments ont une histoire qu on oublie donc il est toujours intéressant de d'en parler"
+ },
+ {
+  "debut": 331.32,
+  "fin": 335.94,
+  "locuteur": "110",
+  "texte": "voilà c'est bien de savoir ben voilà c'est bien de savoir où on se trouve"
+ },
+ {
+  "debut": 332.23,
+  "fin": 333.87,
+  "locuteur": "100",
+  "texte": "sur- surtout quand ce n est pas un hangar"
+ },
+ {
+  "debut": 334.67,
+  "fin": 335.05,
+  "locuteur": "122",
+  "texte": "oui"
+ },
+ {
+  "debut": 337.25,
+  "fin": 337.42,
+  "locuteur": "110",
+  "texte": "mh"
+ },
+ {
+  "debut": 339.04,
+  "fin": 339.35,
+  "locuteur": "122",
+  "texte": "houla"
+ },
+ {
+  "debut": 339.6,
+  "fin": 340.89,
+  "locuteur": "110",
+  "texte": "il nous reste une minute trente"
+ },
+ {
+  "debut": 342.7,
+  "fin": 343.92,
+  "locuteur": "122",
+  "texte": "vous voulez ajouter quelque chose"
+ },
+ {
+  "debut": 345.5,
+  "fin": 349.45,
+  "locuteur": "110",
+  "texte": "je trouve que ça se précise hein ça se peaufine bien"
+ },
+ {
+  "debut": 351.73,
+  "fin": 354.39,
+  "locuteur": "110",
+  "texte": "oui l ordre des films n est pas forcément fait mais"
+ },
+ {
+  "debut": 354.56,
+  "fin": 354.89,
+  "locuteur": "122",
+  "texte": "oui"
+ },
+ {
+  "debut": 356.69,
+  "fin": 361.57,
+  "locuteur": "122",
+  "texte": "à part qu on finirait sur titanic euh histoire d endormir à la fin"
+ },
+ {
+  "debut": 359.25,
+  "fin": 359.58,
+  "locuteur": "110",
+  "texte": "oui"
+ },
+ {
+  "debut": 364.05,
+  "fin": 364.33,
+  "locuteur": "122",
+  "texte": "hop"
+ },
+ {
+  "debut": 367.45,
+  "fin": 369.15,
+  "locuteur": "122",
+  "texte": "c'est pas facile d écrire sur leur tablette hein"
+ },
+ {
+  "debut": 368.23,
+  "fin": 370.51,
+  "locuteur": "110",
+  "texte": "du coup c'est tout c'est tout public hein"
+ },
+ {
+  "debut": 370.91,
+  "fin": 371.58,
+  "locuteur": "122",
+  "texte": "oui ça t-"
+ },
+ {
+  "debut": 371.01,
+  "fin": 373.73,
+  "locuteur": "100",
+  "texte": "du coup c'est tout public oui c'est tout public oui"
+ },
+ {
+  "debut": 371.02,
+  "fin": 372.99,
+  "locuteur": "110",
+  "texte": "ces films là ces films là"
+ },
+ {
+  "debut": 374.06,
+  "fin": 377.09,
+  "locuteur": "110",
+  "texte": "oui y pas de de limite pour les enfants hein"
+ },
+ {
+  "debut": 377.62,
+  "fin": 380.33,
+  "locuteur": "110",
+  "texte": "si ils ont envie d apprendre sur pasteur et ben ils viennent hein"
+ },
+ {
+  "debut": 382.3,
+  "fin": 385.33,
+  "locuteur": "110",
+  "texte": "après c'est sur c'est sur la durée qu il faut tenir hein mais comme tout le monde"
+ },
+ {
+  "debut": 385.6,
+  "fin": 385.85,
+  "locuteur": "122",
+  "texte": "oui"
+ },
+ {
+  "debut": 388.81,
+  "fin": 397.18,
+  "locuteur": "122",
+  "texte": "donc ça p- on partirait sur un genre historique dans un cinéma d art déco et avec les films amadeus pasteur charlemagne départ en syrie"
+ },
+ {
+  "debut": 392.7,
+  "fin": 393.05,
+  "locuteur": "110",
+  "texte": "oui"
+ },
+ {
+  "debut": 398.66,
+  "fin": 403.36,
+  "locuteur": "122",
+  "texte": "euh le dictateur de charlie chaplin les temps moderne frida rosa park et titanic"
+ },
+ {
+  "debut": 403.66,
+  "fin": 404.49,
+  "locuteur": "110",
+  "texte": "mets frida kahlo"
+ },
+ {
+  "debut": 404.82,
+  "fin": 405.07,
+  "locuteur": "122",
+  "texte": "oui"
+ },
+ {
+  "debut": 406.72,
+  "fin": 407.01,
+  "locuteur": "122",
+  "texte": "oui"
+ },
+ {
+  "debut": 409.8,
+  "fin": 410.89,
+  "locuteur": "122",
+  "texte": "jesuis nulle en orthographe"
+ },
+ {
+  "debut": 410.94,
+  "fin": 411.61,
+  "locuteur": "110",
+  "texte": "k h"
+ },
+ {
+  "debut": 415.81,
+  "fin": 416.36,
+  "locuteur": "122",
+  "texte": "hop"
+ },
+ {
+  "debut": 417.03,
+  "fin": 418.04,
+  "locuteur": "122",
+  "texte": "et donc je"
+ },
+ {
+  "debut": 418.77,
+  "fin": 419.67,
+  "locuteur": "122",
+  "texte": "coche euh"
+ }
+]

@@ -1,0 +1,206 @@
+[
+ {
+  "debut": 0.6,
+  "fin": 3.55,
+  "locuteur": "Faly",
+  "texte": "Bon, Nomena, on fait vite le point sur le stagiaire ?"
+ },
+ {
+  "debut": 4.15,
+  "fin": 19.22,
+  "locuteur": "Nomena",
+  "texte": "Oui. Alors, on a reçu douze candidatures en tout. J'ai déjà publié l'offre sur le site de l'université il y a deux semaines, et on en a eu aussi par LinkedIn. Ils viennent surtout de l'université d'Antananarivo, et deux de l'ISCAM."
+ },
+ {
+  "debut": 19.82,
+  "fin": 22.85,
+  "locuteur": "Faly",
+  "texte": "Douze, c'est bien. Tu en as retenu combien ?"
+ },
+ {
+  "debut": 23.45,
+  "fin": 31.45,
+  "locuteur": "Nomena",
+  "texte": "Trois, je pense. Tahina, Elie et Mendrika. Les trois ont déjà fait un stage en comptabilité, et ils parlent bien anglais."
+ },
+ {
+  "debut": 32.05,
+  "fin": 36.07,
+  "locuteur": "Faly",
+  "texte": "Tahina, c'est celle qui a fait son stage dans un cabinet à Toamasina ?"
+ },
+ {
+  "debut": 36.67,
+  "fin": 46.63,
+  "locuteur": "Nomena",
+  "texte": "Oui, c'est elle. Mendrika parle aussi espagnol, ça peut servir avec les clients étrangers. Et Elie a surtout travaillé sur Excel et sur Ciel Compta."
+ },
+ {
+  "debut": 47.23,
+  "fin": 53.59,
+  "locuteur": "Faly",
+  "texte": "Trois profils différents, c'est bien. Je les ai lus aussi. Oui, on retient ces trois-là pour les entretiens."
+ },
+ {
+  "debut": 54.19,
+  "fin": 60.82,
+  "locuteur": "Nomena",
+  "texte": "Je me disais… est-ce qu'on pourrait leur faire passer un test écrit avant l'entretien ? Un petit exercice de comptabilité."
+ },
+ {
+  "debut": 61.42,
+  "fin": 67.39,
+  "locuteur": "Faly",
+  "texte": "Non, pas de test écrit. Ça rallonge tout, et on veut quelqu'un en janvier. L'entretien suffira."
+ },
+ {
+  "debut": 67.99,
+  "fin": 71.47,
+  "locuteur": "Nomena",
+  "texte": "D'accord. Et les entretiens, en visio ou ici ?"
+ },
+ {
+  "debut": 72.07,
+  "fin": 78.03,
+  "locuteur": "Faly",
+  "texte": "On les fait en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi."
+ },
+ {
+  "debut": 78.63,
+  "fin": 81.02,
+  "locuteur": "Nomena",
+  "texte": "Ça marche. Ils dureront combien de temps ?"
+ },
+ {
+  "debut": 81.62,
+  "fin": 86.72,
+  "locuteur": "Faly",
+  "texte": "Quarante-cinq minutes chacun. Une demi-heure d'échanges, et un quart d'heure pour leurs questions."
+ },
+ {
+  "debut": 87.32,
+  "fin": 88.4,
+  "locuteur": "Nomena",
+  "texte": "Et on les fait à deux ?"
+ },
+ {
+  "debut": 89.0,
+  "fin": 95.31,
+  "locuteur": "Faly",
+  "texte": "Oui, toi et moi. Le directeur passera peut-être dire bonjour à la fin, mais il ne sera pas dans le jury."
+ },
+ {
+  "debut": 95.91,
+  "fin": 99.23,
+  "locuteur": "Nomena",
+  "texte": "Attends, je note… quarante-cinq minutes, à deux. Voilà."
+ },
+ {
+  "debut": 99.83,
+  "fin": 103.89,
+  "locuteur": "Faly",
+  "texte": "Nomena, tu peux appeler les trois candidats demain pour fixer les heures ?"
+ },
+ {
+  "debut": 104.49,
+  "fin": 110.28,
+  "locuteur": "Nomena",
+  "texte": "Oui, je les appelle demain matin. Et les questions d'entretien, Faly, c'est toi qui les prépares ?"
+ },
+ {
+  "debut": 110.88,
+  "fin": 113.27,
+  "locuteur": "Faly",
+  "texte": "Oui, je les prépare pour lundi prochain."
+ },
+ {
+  "debut": 113.87,
+  "fin": 117.52,
+  "locuteur": "Nomena",
+  "texte": "Pour l'indemnité, on reste sur trois cent mille ariary par mois ?"
+ },
+ {
+  "debut": 118.12,
+  "fin": 122.97,
+  "locuteur": "Faly",
+  "texte": "Oui, trois cent mille par mois, pendant six mois. C'est validé avec la direction."
+ },
+ {
+  "debut": 123.57,
+  "fin": 125.31,
+  "locuteur": "Nomena",
+  "texte": "Et les horaires, comme nous ?"
+ },
+ {
+  "debut": 125.91,
+  "fin": 129.35,
+  "locuteur": "Faly",
+  "texte": "Oui, du lundi au vendredi, de huit heures à seize heures."
+ },
+ {
+  "debut": 129.95,
+  "fin": 133.99,
+  "locuteur": "Nomena",
+  "texte": "Il lui faudra aussi un tuteur. Faly, tu seras son tuteur ?"
+ },
+ {
+  "debut": 134.59,
+  "fin": 139.14,
+  "locuteur": "Faly",
+  "texte": "Oui, c'est moi qui serai son tuteur. Je connais bien la partie comptable."
+ },
+ {
+  "debut": 139.74,
+  "fin": 141.36,
+  "locuteur": "Nomena",
+  "texte": "Et le stage commencerait quand ?"
+ },
+ {
+  "debut": 141.96,
+  "fin": 143.22,
+  "locuteur": "Faly",
+  "texte": "Le 15 janvier."
+ },
+ {
+  "debut": 143.82,
+  "fin": 151.06,
+  "locuteur": "Nomena",
+  "texte": "Ah, l'année dernière, le stagiaire n'a eu accès au logiciel de comptabilité qu'à la deuxième semaine. Il a perdu du temps."
+ },
+ {
+  "debut": 151.66,
+  "fin": 162.41,
+  "locuteur": "Faly",
+  "texte": "Oui, je me souviens. Cette fois, tout doit être prêt le premier jour. Nomena, tu peux réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier ?"
+ },
+ {
+  "debut": 163.01,
+  "fin": 168.29,
+  "locuteur": "Nomena",
+  "texte": "Oui, je m'en occupe. Il faudra aussi préparer la convention de stage avec l'université."
+ },
+ {
+  "debut": 168.89,
+  "fin": 172.0,
+  "locuteur": "Faly",
+  "texte": "Oui, mais on verra ça quand on aura choisi le candidat."
+ },
+ {
+  "debut": 172.6,
+  "fin": 174.86,
+  "locuteur": "Nomena",
+  "texte": "D'accord. C'est tout pour moi."
+ },
+ {
+  "debut": 175.46,
+  "fin": 180.82,
+  "locuteur": "Faly",
+  "texte": "Parfait, merci Nomena. On refait un point après les entretiens, vendredi 11 ?"
+ },
+ {
+  "debut": 181.42,
+  "fin": 184.26,
+  "locuteur": "Nomena",
+  "texte": "Oui, vendredi 11, en fin de matinée."
+ }
+]

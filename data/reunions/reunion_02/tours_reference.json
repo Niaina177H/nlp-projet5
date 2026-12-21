@@ -1,0 +1,224 @@
+[
+ {
+  "debut": 0.6,
+  "fin": 15.2,
+  "locuteur": "Miora",
+  "texte": "Bonjour à tous, merci d'être venus. On a quatre points pour la journée portes ouvertes : le budget, le programme, la communication et la logistique. D'abord, j'ai vu l'administration hier : la journée aura lieu le samedi 19 décembre, de neuf heures à seize heures."
+ },
+ {
+  "debut": 15.8,
+  "fin": 17.64,
+  "locuteur": "Tsiry",
+  "texte": "Super. C'est sûr, alors ?"
+ },
+ {
+  "debut": 18.24,
+  "fin": 22.27,
+  "locuteur": "Miora",
+  "texte": "Oui, c'est confirmé pour le 19. Tsiry, le budget ?"
+ },
+ {
+  "debut": 22.86,
+  "fin": 33.29,
+  "locuteur": "Tsiry",
+  "texte": "Alors, on a un million deux cent mille ariary au total. Il y a la subvention de l'école et, euh, ce qui reste de la vente des tee-shirts. On attend à peu près cent cinquante visiteurs."
+ },
+ {
+  "debut": 33.89,
+  "fin": 38.87,
+  "locuteur": "Lalaina",
+  "texte": "Est-ce qu'on pourrait faire venir un groupe de musique ? Un vrai concert, ça attirerait du monde."
+ },
+ {
+  "debut": 39.47,
+  "fin": 45.54,
+  "locuteur": "Tsiry",
+  "texte": "J'ai demandé. Un groupe, c'est neuf cent mille ariary. À lui seul, ça prendrait les trois quarts du budget."
+ },
+ {
+  "debut": 46.14,
+  "fin": 48.9,
+  "locuteur": "Miora",
+  "texte": "Oui, c'est trop cher. On ne fait pas de concert."
+ },
+ {
+  "debut": 49.5,
+  "fin": 59.57,
+  "locuteur": "Rado",
+  "texte": "On pourrait faire une scène ouverte, à la place. Les étudiants qui jouent d'un instrument passent chacun leur tour. Ça ne coûte rien."
+ },
+ {
+  "debut": 60.17,
+  "fin": 62.31,
+  "locuteur": "Miora",
+  "texte": "Ça me plaît. Tout le monde est d'accord ?"
+ },
+ {
+  "debut": 62.91,
+  "fin": 63.53,
+  "locuteur": "Lalaina",
+  "texte": "Oui."
+ },
+ {
+  "debut": 64.13,
+  "fin": 65.04,
+  "locuteur": "Tsiry",
+  "texte": "Oui, oui."
+ },
+ {
+  "debut": 65.64,
+  "fin": 68.09,
+  "locuteur": "Miora",
+  "texte": "Alors on part sur la scène ouverte."
+ },
+ {
+  "debut": 68.69,
+  "fin": 71.99,
+  "locuteur": "Lalaina",
+  "texte": "Et le reste du programme, on garde ce qu'on avait dit ?"
+ },
+ {
+  "debut": 72.59,
+  "fin": 83.46,
+  "locuteur": "Miora",
+  "texte": "Oui. Le matin, des visites guidées des salles toutes les heures. L'après-midi, la scène ouverte. Et toute la journée, les stands des quatre filières : informatique, gestion, droit et tourisme."
+ },
+ {
+  "debut": 84.06,
+  "fin": 89.57,
+  "locuteur": "Tsiry",
+  "texte": "Sans le concert, il nous reste à peu près un million pour la sono, la déco et les flyers. Ça passe."
+ },
+ {
+  "debut": 90.17,
+  "fin": 95.18,
+  "locuteur": "Tsiry",
+  "texte": "Par contre, pour la scène ouverte, il faut une sono. Je peux demander des devis."
+ },
+ {
+  "debut": 95.78,
+  "fin": 100.72,
+  "locuteur": "Miora",
+  "texte": "Oui, Tsiry, tu nous ramènes trois devis pour la sono d'ici le 12 décembre ?"
+ },
+ {
+  "debut": 101.32,
+  "fin": 103.83,
+  "locuteur": "Tsiry",
+  "texte": "D'accord, trois devis d'ici le 12."
+ },
+ {
+  "debut": 104.43,
+  "fin": 108.23,
+  "locuteur": "Miora",
+  "texte": "Passons à la communication. Lalaina, tu devais faire les affiches."
+ },
+ {
+  "debut": 108.83,
+  "fin": 114.83,
+  "locuteur": "Lalaina",
+  "texte": "Oui, euh… justement. Je n'aurai pas le temps, j'ai mes examens toute la semaine prochaine. Je suis désolée."
+ },
+ {
+  "debut": 115.43,
+  "fin": 118.4,
+  "locuteur": "Miora",
+  "texte": "Pas de souci. Rado, tu peux reprendre les affiches ?"
+ },
+ {
+  "debut": 119.0,
+  "fin": 122.49,
+  "locuteur": "Rado",
+  "texte": "Oui, je reprends. Je les fais pour lundi prochain."
+ },
+ {
+  "debut": 123.09,
+  "fin": 132.17,
+  "locuteur": "Lalaina",
+  "texte": "Par contre, la publication sur la page Facebook du BDE, ça, je peux la faire. Je la publie dans deux semaines, comme ça c'est frais dans la tête des gens."
+ },
+ {
+  "debut": 132.77,
+  "fin": 138.49,
+  "locuteur": "Miora",
+  "texte": "Parfait. Et les anciens élèves ? Ce serait bien qu'il y en ait deux ou trois qui viennent témoigner."
+ },
+ {
+  "debut": 139.09,
+  "fin": 142.37,
+  "locuteur": "Tsiry",
+  "texte": "Miora, tu contactes les anciens ? Tu les connais mieux que nous."
+ },
+ {
+  "debut": 142.97,
+  "fin": 146.62,
+  "locuteur": "Miora",
+  "texte": "Oui, je m'en occupe. La logistique, maintenant. Rado ?"
+ },
+ {
+  "debut": 147.22,
+  "fin": 165.93,
+  "locuteur": "Rado",
+  "texte": "Alors, on a besoin de l'amphi B pour la scène ouverte, et de six tables pour les stands des filières. J'ai déjà réservé les six tables auprès du club de théâtre, c'est fait. Il faut demander l'autorisation à l'administration pour l'amphi, et rapidement, parce qu'ils sont lents à répondre."
+ },
+ {
+  "debut": 166.53,
+  "fin": 167.37,
+  "locuteur": "Miora",
+  "texte": "Qui s'en occupe ?"
+ },
+ {
+  "debut": 167.97,
+  "fin": 170.75,
+  "locuteur": "Rado",
+  "texte": "Euh, pas moi, j'ai déjà les affiches."
+ },
+ {
+  "debut": 171.35,
+  "fin": 174.05,
+  "locuteur": "Tsiry",
+  "texte": "Moi, je ne connais personne à l'administration."
+ },
+ {
+  "debut": 174.65,
+  "fin": 178.07,
+  "locuteur": "Miora",
+  "texte": "Bon… on verra qui a un contact. Mais il faut le faire rapidement."
+ },
+ {
+  "debut": 178.67,
+  "fin": 181.35,
+  "locuteur": "Lalaina",
+  "texte": "Et la buvette ? On vend des boissons ou pas ?"
+ },
+ {
+  "debut": 181.95,
+  "fin": 186.11,
+  "locuteur": "Tsiry",
+  "texte": "Si on vend, il faut une caisse, quelqu'un pour tenir le stand toute la journée…"
+ },
+ {
+  "debut": 186.71,
+  "fin": 190.35,
+  "locuteur": "Miora",
+  "texte": "On en reparle la semaine prochaine, on n'a pas assez d'infos."
+ },
+ {
+  "debut": 190.95,
+  "fin": 214.12,
+  "locuteur": "Miora",
+  "texte": "Bon, je récapitule. La journée a lieu le samedi 19 décembre, on fait une scène ouverte et pas de concert. Tsiry ramène trois devis pour la sono d'ici le 12, Rado fait les affiches pour lundi prochain, Lalaina publie sur Facebook dans deux semaines, et moi je contacte les anciens. Il reste l'autorisation pour l'amphi, à faire rapidement, et la buvette, qu'on verra la semaine prochaine."
+ },
+ {
+  "debut": 214.72,
+  "fin": 215.46,
+  "locuteur": "Tsiry",
+  "texte": "C'est clair."
+ },
+ {
+  "debut": 216.06,
+  "fin": 217.32,
+  "locuteur": "Miora",
+  "texte": "Merci à tous !"
+ }
+]

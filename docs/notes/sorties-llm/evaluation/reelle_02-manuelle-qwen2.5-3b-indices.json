@@ -1,0 +1,81 @@
+{
+  "reunion": "reelle_02",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "transcription manuelle",
+  "duree_s": 660.3,
+  "genere_le": "2026-12-19T09:19:55",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Définition de la date de l'événement et planification des tâches",
+    "points_discutes": [
+      "Définir la date de l'événement : juin 1er samedi de juin",
+      "Réserver la salle : Palais des congrès",
+      "Contact des invités : Maman",
+      "Arriver sur la salle : Christophe",
+      "Réserver la salle : Jeff Bezoz"
+    ],
+    "decisions": [
+      {
+        "description": "Définir la date de l'événement",
+        "extrait_source": "044 : alors ce sera le quatre parfait choisir une date dans trois semaines au minimum ça va on a trois semaines minimum alors pour chaque tâche on va donner le nom de la tâche la date approximative de début et également la personne qui sera en charge de la tâche"
+      },
+      {
+        "description": "Réserver la salle : Palais des congrès",
+        "extrait_source": "044 : une salle palais des congrès euh networking pour euh pour réussir à avoir cette salle peut-être parce que je pense que ça doit pas être si facile"
+      },
+      {
+        "description": "Contact des invités : Maman",
+        "extrait_source": "044 : contact des invités euh la date approximative de début et la personne qui sera en charge donc euh les invités ça va être les trois est ce qu on on euh les trois personnes seront contactées par la même le même membre de ce de cette organisation euh"
+      },
+      {
+        "description": "Arriver sur la salle : Christophe",
+        "extrait_source": "044 : réservation d une salle hum donc on avait dit la salle c'était quoi l exemple que t avais donné palais des congrès palais des congrès c'est pas mal hein je pense"
+      },
+      {
+        "description": "Réserver la salle : Jeff Bezoz",
+        "extrait_source": "044 : t'as son son mail donc je vais trouver ça jeff bezos arobase amazon point com euh du coup contact ouais fait par marie est-ce qu on en rajoute des choses des détails tu fais ça par mail euh par mail dans un premier temps parce qu après peut-être il faudra passer au moins au téléphone"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Lister les tâches",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "045 : ce que je pourrais suggérer c'est peut-être déjà de lister les tâches comme ça ça nous donnera un nombre de tâches à pouvoir se répartir en fait"
+      },
+      {
+        "description": "Réserver la salle : Palais des congrès",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "044 : une salle palais des congrès euh networking pour euh pour réussir à avoir cette salle peut-être parce que je pense que ça doit pas être si facile"
+      },
+      {
+        "description": "Contact des invités : Maman",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "044 : contact des invités euh la date approximative de début et la personne qui sera en charge donc euh les invités ça va être les trois est ce qu on on euh les trois personnes seront contactées par la même le même membre de ce de cette organisation euh"
+      },
+      {
+        "description": "Réserver la salle : Jeff Bezoz",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "044 : t'as son son mail donc je vais trouver ça jeff bezos arobase amazon point com euh du coup contact ouais fait par marie est-ce qu on en rajoute des choses des détails tu fais ça par mail euh par mail dans un premier temps parce qu après peut-être il faudra passer au moins au téléphone"
+      },
+      {
+        "description": "Mettre à disposition des pré réservations",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "044 : sous quel enfin qui déjà qui voudrait s en occuper de ces sondages moi je veux bien hein donc ok sonder et euh et mettre à disposition des pré réservations"
+      }
+    ]
+  }
+}

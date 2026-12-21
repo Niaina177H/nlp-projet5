@@ -1,0 +1,2970 @@
+{
+  "identifiant": "2026-12-03-recrutement-d-un-stagiaire-en-comptabilite",
+  "titre": "Recrutement d'un stagiaire en comptabilité",
+  "date_reunion": "2026-12-03",
+  "participants": [
+    "Faly",
+    "Nomena"
+  ],
+  "fichier_audio": "audio.wav",
+  "transcription": {
+    "fichier_audio": "C:\\Users\\Niaina Mamihasina\\my folder\\self\\nlp-arato\\data\\sorties\\2026-12-03-recrutement-d-un-stagiaire-en-comptabilite\\audio.wav",
+    "modele": "small",
+    "langue": "fr",
+    "duree_audio": 184.8625625,
+    "duree_traitement": 211.90618130000075,
+    "duree_diarisation": 59.24289350002073,
+    "segments": [
+      {
+        "debut": 0.37,
+        "fin": 3.49,
+        "texte": "Bon, Noemna, on fait vite le point sur le stagiaire.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 0.37,
+            "fin": 0.91,
+            "texte": " Bon,"
+          },
+          {
+            "debut": 1.17,
+            "fin": 1.61,
+            "texte": " Noemna,"
+          },
+          {
+            "debut": 1.81,
+            "fin": 1.91,
+            "texte": " on"
+          },
+          {
+            "debut": 1.91,
+            "fin": 2.15,
+            "texte": " fait"
+          },
+          {
+            "debut": 2.15,
+            "fin": 2.27,
+            "texte": " vite"
+          },
+          {
+            "debut": 2.27,
+            "fin": 2.47,
+            "texte": " le"
+          },
+          {
+            "debut": 2.47,
+            "fin": 2.57,
+            "texte": " point"
+          },
+          {
+            "debut": 2.57,
+            "fin": 2.73,
+            "texte": " sur"
+          },
+          {
+            "debut": 2.73,
+            "fin": 2.85,
+            "texte": " le"
+          },
+          {
+            "debut": 2.85,
+            "fin": 3.49,
+            "texte": " stagiaire."
+          }
+        ]
+      },
+      {
+        "debut": 4.15,
+        "fin": 7.65,
+        "texte": "Oui, alors, on a reçu 12 candidatures en tout.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 4.15,
+            "fin": 4.51,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 4.73,
+            "fin": 5.09,
+            "texte": " alors,"
+          },
+          {
+            "debut": 5.47,
+            "fin": 5.53,
+            "texte": " on"
+          },
+          {
+            "debut": 5.53,
+            "fin": 5.71,
+            "texte": " a"
+          },
+          {
+            "debut": 5.71,
+            "fin": 6.03,
+            "texte": " reçu"
+          },
+          {
+            "debut": 6.03,
+            "fin": 6.35,
+            "texte": " 12"
+          },
+          {
+            "debut": 6.35,
+            "fin": 7.19,
+            "texte": " candidatures"
+          },
+          {
+            "debut": 7.19,
+            "fin": 7.43,
+            "texte": " en"
+          },
+          {
+            "debut": 7.43,
+            "fin": 7.65,
+            "texte": " tout."
+          }
+        ]
+      },
+      {
+        "debut": 7.89,
+        "fin": 12.49,
+        "texte": "J'ai déjà publié l'offre sur le site de l'université il y a deux semaines, et",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 7.89,
+            "fin": 7.95,
+            "texte": " J"
+          },
+          {
+            "debut": 7.95,
+            "fin": 8.03,
+            "texte": "'ai"
+          },
+          {
+            "debut": 8.03,
+            "fin": 8.29,
+            "texte": " déjà"
+          },
+          {
+            "debut": 8.29,
+            "fin": 8.83,
+            "texte": " publié"
+          },
+          {
+            "debut": 8.83,
+            "fin": 8.99,
+            "texte": " l"
+          },
+          {
+            "debut": 8.99,
+            "fin": 9.13,
+            "texte": "'offre"
+          },
+          {
+            "debut": 9.13,
+            "fin": 9.39,
+            "texte": " sur"
+          },
+          {
+            "debut": 9.39,
+            "fin": 9.55,
+            "texte": " le"
+          },
+          {
+            "debut": 9.55,
+            "fin": 9.85,
+            "texte": " site"
+          },
+          {
+            "debut": 9.85,
+            "fin": 10.13,
+            "texte": " de"
+          },
+          {
+            "debut": 10.13,
+            "fin": 10.21,
+            "texte": " l"
+          },
+          {
+            "debut": 10.21,
+            "fin": 10.97,
+            "texte": "'université"
+          },
+          {
+            "debut": 10.97,
+            "fin": 11.13,
+            "texte": " il"
+          },
+          {
+            "debut": 11.13,
+            "fin": 11.23,
+            "texte": " y"
+          },
+          {
+            "debut": 11.23,
+            "fin": 11.29,
+            "texte": " a"
+          },
+          {
+            "debut": 11.29,
+            "fin": 11.51,
+            "texte": " deux"
+          },
+          {
+            "debut": 11.51,
+            "fin": 12.01,
+            "texte": " semaines,"
+          },
+          {
+            "debut": 12.39,
+            "fin": 12.49,
+            "texte": " et"
+          }
+        ]
+      },
+      {
+        "debut": 12.49,
+        "fin": 13.87,
+        "texte": "on en a eu aussi par LinkedIn.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 12.49,
+            "fin": 12.61,
+            "texte": " on"
+          },
+          {
+            "debut": 12.61,
+            "fin": 12.75,
+            "texte": " en"
+          },
+          {
+            "debut": 12.75,
+            "fin": 12.87,
+            "texte": " a"
+          },
+          {
+            "debut": 12.87,
+            "fin": 12.97,
+            "texte": " eu"
+          },
+          {
+            "debut": 12.97,
+            "fin": 13.27,
+            "texte": " aussi"
+          },
+          {
+            "debut": 13.27,
+            "fin": 13.49,
+            "texte": " par"
+          },
+          {
+            "debut": 13.49,
+            "fin": 13.87,
+            "texte": " LinkedIn."
+          }
+        ]
+      },
+      {
+        "debut": 14.87,
+        "fin": 18.97,
+        "texte": "Ils viennent surtout de l'université dans Tannanarifaux et de de l'ISCAM.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 14.87,
+            "fin": 15.07,
+            "texte": " Ils"
+          },
+          {
+            "debut": 15.07,
+            "fin": 15.39,
+            "texte": " viennent"
+          },
+          {
+            "debut": 15.39,
+            "fin": 15.73,
+            "texte": " surtout"
+          },
+          {
+            "debut": 15.73,
+            "fin": 16.01,
+            "texte": " de"
+          },
+          {
+            "debut": 16.01,
+            "fin": 16.09,
+            "texte": " l"
+          },
+          {
+            "debut": 16.09,
+            "fin": 16.81,
+            "texte": "'université"
+          },
+          {
+            "debut": 16.81,
+            "fin": 16.97,
+            "texte": " dans"
+          },
+          {
+            "debut": 16.97,
+            "fin": 17.77,
+            "texte": " Tannanarifaux"
+          },
+          {
+            "debut": 17.77,
+            "fin": 17.97,
+            "texte": " et"
+          },
+          {
+            "debut": 17.97,
+            "fin": 18.17,
+            "texte": " de"
+          },
+          {
+            "debut": 18.17,
+            "fin": 18.31,
+            "texte": " de"
+          },
+          {
+            "debut": 18.31,
+            "fin": 18.39,
+            "texte": " l"
+          },
+          {
+            "debut": 18.39,
+            "fin": 18.97,
+            "texte": "'ISCAM."
+          }
+        ]
+      },
+      {
+        "debut": 19.87,
+        "fin": 22.75,
+        "texte": "12, c'est bien, tu en as retenu combien ?",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 19.87,
+            "fin": 20.35,
+            "texte": " 12,"
+          },
+          {
+            "debut": 20.63,
+            "fin": 20.87,
+            "texte": " c"
+          },
+          {
+            "debut": 20.87,
+            "fin": 20.89,
+            "texte": "'est"
+          },
+          {
+            "debut": 20.89,
+            "fin": 21.11,
+            "texte": " bien,"
+          },
+          {
+            "debut": 21.43,
+            "fin": 21.55,
+            "texte": " tu"
+          },
+          {
+            "debut": 21.55,
+            "fin": 21.69,
+            "texte": " en"
+          },
+          {
+            "debut": 21.69,
+            "fin": 21.83,
+            "texte": " as"
+          },
+          {
+            "debut": 21.83,
+            "fin": 22.21,
+            "texte": " retenu"
+          },
+          {
+            "debut": 22.21,
+            "fin": 22.51,
+            "texte": " combien"
+          },
+          {
+            "debut": 22.51,
+            "fin": 22.75,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 23.37,
+        "fin": 29.67,
+        "texte": "3, je pense, Taina et Elité Mantrica, les trois ont déjà fait un stage en comptabilité",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 23.37,
+            "fin": 23.75,
+            "texte": " 3,"
+          },
+          {
+            "debut": 24.17,
+            "fin": 24.23,
+            "texte": " je"
+          },
+          {
+            "debut": 24.23,
+            "fin": 24.63,
+            "texte": " pense,"
+          },
+          {
+            "debut": 25.05,
+            "fin": 25.39,
+            "texte": " Taina"
+          },
+          {
+            "debut": 25.39,
+            "fin": 25.83,
+            "texte": " et"
+          },
+          {
+            "debut": 25.83,
+            "fin": 26.15,
+            "texte": " Elité"
+          },
+          {
+            "debut": 26.15,
+            "fin": 26.63,
+            "texte": " Mantrica,"
+          },
+          {
+            "debut": 27.09,
+            "fin": 27.27,
+            "texte": " les"
+          },
+          {
+            "debut": 27.27,
+            "fin": 27.55,
+            "texte": " trois"
+          },
+          {
+            "debut": 27.55,
+            "fin": 27.71,
+            "texte": " ont"
+          },
+          {
+            "debut": 27.71,
+            "fin": 27.95,
+            "texte": " déjà"
+          },
+          {
+            "debut": 27.95,
+            "fin": 28.15,
+            "texte": " fait"
+          },
+          {
+            "debut": 28.15,
+            "fin": 28.35,
+            "texte": " un"
+          },
+          {
+            "debut": 28.35,
+            "fin": 28.67,
+            "texte": " stage"
+          },
+          {
+            "debut": 28.67,
+            "fin": 28.85,
+            "texte": " en"
+          },
+          {
+            "debut": 28.85,
+            "fin": 29.67,
+            "texte": " comptabilité"
+          }
+        ]
+      },
+      {
+        "debut": 29.67,
+        "fin": 31.37,
+        "texte": "et ils parlent bien anglais.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 29.67,
+            "fin": 30.01,
+            "texte": " et"
+          },
+          {
+            "debut": 30.01,
+            "fin": 30.17,
+            "texte": " ils"
+          },
+          {
+            "debut": 30.17,
+            "fin": 30.61,
+            "texte": " parlent"
+          },
+          {
+            "debut": 30.61,
+            "fin": 30.89,
+            "texte": " bien"
+          },
+          {
+            "debut": 30.89,
+            "fin": 31.37,
+            "texte": " anglais."
+          }
+        ]
+      },
+      {
+        "debut": 32.05,
+        "fin": 35.87,
+        "texte": "Taina, c'est celle qui a fait son stage dans un cabinet, à Toamazina.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 32.05,
+            "fin": 32.37,
+            "texte": " Taina,"
+          },
+          {
+            "debut": 32.65,
+            "fin": 32.81,
+            "texte": " c"
+          },
+          {
+            "debut": 32.81,
+            "fin": 32.85,
+            "texte": "'est"
+          },
+          {
+            "debut": 32.85,
+            "fin": 33.07,
+            "texte": " celle"
+          },
+          {
+            "debut": 33.07,
+            "fin": 33.31,
+            "texte": " qui"
+          },
+          {
+            "debut": 33.31,
+            "fin": 33.47,
+            "texte": " a"
+          },
+          {
+            "debut": 33.47,
+            "fin": 33.61,
+            "texte": " fait"
+          },
+          {
+            "debut": 33.61,
+            "fin": 33.79,
+            "texte": " son"
+          },
+          {
+            "debut": 33.79,
+            "fin": 34.09,
+            "texte": " stage"
+          },
+          {
+            "debut": 34.09,
+            "fin": 34.29,
+            "texte": " dans"
+          },
+          {
+            "debut": 34.29,
+            "fin": 34.45,
+            "texte": " un"
+          },
+          {
+            "debut": 34.45,
+            "fin": 34.83,
+            "texte": " cabinet,"
+          },
+          {
+            "debut": 35.17,
+            "fin": 35.27,
+            "texte": " à"
+          },
+          {
+            "debut": 35.27,
+            "fin": 35.87,
+            "texte": " Toamazina."
+          }
+        ]
+      },
+      {
+        "debut": 36.77,
+        "fin": 37.75,
+        "texte": "Oui, c'est elle.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 36.77,
+            "fin": 37.01,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 37.25,
+            "fin": 37.31,
+            "texte": " c"
+          },
+          {
+            "debut": 37.31,
+            "fin": 37.41,
+            "texte": "'est"
+          },
+          {
+            "debut": 37.41,
+            "fin": 37.75,
+            "texte": " elle."
+          }
+        ]
+      },
+      {
+        "debut": 38.05,
+        "fin": 42.19,
+        "texte": "Mantrica parle aussi espagnol, ça peut servir avec les clients étrangers.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 38.05,
+            "fin": 38.41,
+            "texte": " Mantrica"
+          },
+          {
+            "debut": 38.41,
+            "fin": 38.85,
+            "texte": " parle"
+          },
+          {
+            "debut": 38.85,
+            "fin": 39.11,
+            "texte": " aussi"
+          },
+          {
+            "debut": 39.11,
+            "fin": 39.81,
+            "texte": " espagnol,"
+          },
+          {
+            "debut": 40.09,
+            "fin": 40.23,
+            "texte": " ça"
+          },
+          {
+            "debut": 40.23,
+            "fin": 40.41,
+            "texte": " peut"
+          },
+          {
+            "debut": 40.41,
+            "fin": 40.85,
+            "texte": " servir"
+          },
+          {
+            "debut": 40.85,
+            "fin": 41.11,
+            "texte": " avec"
+          },
+          {
+            "debut": 41.11,
+            "fin": 41.29,
+            "texte": " les"
+          },
+          {
+            "debut": 41.29,
+            "fin": 41.55,
+            "texte": " clients"
+          },
+          {
+            "debut": 41.55,
+            "fin": 42.19,
+            "texte": " étrangers."
+          }
+        ]
+      },
+      {
+        "debut": 42.57,
+        "fin": 46.53,
+        "texte": "Et Elie a surtout travaillé sur Excel et sur Cielconta.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 42.57,
+            "fin": 42.69,
+            "texte": " Et"
+          },
+          {
+            "debut": 42.69,
+            "fin": 43.17,
+            "texte": " Elie"
+          },
+          {
+            "debut": 43.17,
+            "fin": 43.33,
+            "texte": " a"
+          },
+          {
+            "debut": 43.33,
+            "fin": 43.67,
+            "texte": " surtout"
+          },
+          {
+            "debut": 43.67,
+            "fin": 44.31,
+            "texte": " travaillé"
+          },
+          {
+            "debut": 44.31,
+            "fin": 44.51,
+            "texte": " sur"
+          },
+          {
+            "debut": 44.51,
+            "fin": 45.01,
+            "texte": " Excel"
+          },
+          {
+            "debut": 45.01,
+            "fin": 45.45,
+            "texte": " et"
+          },
+          {
+            "debut": 45.45,
+            "fin": 45.69,
+            "texte": " sur"
+          },
+          {
+            "debut": 45.69,
+            "fin": 46.53,
+            "texte": " Cielconta."
+          }
+        ]
+      },
+      {
+        "debut": 47.19,
+        "fin": 50.49,
+        "texte": "Trois profils différents, c'est bien, je les ai lus aussi.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 47.19,
+            "fin": 47.47,
+            "texte": " Trois"
+          },
+          {
+            "debut": 47.47,
+            "fin": 47.91,
+            "texte": " profils"
+          },
+          {
+            "debut": 47.91,
+            "fin": 48.37,
+            "texte": " différents,"
+          },
+          {
+            "debut": 48.69,
+            "fin": 48.89,
+            "texte": " c"
+          },
+          {
+            "debut": 48.89,
+            "fin": 48.91,
+            "texte": "'est"
+          },
+          {
+            "debut": 48.91,
+            "fin": 49.15,
+            "texte": " bien,"
+          },
+          {
+            "debut": 49.47,
+            "fin": 49.61,
+            "texte": " je"
+          },
+          {
+            "debut": 49.61,
+            "fin": 49.79,
+            "texte": " les"
+          },
+          {
+            "debut": 49.79,
+            "fin": 50.03,
+            "texte": " ai"
+          },
+          {
+            "debut": 50.03,
+            "fin": 50.13,
+            "texte": " lus"
+          },
+          {
+            "debut": 50.13,
+            "fin": 50.49,
+            "texte": " aussi."
+          }
+        ]
+      },
+      {
+        "debut": 50.89,
+        "fin": 53.43,
+        "texte": "Oui, on retient ces trois-là pour les entretiens.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 50.89,
+            "fin": 51.09,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 51.35,
+            "fin": 51.47,
+            "texte": " on"
+          },
+          {
+            "debut": 51.47,
+            "fin": 51.87,
+            "texte": " retient"
+          },
+          {
+            "debut": 51.87,
+            "fin": 52.05,
+            "texte": " ces"
+          },
+          {
+            "debut": 52.05,
+            "fin": 52.31,
+            "texte": " trois"
+          },
+          {
+            "debut": 52.31,
+            "fin": 52.53,
+            "texte": "-là"
+          },
+          {
+            "debut": 52.53,
+            "fin": 52.73,
+            "texte": " pour"
+          },
+          {
+            "debut": 52.73,
+            "fin": 52.87,
+            "texte": " les"
+          },
+          {
+            "debut": 52.87,
+            "fin": 53.43,
+            "texte": " entretiens."
+          }
+        ]
+      },
+      {
+        "debut": 54.17,
+        "fin": 58.15,
+        "texte": "Je me disais ce qu'on pourrait leur faire passer un test écrire avant entretien.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 54.17,
+            "fin": 54.43,
+            "texte": " Je"
+          },
+          {
+            "debut": 54.43,
+            "fin": 54.57,
+            "texte": " me"
+          },
+          {
+            "debut": 54.57,
+            "fin": 55.01,
+            "texte": " disais"
+          },
+          {
+            "debut": 55.01,
+            "fin": 55.11,
+            "texte": " ce"
+          },
+          {
+            "debut": 55.11,
+            "fin": 55.21,
+            "texte": " qu"
+          },
+          {
+            "debut": 55.21,
+            "fin": 55.27,
+            "texte": "'on"
+          },
+          {
+            "debut": 55.27,
+            "fin": 55.53,
+            "texte": " pourrait"
+          },
+          {
+            "debut": 55.53,
+            "fin": 55.67,
+            "texte": " leur"
+          },
+          {
+            "debut": 55.67,
+            "fin": 55.91,
+            "texte": " faire"
+          },
+          {
+            "debut": 55.91,
+            "fin": 56.39,
+            "texte": " passer"
+          },
+          {
+            "debut": 56.39,
+            "fin": 56.73,
+            "texte": " un"
+          },
+          {
+            "debut": 56.73,
+            "fin": 56.87,
+            "texte": " test"
+          },
+          {
+            "debut": 56.87,
+            "fin": 57.29,
+            "texte": " écrire"
+          },
+          {
+            "debut": 57.29,
+            "fin": 57.59,
+            "texte": " avant"
+          },
+          {
+            "debut": 57.59,
+            "fin": 58.15,
+            "texte": " entretien."
+          }
+        ]
+      },
+      {
+        "debut": 58.15,
+        "fin": 60.65,
+        "texte": "Un petit exercice de comptabilité.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 58.15,
+            "fin": 58.61,
+            "texte": " Un"
+          },
+          {
+            "debut": 58.61,
+            "fin": 58.91,
+            "texte": " petit"
+          },
+          {
+            "debut": 58.91,
+            "fin": 59.63,
+            "texte": " exercice"
+          },
+          {
+            "debut": 59.63,
+            "fin": 59.77,
+            "texte": " de"
+          },
+          {
+            "debut": 59.77,
+            "fin": 60.65,
+            "texte": " comptabilité."
+          }
+        ]
+      },
+      {
+        "debut": 61.35,
+        "fin": 65.55,
+        "texte": "Non, pas de test écrits, ça rallonge tout et on veut quelqu'un en janvier.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 61.35,
+            "fin": 61.75,
+            "texte": " Non,"
+          },
+          {
+            "debut": 61.97,
+            "fin": 62.07,
+            "texte": " pas"
+          },
+          {
+            "debut": 62.07,
+            "fin": 62.23,
+            "texte": " de"
+          },
+          {
+            "debut": 62.23,
+            "fin": 62.47,
+            "texte": " test"
+          },
+          {
+            "debut": 62.47,
+            "fin": 63.05,
+            "texte": " écrits,"
+          },
+          {
+            "debut": 63.21,
+            "fin": 63.35,
+            "texte": " ça"
+          },
+          {
+            "debut": 63.35,
+            "fin": 63.69,
+            "texte": " rallonge"
+          },
+          {
+            "debut": 63.69,
+            "fin": 64.03,
+            "texte": " tout"
+          },
+          {
+            "debut": 64.03,
+            "fin": 64.31,
+            "texte": " et"
+          },
+          {
+            "debut": 64.31,
+            "fin": 64.45,
+            "texte": " on"
+          },
+          {
+            "debut": 64.45,
+            "fin": 64.61,
+            "texte": " veut"
+          },
+          {
+            "debut": 64.61,
+            "fin": 64.81,
+            "texte": " quelqu"
+          },
+          {
+            "debut": 64.81,
+            "fin": 65.03,
+            "texte": "'un"
+          },
+          {
+            "debut": 65.03,
+            "fin": 65.19,
+            "texte": " en"
+          },
+          {
+            "debut": 65.19,
+            "fin": 65.55,
+            "texte": " janvier."
+          }
+        ]
+      },
+      {
+        "debut": 65.95,
+        "fin": 67.01,
+        "texte": "L'entretien suffira.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 65.95,
+            "fin": 66.03,
+            "texte": " L"
+          },
+          {
+            "debut": 66.03,
+            "fin": 66.49,
+            "texte": "'entretien"
+          },
+          {
+            "debut": 66.49,
+            "fin": 67.01,
+            "texte": " suffira."
+          }
+        ]
+      },
+      {
+        "debut": 68.03,
+        "fin": 71.51,
+        "texte": "D'accord, et les entretiens, en visio ou ici ?",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 68.03,
+            "fin": 68.27,
+            "texte": " D"
+          },
+          {
+            "debut": 68.27,
+            "fin": 68.61,
+            "texte": "'accord,"
+          },
+          {
+            "debut": 68.97,
+            "fin": 69.11,
+            "texte": " et"
+          },
+          {
+            "debut": 69.11,
+            "fin": 69.27,
+            "texte": " les"
+          },
+          {
+            "debut": 69.27,
+            "fin": 69.87,
+            "texte": " entretiens,"
+          },
+          {
+            "debut": 70.07,
+            "fin": 70.13,
+            "texte": " en"
+          },
+          {
+            "debut": 70.13,
+            "fin": 70.53,
+            "texte": " visio"
+          },
+          {
+            "debut": 70.53,
+            "fin": 70.89,
+            "texte": " ou"
+          },
+          {
+            "debut": 70.89,
+            "fin": 71.23,
+            "texte": " ici"
+          },
+          {
+            "debut": 71.23,
+            "fin": 71.51,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 72.11,
+        "fin": 77.69,
+        "texte": "On les fait en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 72.11,
+            "fin": 72.23,
+            "texte": " On"
+          },
+          {
+            "debut": 72.23,
+            "fin": 72.33,
+            "texte": " les"
+          },
+          {
+            "debut": 72.33,
+            "fin": 72.47,
+            "texte": " fait"
+          },
+          {
+            "debut": 72.47,
+            "fin": 72.61,
+            "texte": " en"
+          },
+          {
+            "debut": 72.61,
+            "fin": 73.31,
+            "texte": " présentiel,"
+          },
+          {
+            "debut": 73.49,
+            "fin": 73.79,
+            "texte": " ici,"
+          },
+          {
+            "debut": 74.03,
+            "fin": 74.11,
+            "texte": " à"
+          },
+          {
+            "debut": 74.11,
+            "fin": 74.21,
+            "texte": " l"
+          },
+          {
+            "debut": 74.21,
+            "fin": 74.55,
+            "texte": "'agence,"
+          },
+          {
+            "debut": 74.87,
+            "fin": 75.37,
+            "texte": " mercredi"
+          },
+          {
+            "debut": 75.37,
+            "fin": 75.59,
+            "texte": " 9"
+          },
+          {
+            "debut": 75.59,
+            "fin": 75.81,
+            "texte": " et"
+          },
+          {
+            "debut": 75.81,
+            "fin": 76.17,
+            "texte": " jeudi"
+          },
+          {
+            "debut": 76.17,
+            "fin": 76.29,
+            "texte": " 10"
+          },
+          {
+            "debut": 76.29,
+            "fin": 76.89,
+            "texte": " décembre,"
+          },
+          {
+            "debut": 77.19,
+            "fin": 77.21,
+            "texte": " l"
+          },
+          {
+            "debut": 77.21,
+            "fin": 77.33,
+            "texte": "'après"
+          },
+          {
+            "debut": 77.33,
+            "fin": 77.69,
+            "texte": "-midi."
+          }
+        ]
+      },
+      {
+        "debut": 78.51,
+        "fin": 81.19,
+        "texte": "Ça marche, ils diront combien de temps ?",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 78.51,
+            "fin": 78.79,
+            "texte": " Ça"
+          },
+          {
+            "debut": 78.79,
+            "fin": 79.25,
+            "texte": " marche,"
+          },
+          {
+            "debut": 79.45,
+            "fin": 79.63,
+            "texte": " ils"
+          },
+          {
+            "debut": 79.63,
+            "fin": 79.99,
+            "texte": " diront"
+          },
+          {
+            "debut": 79.99,
+            "fin": 80.41,
+            "texte": " combien"
+          },
+          {
+            "debut": 80.41,
+            "fin": 80.61,
+            "texte": " de"
+          },
+          {
+            "debut": 80.61,
+            "fin": 80.91,
+            "texte": " temps"
+          },
+          {
+            "debut": 80.91,
+            "fin": 81.19,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 81.63,
+        "fin": 86.37,
+        "texte": "45 minutes chacun, une demi-heure d'échange et un quart d'heure pour leur question.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 81.63,
+            "fin": 82.01,
+            "texte": " 45"
+          },
+          {
+            "debut": 82.01,
+            "fin": 82.53,
+            "texte": " minutes"
+          },
+          {
+            "debut": 82.53,
+            "fin": 82.99,
+            "texte": " chacun,"
+          },
+          {
+            "debut": 83.41,
+            "fin": 83.61,
+            "texte": " une"
+          },
+          {
+            "debut": 83.61,
+            "fin": 83.89,
+            "texte": " demi"
+          },
+          {
+            "debut": 83.89,
+            "fin": 84.05,
+            "texte": "-heure"
+          },
+          {
+            "debut": 84.05,
+            "fin": 84.19,
+            "texte": " d"
+          },
+          {
+            "debut": 84.19,
+            "fin": 84.55,
+            "texte": "'échange"
+          },
+          {
+            "debut": 84.55,
+            "fin": 84.91,
+            "texte": " et"
+          },
+          {
+            "debut": 84.91,
+            "fin": 85.09,
+            "texte": " un"
+          },
+          {
+            "debut": 85.09,
+            "fin": 85.25,
+            "texte": " quart"
+          },
+          {
+            "debut": 85.25,
+            "fin": 85.47,
+            "texte": " d"
+          },
+          {
+            "debut": 85.47,
+            "fin": 85.55,
+            "texte": "'heure"
+          },
+          {
+            "debut": 85.55,
+            "fin": 85.77,
+            "texte": " pour"
+          },
+          {
+            "debut": 85.77,
+            "fin": 85.93,
+            "texte": " leur"
+          },
+          {
+            "debut": 85.93,
+            "fin": 86.37,
+            "texte": " question."
+          }
+        ]
+      },
+      {
+        "debut": 86.93,
+        "fin": 88.91,
+        "texte": "Et on les fait à 2 ?",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 86.93,
+            "fin": 87.45,
+            "texte": " Et"
+          },
+          {
+            "debut": 87.45,
+            "fin": 87.59,
+            "texte": " on"
+          },
+          {
+            "debut": 87.59,
+            "fin": 87.71,
+            "texte": " les"
+          },
+          {
+            "debut": 87.71,
+            "fin": 87.95,
+            "texte": " fait"
+          },
+          {
+            "debut": 87.95,
+            "fin": 88.07,
+            "texte": " à"
+          },
+          {
+            "debut": 88.07,
+            "fin": 88.29,
+            "texte": " 2"
+          },
+          {
+            "debut": 88.29,
+            "fin": 88.91,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 88.91,
+        "fin": 89.93,
+        "texte": "Oui, toi et moi.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 88.91,
+            "fin": 89.33,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 89.51,
+            "fin": 89.63,
+            "texte": " toi"
+          },
+          {
+            "debut": 89.63,
+            "fin": 89.79,
+            "texte": " et"
+          },
+          {
+            "debut": 89.79,
+            "fin": 89.93,
+            "texte": " moi."
+          }
+        ]
+      },
+      {
+        "debut": 90.27,
+        "fin": 95.27,
+        "texte": "Le directeur passera peut-être dire bonjour à la fin, mais il ne sera pas dans le jeûloï.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 90.27,
+            "fin": 90.35,
+            "texte": " Le"
+          },
+          {
+            "debut": 90.35,
+            "fin": 90.93,
+            "texte": " directeur"
+          },
+          {
+            "debut": 90.93,
+            "fin": 91.35,
+            "texte": " passera"
+          },
+          {
+            "debut": 91.35,
+            "fin": 91.59,
+            "texte": " peut"
+          },
+          {
+            "debut": 91.59,
+            "fin": 91.83,
+            "texte": "-être"
+          },
+          {
+            "debut": 91.83,
+            "fin": 92.17,
+            "texte": " dire"
+          },
+          {
+            "debut": 92.17,
+            "fin": 92.77,
+            "texte": " bonjour"
+          },
+          {
+            "debut": 92.77,
+            "fin": 92.97,
+            "texte": " à"
+          },
+          {
+            "debut": 92.97,
+            "fin": 93.05,
+            "texte": " la"
+          },
+          {
+            "debut": 93.05,
+            "fin": 93.33,
+            "texte": " fin,"
+          },
+          {
+            "debut": 93.55,
+            "fin": 93.77,
+            "texte": " mais"
+          },
+          {
+            "debut": 93.77,
+            "fin": 93.91,
+            "texte": " il"
+          },
+          {
+            "debut": 93.91,
+            "fin": 94.07,
+            "texte": " ne"
+          },
+          {
+            "debut": 94.07,
+            "fin": 94.29,
+            "texte": " sera"
+          },
+          {
+            "debut": 94.29,
+            "fin": 94.53,
+            "texte": " pas"
+          },
+          {
+            "debut": 94.53,
+            "fin": 94.69,
+            "texte": " dans"
+          },
+          {
+            "debut": 94.69,
+            "fin": 94.83,
+            "texte": " le"
+          },
+          {
+            "debut": 94.83,
+            "fin": 95.27,
+            "texte": " jeûloï."
+          }
+        ]
+      },
+      {
+        "debut": 95.95,
+        "fin": 98.95,
+        "texte": "Attends, je n'ai 45 minutes à 2, voilà.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 95.95,
+            "fin": 96.33,
+            "texte": " Attends,"
+          },
+          {
+            "debut": 96.45,
+            "fin": 96.53,
+            "texte": " je"
+          },
+          {
+            "debut": 96.53,
+            "fin": 96.65,
+            "texte": " n"
+          },
+          {
+            "debut": 96.65,
+            "fin": 96.65,
+            "texte": "'ai"
+          },
+          {
+            "debut": 96.65,
+            "fin": 97.15,
+            "texte": " 45"
+          },
+          {
+            "debut": 97.15,
+            "fin": 97.53,
+            "texte": " minutes"
+          },
+          {
+            "debut": 97.53,
+            "fin": 97.95,
+            "texte": " à"
+          },
+          {
+            "debut": 97.95,
+            "fin": 98.23,
+            "texte": " 2,"
+          },
+          {
+            "debut": 98.53,
+            "fin": 98.95,
+            "texte": " voilà."
+          }
+        ]
+      },
+      {
+        "debut": 99.83,
+        "fin": 103.75,
+        "texte": "Nomuna, tu peux appeler les trois candidats demain pour fixer les heures.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 99.83,
+            "fin": 100.33,
+            "texte": " Nomuna,"
+          },
+          {
+            "debut": 100.59,
+            "fin": 100.73,
+            "texte": " tu"
+          },
+          {
+            "debut": 100.73,
+            "fin": 100.93,
+            "texte": " peux"
+          },
+          {
+            "debut": 100.93,
+            "fin": 101.35,
+            "texte": " appeler"
+          },
+          {
+            "debut": 101.35,
+            "fin": 101.53,
+            "texte": " les"
+          },
+          {
+            "debut": 101.53,
+            "fin": 101.77,
+            "texte": " trois"
+          },
+          {
+            "debut": 101.77,
+            "fin": 102.27,
+            "texte": " candidats"
+          },
+          {
+            "debut": 102.27,
+            "fin": 102.55,
+            "texte": " demain"
+          },
+          {
+            "debut": 102.55,
+            "fin": 102.85,
+            "texte": " pour"
+          },
+          {
+            "debut": 102.85,
+            "fin": 103.29,
+            "texte": " fixer"
+          },
+          {
+            "debut": 103.29,
+            "fin": 103.47,
+            "texte": " les"
+          },
+          {
+            "debut": 103.47,
+            "fin": 103.75,
+            "texte": " heures."
+          }
+        ]
+      },
+      {
+        "debut": 104.51,
+        "fin": 106.35,
+        "texte": "Oui, je les appelle demain matin.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 104.51,
+            "fin": 104.77,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 104.97,
+            "fin": 105.07,
+            "texte": " je"
+          },
+          {
+            "debut": 105.07,
+            "fin": 105.19,
+            "texte": " les"
+          },
+          {
+            "debut": 105.19,
+            "fin": 105.55,
+            "texte": " appelle"
+          },
+          {
+            "debut": 105.55,
+            "fin": 105.89,
+            "texte": " demain"
+          },
+          {
+            "debut": 105.89,
+            "fin": 106.35,
+            "texte": " matin."
+          }
+        ]
+      },
+      {
+        "debut": 106.61,
+        "fin": 110.79,
+        "texte": "Et les questions d'entretien, Farli, c'est toi qui les prépare ?",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 106.61,
+            "fin": 106.75,
+            "texte": " Et"
+          },
+          {
+            "debut": 106.75,
+            "fin": 106.89,
+            "texte": " les"
+          },
+          {
+            "debut": 106.89,
+            "fin": 107.27,
+            "texte": " questions"
+          },
+          {
+            "debut": 107.27,
+            "fin": 107.47,
+            "texte": " d"
+          },
+          {
+            "debut": 107.47,
+            "fin": 107.97,
+            "texte": "'entretien,"
+          },
+          {
+            "debut": 108.29,
+            "fin": 108.71,
+            "texte": " Farli,"
+          },
+          {
+            "debut": 108.97,
+            "fin": 109.03,
+            "texte": " c"
+          },
+          {
+            "debut": 109.03,
+            "fin": 109.07,
+            "texte": "'est"
+          },
+          {
+            "debut": 109.07,
+            "fin": 109.23,
+            "texte": " toi"
+          },
+          {
+            "debut": 109.23,
+            "fin": 109.37,
+            "texte": " qui"
+          },
+          {
+            "debut": 109.37,
+            "fin": 109.49,
+            "texte": " les"
+          },
+          {
+            "debut": 109.49,
+            "fin": 110.03,
+            "texte": " prépare"
+          },
+          {
+            "debut": 110.03,
+            "fin": 110.79,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 110.79,
+        "fin": 113.05,
+        "texte": "Oui, je les prépare pour lundi prochain.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 110.79,
+            "fin": 111.17,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 111.45,
+            "fin": 111.57,
+            "texte": " je"
+          },
+          {
+            "debut": 111.57,
+            "fin": 111.65,
+            "texte": " les"
+          },
+          {
+            "debut": 111.65,
+            "fin": 112.15,
+            "texte": " prépare"
+          },
+          {
+            "debut": 112.15,
+            "fin": 112.39,
+            "texte": " pour"
+          },
+          {
+            "debut": 112.39,
+            "fin": 112.71,
+            "texte": " lundi"
+          },
+          {
+            "debut": 112.71,
+            "fin": 113.05,
+            "texte": " prochain."
+          }
+        ]
+      },
+      {
+        "debut": 113.69,
+        "fin": 118.09,
+        "texte": "Pour l'indemnité, on reste sur 300 000 alliés par mois ?",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 113.69,
+            "fin": 113.99,
+            "texte": " Pour"
+          },
+          {
+            "debut": 113.99,
+            "fin": 114.19,
+            "texte": " l"
+          },
+          {
+            "debut": 114.19,
+            "fin": 114.83,
+            "texte": "'indemnité,"
+          },
+          {
+            "debut": 115.03,
+            "fin": 115.11,
+            "texte": " on"
+          },
+          {
+            "debut": 115.11,
+            "fin": 115.43,
+            "texte": " reste"
+          },
+          {
+            "debut": 115.43,
+            "fin": 115.77,
+            "texte": " sur"
+          },
+          {
+            "debut": 115.77,
+            "fin": 116.11,
+            "texte": " 300"
+          },
+          {
+            "debut": 116.11,
+            "fin": 116.41,
+            "texte": " 000"
+          },
+          {
+            "debut": 116.41,
+            "fin": 116.71,
+            "texte": " alliés"
+          },
+          {
+            "debut": 116.71,
+            "fin": 116.95,
+            "texte": " par"
+          },
+          {
+            "debut": 116.95,
+            "fin": 117.25,
+            "texte": " mois"
+          },
+          {
+            "debut": 117.25,
+            "fin": 118.09,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 118.09,
+        "fin": 122.69,
+        "texte": "Oui, 300 000 par mois pendant 6 mois, c'est validé avec la direction.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 118.09,
+            "fin": 118.43,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 118.69,
+            "fin": 118.91,
+            "texte": " 300"
+          },
+          {
+            "debut": 118.91,
+            "fin": 119.25,
+            "texte": " 000"
+          },
+          {
+            "debut": 119.25,
+            "fin": 119.51,
+            "texte": " par"
+          },
+          {
+            "debut": 119.51,
+            "fin": 119.79,
+            "texte": " mois"
+          },
+          {
+            "debut": 119.79,
+            "fin": 120.11,
+            "texte": " pendant"
+          },
+          {
+            "debut": 120.11,
+            "fin": 120.45,
+            "texte": " 6"
+          },
+          {
+            "debut": 120.45,
+            "fin": 120.69,
+            "texte": " mois,"
+          },
+          {
+            "debut": 120.95,
+            "fin": 121.19,
+            "texte": " c"
+          },
+          {
+            "debut": 121.19,
+            "fin": 121.23,
+            "texte": "'est"
+          },
+          {
+            "debut": 121.23,
+            "fin": 121.73,
+            "texte": " validé"
+          },
+          {
+            "debut": 121.73,
+            "fin": 121.99,
+            "texte": " avec"
+          },
+          {
+            "debut": 121.99,
+            "fin": 122.23,
+            "texte": " la"
+          },
+          {
+            "debut": 122.23,
+            "fin": 122.69,
+            "texte": " direction."
+          }
+        ]
+      },
+      {
+        "debut": 123.47,
+        "fin": 125.97,
+        "texte": "Et les horaires, comme nous ?",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 123.47,
+            "fin": 123.73,
+            "texte": " Et"
+          },
+          {
+            "debut": 123.73,
+            "fin": 123.95,
+            "texte": " les"
+          },
+          {
+            "debut": 123.95,
+            "fin": 124.35,
+            "texte": " horaires,"
+          },
+          {
+            "debut": 124.67,
+            "fin": 124.83,
+            "texte": " comme"
+          },
+          {
+            "debut": 124.83,
+            "fin": 125.09,
+            "texte": " nous"
+          },
+          {
+            "debut": 125.09,
+            "fin": 125.97,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 125.97,
+        "fin": 129.27,
+        "texte": "Oui, du lundi au vendredi, de 8h à 16h.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 125.97,
+            "fin": 126.23,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 126.47,
+            "fin": 126.55,
+            "texte": " du"
+          },
+          {
+            "debut": 126.55,
+            "fin": 126.97,
+            "texte": " lundi"
+          },
+          {
+            "debut": 126.97,
+            "fin": 127.15,
+            "texte": " au"
+          },
+          {
+            "debut": 127.15,
+            "fin": 127.67,
+            "texte": " vendredi,"
+          },
+          {
+            "debut": 127.97,
+            "fin": 128.09,
+            "texte": " de"
+          },
+          {
+            "debut": 128.09,
+            "fin": 128.51,
+            "texte": " 8h"
+          },
+          {
+            "debut": 128.51,
+            "fin": 128.75,
+            "texte": " à"
+          },
+          {
+            "debut": 128.75,
+            "fin": 129.27,
+            "texte": " 16h."
+          }
+        ]
+      },
+      {
+        "debut": 129.95,
+        "fin": 134.57,
+        "texte": "Il lui faudra aussi un tuteur, Farli, tu seras son tuteur ?",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 129.95,
+            "fin": 130.21,
+            "texte": " Il"
+          },
+          {
+            "debut": 130.21,
+            "fin": 130.33,
+            "texte": " lui"
+          },
+          {
+            "debut": 130.33,
+            "fin": 130.73,
+            "texte": " faudra"
+          },
+          {
+            "debut": 130.73,
+            "fin": 131.07,
+            "texte": " aussi"
+          },
+          {
+            "debut": 131.07,
+            "fin": 131.29,
+            "texte": " un"
+          },
+          {
+            "debut": 131.29,
+            "fin": 131.65,
+            "texte": " tuteur,"
+          },
+          {
+            "debut": 132.03,
+            "fin": 132.47,
+            "texte": " Farli,"
+          },
+          {
+            "debut": 132.65,
+            "fin": 132.73,
+            "texte": " tu"
+          },
+          {
+            "debut": 132.73,
+            "fin": 133.03,
+            "texte": " seras"
+          },
+          {
+            "debut": 133.03,
+            "fin": 133.19,
+            "texte": " son"
+          },
+          {
+            "debut": 133.19,
+            "fin": 133.63,
+            "texte": " tuteur"
+          },
+          {
+            "debut": 133.63,
+            "fin": 134.57,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 134.57,
+        "fin": 138.81,
+        "texte": "Oui, c'est moi qui serai son tuteur, je connais bien la partie comptable.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 134.57,
+            "fin": 134.91,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 135.17,
+            "fin": 135.31,
+            "texte": " c"
+          },
+          {
+            "debut": 135.31,
+            "fin": 135.35,
+            "texte": "'est"
+          },
+          {
+            "debut": 135.35,
+            "fin": 135.47,
+            "texte": " moi"
+          },
+          {
+            "debut": 135.47,
+            "fin": 135.67,
+            "texte": " qui"
+          },
+          {
+            "debut": 135.67,
+            "fin": 136.11,
+            "texte": " serai"
+          },
+          {
+            "debut": 136.11,
+            "fin": 136.29,
+            "texte": " son"
+          },
+          {
+            "debut": 136.29,
+            "fin": 136.69,
+            "texte": " tuteur,"
+          },
+          {
+            "debut": 136.99,
+            "fin": 137.17,
+            "texte": " je"
+          },
+          {
+            "debut": 137.17,
+            "fin": 137.51,
+            "texte": " connais"
+          },
+          {
+            "debut": 137.51,
+            "fin": 137.79,
+            "texte": " bien"
+          },
+          {
+            "debut": 137.79,
+            "fin": 137.95,
+            "texte": " la"
+          },
+          {
+            "debut": 137.95,
+            "fin": 138.21,
+            "texte": " partie"
+          },
+          {
+            "debut": 138.21,
+            "fin": 138.81,
+            "texte": " comptable."
+          }
+        ]
+      },
+      {
+        "debut": 139.61,
+        "fin": 141.77,
+        "texte": "Et le stage commencerait quand ?",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 139.61,
+            "fin": 139.93,
+            "texte": " Et"
+          },
+          {
+            "debut": 139.93,
+            "fin": 140.09,
+            "texte": " le"
+          },
+          {
+            "debut": 140.09,
+            "fin": 140.41,
+            "texte": " stage"
+          },
+          {
+            "debut": 140.41,
+            "fin": 140.95,
+            "texte": " commencerait"
+          },
+          {
+            "debut": 140.95,
+            "fin": 141.13,
+            "texte": " quand"
+          },
+          {
+            "debut": 141.13,
+            "fin": 141.77,
+            "texte": " ?"
+          }
+        ]
+      },
+      {
+        "debut": 141.77,
+        "fin": 143.01,
+        "texte": "Le 15 janvier.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 141.77,
+            "fin": 142.21,
+            "texte": " Le"
+          },
+          {
+            "debut": 142.21,
+            "fin": 142.47,
+            "texte": " 15"
+          },
+          {
+            "debut": 142.47,
+            "fin": 143.01,
+            "texte": " janvier."
+          }
+        ]
+      },
+      {
+        "debut": 143.49,
+        "fin": 149.29,
+        "texte": "À l'année dernière, le stagiaire n'a eu accès au logiciel de comptabilité qu'à la deuxième semaine.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 143.49,
+            "fin": 144.03,
+            "texte": " À"
+          },
+          {
+            "debut": 144.03,
+            "fin": 144.23,
+            "texte": " l"
+          },
+          {
+            "debut": 144.23,
+            "fin": 144.33,
+            "texte": "'année"
+          },
+          {
+            "debut": 144.33,
+            "fin": 144.75,
+            "texte": " dernière,"
+          },
+          {
+            "debut": 145.21,
+            "fin": 145.33,
+            "texte": " le"
+          },
+          {
+            "debut": 145.33,
+            "fin": 146.03,
+            "texte": " stagiaire"
+          },
+          {
+            "debut": 146.03,
+            "fin": 146.21,
+            "texte": " n"
+          },
+          {
+            "debut": 146.21,
+            "fin": 146.23,
+            "texte": "'a"
+          },
+          {
+            "debut": 146.23,
+            "fin": 146.33,
+            "texte": " eu"
+          },
+          {
+            "debut": 146.33,
+            "fin": 146.63,
+            "texte": " accès"
+          },
+          {
+            "debut": 146.63,
+            "fin": 146.77,
+            "texte": " au"
+          },
+          {
+            "debut": 146.77,
+            "fin": 147.31,
+            "texte": " logiciel"
+          },
+          {
+            "debut": 147.31,
+            "fin": 147.47,
+            "texte": " de"
+          },
+          {
+            "debut": 147.47,
+            "fin": 148.13,
+            "texte": " comptabilité"
+          },
+          {
+            "debut": 148.13,
+            "fin": 148.25,
+            "texte": " qu"
+          },
+          {
+            "debut": 148.25,
+            "fin": 148.31,
+            "texte": "'à"
+          },
+          {
+            "debut": 148.31,
+            "fin": 148.39,
+            "texte": " la"
+          },
+          {
+            "debut": 148.39,
+            "fin": 148.67,
+            "texte": " deuxième"
+          },
+          {
+            "debut": 148.67,
+            "fin": 149.29,
+            "texte": " semaine."
+          }
+        ]
+      },
+      {
+        "debut": 149.69,
+        "fin": 150.79,
+        "texte": "Il a perdu du temps.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 149.69,
+            "fin": 149.83,
+            "texte": " Il"
+          },
+          {
+            "debut": 149.83,
+            "fin": 149.99,
+            "texte": " a"
+          },
+          {
+            "debut": 149.99,
+            "fin": 150.27,
+            "texte": " perdu"
+          },
+          {
+            "debut": 150.27,
+            "fin": 150.49,
+            "texte": " du"
+          },
+          {
+            "debut": 150.49,
+            "fin": 150.79,
+            "texte": " temps."
+          }
+        ]
+      },
+      {
+        "debut": 151.71,
+        "fin": 155.61,
+        "texte": "Oui, je me souviens, cette fois, tout doit être prêt le premier jour.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 151.71,
+            "fin": 151.97,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 152.15,
+            "fin": 152.23,
+            "texte": " je"
+          },
+          {
+            "debut": 152.23,
+            "fin": 152.35,
+            "texte": " me"
+          },
+          {
+            "debut": 152.35,
+            "fin": 152.73,
+            "texte": " souviens,"
+          },
+          {
+            "debut": 153.07,
+            "fin": 153.25,
+            "texte": " cette"
+          },
+          {
+            "debut": 153.25,
+            "fin": 153.59,
+            "texte": " fois,"
+          },
+          {
+            "debut": 153.97,
+            "fin": 153.97,
+            "texte": " tout"
+          },
+          {
+            "debut": 153.97,
+            "fin": 154.27,
+            "texte": " doit"
+          },
+          {
+            "debut": 154.27,
+            "fin": 154.57,
+            "texte": " être"
+          },
+          {
+            "debut": 154.57,
+            "fin": 154.89,
+            "texte": " prêt"
+          },
+          {
+            "debut": 154.89,
+            "fin": 155.03,
+            "texte": " le"
+          },
+          {
+            "debut": 155.03,
+            "fin": 155.29,
+            "texte": " premier"
+          },
+          {
+            "debut": 155.29,
+            "fin": 155.61,
+            "texte": " jour."
+          }
+        ]
+      },
+      {
+        "debut": 156.01,
+        "fin": 162.27,
+        "texte": "Nomuna, tu peux réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 156.01,
+            "fin": 156.51,
+            "texte": " Nomuna,"
+          },
+          {
+            "debut": 156.75,
+            "fin": 156.87,
+            "texte": " tu"
+          },
+          {
+            "debut": 156.87,
+            "fin": 157.05,
+            "texte": " peux"
+          },
+          {
+            "debut": 157.05,
+            "fin": 157.43,
+            "texte": " réserver"
+          },
+          {
+            "debut": 157.43,
+            "fin": 157.65,
+            "texte": " un"
+          },
+          {
+            "debut": 157.65,
+            "fin": 158.31,
+            "texte": " ordinateur,"
+          },
+          {
+            "debut": 158.49,
+            "fin": 158.61,
+            "texte": " un"
+          },
+          {
+            "debut": 158.61,
+            "fin": 158.91,
+            "texte": " bureau"
+          },
+          {
+            "debut": 158.91,
+            "fin": 159.23,
+            "texte": " et"
+          },
+          {
+            "debut": 159.23,
+            "fin": 159.35,
+            "texte": " l"
+          },
+          {
+            "debut": 159.35,
+            "fin": 159.55,
+            "texte": "'accès"
+          },
+          {
+            "debut": 159.55,
+            "fin": 159.67,
+            "texte": " au"
+          },
+          {
+            "debut": 159.67,
+            "fin": 160.23,
+            "texte": " logiciel"
+          },
+          {
+            "debut": 160.23,
+            "fin": 160.43,
+            "texte": " pour"
+          },
+          {
+            "debut": 160.43,
+            "fin": 160.57,
+            "texte": " le"
+          },
+          {
+            "debut": 160.57,
+            "fin": 161.17,
+            "texte": " stagiaire"
+          },
+          {
+            "debut": 161.17,
+            "fin": 161.35,
+            "texte": " avant"
+          },
+          {
+            "debut": 161.35,
+            "fin": 161.53,
+            "texte": " le"
+          },
+          {
+            "debut": 161.53,
+            "fin": 161.73,
+            "texte": " 15"
+          },
+          {
+            "debut": 161.73,
+            "fin": 162.27,
+            "texte": " janvier."
+          }
+        ]
+      },
+      {
+        "debut": 162.91,
+        "fin": 164.19,
+        "texte": "Oui, je m'en occupe.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 162.91,
+            "fin": 163.29,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 163.49,
+            "fin": 163.59,
+            "texte": " je"
+          },
+          {
+            "debut": 163.59,
+            "fin": 163.69,
+            "texte": " m"
+          },
+          {
+            "debut": 163.69,
+            "fin": 163.73,
+            "texte": "'en"
+          },
+          {
+            "debut": 163.73,
+            "fin": 164.19,
+            "texte": " occupe."
+          }
+        ]
+      },
+      {
+        "debut": 164.55,
+        "fin": 168.13,
+        "texte": "Il faudra aussi préparer la convention de stage avec l'université.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 164.55,
+            "fin": 164.69,
+            "texte": " Il"
+          },
+          {
+            "debut": 164.69,
+            "fin": 165.07,
+            "texte": " faudra"
+          },
+          {
+            "debut": 165.07,
+            "fin": 165.41,
+            "texte": " aussi"
+          },
+          {
+            "debut": 165.41,
+            "fin": 165.95,
+            "texte": " préparer"
+          },
+          {
+            "debut": 165.95,
+            "fin": 166.09,
+            "texte": " la"
+          },
+          {
+            "debut": 166.09,
+            "fin": 166.39,
+            "texte": " convention"
+          },
+          {
+            "debut": 166.39,
+            "fin": 166.75,
+            "texte": " de"
+          },
+          {
+            "debut": 166.75,
+            "fin": 167.03,
+            "texte": " stage"
+          },
+          {
+            "debut": 167.03,
+            "fin": 167.27,
+            "texte": " avec"
+          },
+          {
+            "debut": 167.27,
+            "fin": 167.45,
+            "texte": " l"
+          },
+          {
+            "debut": 167.45,
+            "fin": 168.13,
+            "texte": "'université."
+          }
+        ]
+      },
+      {
+        "debut": 168.89,
+        "fin": 171.93,
+        "texte": "Oui, mais on verra ça quand on aura choisi le candidat.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 168.89,
+            "fin": 169.23,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 169.49,
+            "fin": 169.59,
+            "texte": " mais"
+          },
+          {
+            "debut": 169.59,
+            "fin": 169.73,
+            "texte": " on"
+          },
+          {
+            "debut": 169.73,
+            "fin": 170.03,
+            "texte": " verra"
+          },
+          {
+            "debut": 170.03,
+            "fin": 170.17,
+            "texte": " ça"
+          },
+          {
+            "debut": 170.17,
+            "fin": 170.33,
+            "texte": " quand"
+          },
+          {
+            "debut": 170.33,
+            "fin": 170.51,
+            "texte": " on"
+          },
+          {
+            "debut": 170.51,
+            "fin": 170.75,
+            "texte": " aura"
+          },
+          {
+            "debut": 170.75,
+            "fin": 171.31,
+            "texte": " choisi"
+          },
+          {
+            "debut": 171.31,
+            "fin": 171.43,
+            "texte": " le"
+          },
+          {
+            "debut": 171.43,
+            "fin": 171.93,
+            "texte": " candidat."
+          }
+        ]
+      },
+      {
+        "debut": 172.45,
+        "fin": 174.57,
+        "texte": "D'accord, c'est tout pour moi.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 172.45,
+            "fin": 172.81,
+            "texte": " D"
+          },
+          {
+            "debut": 172.81,
+            "fin": 173.15,
+            "texte": "'accord,"
+          },
+          {
+            "debut": 173.65,
+            "fin": 173.75,
+            "texte": " c"
+          },
+          {
+            "debut": 173.75,
+            "fin": 173.83,
+            "texte": "'est"
+          },
+          {
+            "debut": 173.83,
+            "fin": 174.07,
+            "texte": " tout"
+          },
+          {
+            "debut": 174.07,
+            "fin": 174.33,
+            "texte": " pour"
+          },
+          {
+            "debut": 174.33,
+            "fin": 174.57,
+            "texte": " moi."
+          }
+        ]
+      },
+      {
+        "debut": 175.33,
+        "fin": 177.03,
+        "texte": "Parfait, merci Nomuna.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 175.33,
+            "fin": 175.97,
+            "texte": " Parfait,"
+          },
+          {
+            "debut": 176.29,
+            "fin": 176.55,
+            "texte": " merci"
+          },
+          {
+            "debut": 176.55,
+            "fin": 177.03,
+            "texte": " Nomuna."
+          }
+        ]
+      },
+      {
+        "debut": 177.39,
+        "fin": 180.65,
+        "texte": "On refait un point après les entretiens, vendredi 11.",
+        "locuteur": "Locuteur 1",
+        "mots": [
+          {
+            "debut": 177.39,
+            "fin": 177.51,
+            "texte": " On"
+          },
+          {
+            "debut": 177.51,
+            "fin": 177.89,
+            "texte": " refait"
+          },
+          {
+            "debut": 177.89,
+            "fin": 178.03,
+            "texte": " un"
+          },
+          {
+            "debut": 178.03,
+            "fin": 178.23,
+            "texte": " point"
+          },
+          {
+            "debut": 178.23,
+            "fin": 178.47,
+            "texte": " après"
+          },
+          {
+            "debut": 178.47,
+            "fin": 178.69,
+            "texte": " les"
+          },
+          {
+            "debut": 178.69,
+            "fin": 179.37,
+            "texte": " entretiens,"
+          },
+          {
+            "debut": 179.69,
+            "fin": 180.27,
+            "texte": " vendredi"
+          },
+          {
+            "debut": 180.27,
+            "fin": 180.65,
+            "texte": " 11."
+          }
+        ]
+      },
+      {
+        "debut": 181.41,
+        "fin": 184.17,
+        "texte": "Oui, vendredi 11, enfin de matinée.",
+        "locuteur": "Locuteur 2",
+        "mots": [
+          {
+            "debut": 181.41,
+            "fin": 181.75,
+            "texte": " Oui,"
+          },
+          {
+            "debut": 182.09,
+            "fin": 182.59,
+            "texte": " vendredi"
+          },
+          {
+            "debut": 182.59,
+            "fin": 182.93,
+            "texte": " 11,"
+          },
+          {
+            "debut": 183.19,
+            "fin": 183.49,
+            "texte": " enfin"
+          },
+          {
+            "debut": 183.49,
+            "fin": 183.65,
+            "texte": " de"
+          },
+          {
+            "debut": 183.65,
+            "fin": 184.17,
+            "texte": " matinée."
+          }
+        ]
+      }
+    ],
+    "noms_locuteurs": {
+      "Locuteur 1": "Faly",
+      "Locuteur 2": "Nomena"
+    },
+    "origine_noms": {
+      "Locuteur 1": "validation",
+      "Locuteur 2": "validation"
+    },
+    "corrections": 0
+  },
+  "compte_rendu": {
+    "contexte": "Règlement interne de l'agence de comptabilité",
+    "points_discutes": [
+      "Discussion sur la sélection des candidats pour le stage de comptabilité",
+      "Discussion sur l'organisation des entretiens",
+      "Discussion sur l'indemnité du stagiaire",
+      "Discussion sur les horaires du stagiaire",
+      "Discussion sur le tuteur du stagiaire",
+      "Discussion sur la date de début du stage",
+      "Discussion sur la réservation d'un ordinateur et un bureau pour le stagiaire",
+      "Discussion sur la préparation de la convention de stage avec l'université"
+    ],
+    "decisions": [
+      {
+        "description": "On retient les trois candidats pour les entretiens.",
+        "extrait_source": "Oui, on retient ces trois-là pour les entretiens."
+      },
+      {
+        "description": "On fait les entretiens en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi.",
+        "extrait_source": "On les fait en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi."
+      },
+      {
+        "description": "Le stagiaire commencera son stage le 15 janvier.",
+        "extrait_source": "Le 15 janvier."
+      },
+      {
+        "description": "La convention de stage sera préparée avec l'université.",
+        "extrait_source": "Il faudra aussi préparer la convention de stage avec l'université."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Nomuna appelle les trois candidats pour fixer les heures.",
+        "responsable": null,
+        "echeance": "2026-12-04",
+        "echeance_texte": "demain",
+        "extrait_source": "Nomuna, tu peux appeler les trois candidats demain pour fixer les heures."
+      },
+      {
+        "description": "Farli prépare les questions d'entretien pour lundi prochain.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Et les questions d'entretien, Farli, c'est toi qui les prépare ?"
+      },
+      {
+        "description": "Nomuna réserve un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier.",
+        "responsable": null,
+        "echeance": "2027-01-15",
+        "echeance_texte": "15 janvier",
+        "extrait_source": "Nomuna, tu peux réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier."
+      }
+    ]
+  },
+  "origine_compte_rendu": "modele",
+  "modele_llm": "qwen2.5:3b",
+  "duree_synthese": 436.59069819998695,
+  "exemple": false,
+  "valide": false
+}

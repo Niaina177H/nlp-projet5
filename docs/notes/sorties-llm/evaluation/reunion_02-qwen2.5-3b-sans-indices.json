@@ -1,0 +1,80 @@
+{
+  "reunion": "reunion_02",
+  "modele": "qwen2.5:3b",
+  "indices": false,
+  "transcription": "dialogue du scénario",
+  "duree_s": 447.8,
+  "genere_le": "2026-12-17T23:39:12",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Compte rendu de la réunion du 2 décembre 2026",
+    "points_discutes": [
+      "Budget : La journée aura lieu le samedi 19 décembre, de neuf heures à seize heures. Le budget est de 1,2 million d'ariary, avec une subvention de l'école et des revenus de la vente de tee-shirts. On a un groupe de musique qui coûterait 900 000 ariary, ce qui prendrait les trois quarts du budget. On décide de faire une scène ouverte à la place.",
+      "Programme : Le matin, des visites guidées des salles toutes les heures. L'après-midi, la scène ouverte. Et toute la journée, les stands des quatre filières : informatique, gestion, droit et tourisme.",
+      "Communication : Lalaina est désolée de ne pas pouvoir faire les affiches. Rado prendra sa place. La publication sur la page Facebook du BDE sera faite dans deux semaines. Miora contactera les anciens élèves.",
+      "Logistique : Rado a réservé les six tables pour les stands des filières auprès du club de théâtre. Il faut demander l'autorisation à l'administration pour l'amphi, et rapidement, car ils sont lents à répondre. La buvette sera discutée la semaine prochaine."
+    ],
+    "decisions": [
+      {
+        "description": "La journée aura lieu le samedi 19 décembre, de neuf heures à seize heures.",
+        "extrait_source": "Miora : Bonjour à tous, merci d'être venus. On a quatre points pour la journée portes ouvertes : le budget, le programme, la communication et la logistique. D'abord, j'ai vu l'administration hier : la journée aura lieu le samedi 19 décembre, de neuf heures à seize heures."
+      },
+      {
+        "description": "On fait une scène ouverte à la place du concert.",
+        "extrait_source": "Miora : Oui, c'est trop cher. On ne fait pas de concert. Rado : On pourrait faire une scène ouverte, à la place. Les étudiants qui jouent d'un instrument passent chacun leur tour. Ça ne coûte rien."
+      },
+      {
+        "description": "Lalaina prendra la place de Rado pour faire les affiches.",
+        "extrait_source": "Miora : Rado, tu peux reprendre les affiches ? Rado : Oui, je reprends. Je les fais pour lundi prochain."
+      },
+      {
+        "description": "La publication sur la page Facebook du BDE sera faite dans deux semaines.",
+        "extrait_source": "Miora : La publication sur la page Facebook du BDE, ça, je peux la faire. Je la publie dans deux semaines, comme ça c'est frais dans la tête des gens."
+      },
+      {
+        "description": "Miora contactera les anciens élèves.",
+        "extrait_source": "Tsiry : Miora, tu contactes les anciens ? Tu les connais mieux que nous."
+      },
+      {
+        "description": "Rado a réservé les six tables pour les stands des filières auprès du club de théâtre.",
+        "extrait_source": "Rado : Euh, pas moi, j'ai déjà les affiches. Tsiry : Moi, je ne connais personne à l'administration. Miora : Qui s'en occupe ? Rado : Euh, pas moi, j'ai déjà les affiches."
+      },
+      {
+        "description": "La buvette sera discutée la semaine prochaine.",
+        "extrait_source": "Miora : Qui s'en occupe ? Rado : Euh, pas moi, j'ai déjà les affiches. Tsiry : Moi, je ne connais personne à l'administration. Miora : Qui s'en occupe ? Rado : Euh, pas moi, j'ai déjà les affiches."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Rado fait les affiches pour lundi prochain.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Rado : Oui, je reprends. Je les fais pour lundi prochain."
+      },
+      {
+        "description": "Lalaina publie sur Facebook dans deux semaines.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Lalaina : Par contre, la publication sur la page Facebook du BDE, ça, je peux la faire. Je la publie dans deux semaines, comme ça c'est frais dans la tête des gens."
+      },
+      {
+        "description": "Miora contacte les anciens élèves.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Tsiry : Miora, tu contactes les anciens ? Tu les connais mieux que nous."
+      },
+      {
+        "description": "Rado réservé les six tables pour les stands des filières auprès du club de théâtre.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Rado : Euh, pas moi, j'ai déjà les affiches. Tsiry : Moi, je ne connais personne à l'administration. Miora : Qui s'en occupe ? Rado : Euh, pas moi, j'ai déjà les affiches."
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "reunion": "reunion_01",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "dialogue du scénario",
+  "duree_s": 335.1,
+  "genere_le": "2026-12-17T23:31:43",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Réunion de planification et de suivi du projet de transport en commun",
+    "points_discutes": [
+      "Dernier point, la démo",
+      "Problème de connexion Android",
+      "Design de l'interface",
+      "Paiement mobile",
+      "Mise à jour des arrêts dans la liste"
+    ],
+    "decisions": [
+      {
+        "description": "Fanja corrige le bug Android d'ici mercredi",
+        "extrait_source": "Fanja, tu peux corriger ce bug d'ici mercredi ?\nFanja : Oui, d'ici mercredi c'est faisable."
+      },
+      {
+        "description": "Hery fait les maquettes de l'écran d'accueil avant le 10 décembre",
+        "extrait_source": "Hery, tu peux les préparer avant le 10 décembre ?\nHery : Avant le 10 décembre, oui, pas de souci."
+      },
+      {
+        "description": "Le paiement mobile passe en version 2",
+        "extrait_source": "Le paiement mobile passe en version 2.\nFanja : Ça me va, ça me laisse du temps pour la stabilité."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Fanja corrige le bug Android d'ici mercredi",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Fanja, tu peux corriger ce bug d'ici mercredi ?\nFanja : Oui, d'ici mercredi c'est faisable."
+      },
+      {
+        "description": "Hery fait les maquettes de l'écran d'accueil avant le 10 décembre",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Hery, tu peux les préparer avant le 10 décembre ?\nHery : Avant le 10 décembre, oui, pas de souci."
+      }
+    ]
+  }
+}

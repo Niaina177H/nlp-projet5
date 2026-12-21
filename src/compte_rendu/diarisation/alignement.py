@@ -3,6 +3,10 @@
 Whisper découpe le texte en segments sans savoir qui parle. Un segment peut contenir deux
 locuteurs (« … d'ici mercredi ? Oui, c'est faisable. »). On attribue donc chaque mot au tour de
 parole qui le recouvre le plus, puis on recoupe les segments à chaque changement de locuteur.
+
+Whisper horodate des morceaux de mots : « c'est » arrive en « c » puis « 'est », « peut-être »
+en « peut » puis « -être ». Seul le premier morceau commence par une espace. Les morceaux d'un
+même mot reçoivent toujours le même locuteur, pour ne jamais couper un mot en deux.
 """
 
 from __future__ import annotations
@@ -40,6 +44,39 @@ def locuteur_de(debut: float, fin: float, tours: list[Tour]) -> int | None:
     return locuteur if ecart is not None and ecart <= ECART_MAX else None
 
 
+def mots_entiers(unites: list[Mot]) -> list[list[int]]:
+    """Indices des morceaux de chaque mot ; un mot commence par un morceau précédé d'une espace."""
+    mots: list[list[int]] = []
+    for i, unite in enumerate(unites):
+        if mots and not unite.texte[:1].isspace():
+            mots[-1].append(i)
+        else:
+            mots.append([i])
+    return mots
+
+
+def recoller(segments: list[Segment]) -> list[Segment]:
+    """Recolle un mot coupé entre deux segments.
+
+    Whisper ne coupe jamais un mot entre deux segments, mais une diarisation précédente a pu le
+    faire (« Les invitations, c » puis « 'est le plus sensible »). Sans cela, diariser à nouveau
+    une transcription garderait ces coupures.
+    """
+    resultat: list[Segment] = []
+    for segment in segments:
+        precedent = resultat[-1] if resultat else None
+        if (precedent and precedent.mots and segment.mots
+                and not segment.mots[0].texte[:1].isspace()):
+            resultat[-1] = precedent.model_copy(update={
+                "fin": segment.fin,
+                "texte": precedent.texte + segment.texte,
+                "mots": precedent.mots + segment.mots,
+            })
+        else:
+            resultat.append(segment)
+    return resultat
+
+
 def _combler(numeros: list[int | None]) -> list[int | None]:
     """Un mot sans locuteur prend celui du mot précédent, ou du suivant en début de liste."""
     resultat = list(numeros)
@@ -68,9 +105,14 @@ def attribuer_locuteurs(transcription: Transcription, tours: list[Tour]) -> Tran
         return etiquettes[numero]
 
     nouveaux: list[Segment] = []
-    for segment in transcription.segments:
+    for segment in recoller(transcription.segments):
         unites = segment.mots or [Mot(debut=segment.debut, fin=segment.fin, texte=segment.texte)]
-        numeros = _combler([locuteur_de(u.debut, u.fin, tours) for u in unites])
+        numeros: list[int | None] = [None] * len(unites)
+        for indices in mots_entiers(unites):
+            numero = locuteur_de(unites[indices[0]].debut, unites[indices[-1]].fin, tours)
+            for i in indices:
+                numeros[i] = numero
+        numeros = _combler(numeros)
 
         groupes: list[tuple[int | None, list[Mot]]] = []
         for unite, numero in zip(unites, numeros, strict=True):

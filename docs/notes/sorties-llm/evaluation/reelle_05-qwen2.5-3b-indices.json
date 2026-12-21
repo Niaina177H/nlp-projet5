@@ -1,0 +1,84 @@
+{
+  "reunion": "reelle_05",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "Whisper small",
+  "duree_s": 376.3,
+  "genere_le": "2026-12-19T00:28:38",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Planification et organisation d'une journée d'éducation écologique",
+    "points_discutes": [
+      "Proposer une date pour l'événement (le dimé)",
+      "Répartir les tâches (posters, activités, conférences)",
+      "Contacter le lycée pour l'événement",
+      "Organiser des conférences et activités",
+      "Imprimer des posters",
+      "Fournir des jeux de roule",
+      "Organiser une ferme locale"
+    ],
+    "decisions": [
+      {
+        "description": "Choisir une date pour l'événement",
+        "extrait_source": "Alors on doit commencer par choisir une date de l'événement qui ne sera pas le dimé parce que ça doit être dans trois semaines maximum, minimum, ça peut être le dimé."
+      },
+      {
+        "description": "Répartir les tâches",
+        "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Du coup on va devoir un peu se répartir les tâches, on avait parlé de posters, on avait parlé de petites activités, on avait parlé de conférences, il faut voir un peu qui veut prendre en charge."
+      },
+      {
+        "description": "Contacter le lycée pour l'événement",
+        "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Du coup je peux m'en charger puisque je connais."
+      },
+      {
+        "description": "Organiser des conférences et activités",
+        "extrait_source": "Au mieux en fait je pense que ce serait bien d'avoir les deux. Après il faut voir en fait si c'est possible avec le temps. La place que ça prendra parce que je pense que si on met les conférences ce serait bien de le faire le matin. Et que l'après-midi il y ait des activités parce que si on s'arrisse à être ré-barbatifs."
+      },
+      {
+        "description": "Imprimer des posters",
+        "extrait_source": "Il existe même des posters qui sont sur tissu ça peut le rémoindre pour le coup. Je m'occupe de regarder le prix je vous dis si c'est vraiment trop cher en tissu on les fait en papier basique prendre du papier recyclé."
+      },
+      {
+        "description": "Organiser un atelier pour les bénévoles",
+        "extrait_source": "Je pense que il faut juste que quelqu'un aille acheter on peut envoyer des bénévoles à les acheter et se faire un petit atelier pour créer tout le matériel un peu qu'on utilisera non donc envoyer les bénévoles."
+      },
+      {
+        "description": "Fournir une ferme locale",
+        "extrait_source": "Est-ce qu'il y a quelqu'un qui connaît qu'il y a une ferme aux alentours ?"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Contacter le lycée pour l'événement",
+        "responsable": "Locuteur 3",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Du coup je peux m'en charger puisque je connais."
+      },
+      {
+        "description": "Imprimer des posters",
+        "responsable": "Locuteur 1",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Je m'occupe de les imprimer pourquoi pas les imprimer dans une peut-être meilleure qualité qui nous coûtera un peu plus cher mais qu'on pourrait utiliser à chaque évènement."
+      },
+      {
+        "description": "Organiser un atelier pour les bénévoles",
+        "responsable": "Locuteur 1",
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Je pense que il faut juste que quelqu'un aille acheter on peut envoyer des bénévoles à les acheter et se faire un petit atelier pour créer tout le matériel un peu qu'on utilisera non donc envoyer les bénévoles."
+      },
+      {
+        "description": "Fournir des jeux de roule",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Du coup je pense que le premier chose à faire c'est surtout contacter le lycée pour savoir si c'est déjà possible de le faire là-bas. Du coup on va devoir un peu se répartir les tâches, on avait parlé de posters, on avait parlé de petites activités, on avait parlé de conférences, il faut voir un peu qui veut prendre en charge."
+      }
+    ]
+  }
+}

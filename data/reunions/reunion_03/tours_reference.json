@@ -1,0 +1,242 @@
+[
+ {
+  "debut": 0.6,
+  "fin": 11.68,
+  "locuteur": "Nirina",
+  "texte": "Bonjour Julie, merci de nous recevoir. Je vous présente Toky, qui va développer votre site. Aujourd'hui, on voudrait faire le point sur vos besoins, vous présenter le devis, et fixer les prochaines étapes."
+ },
+ {
+  "debut": 12.28,
+  "fin": 28.39,
+  "locuteur": "Julie",
+  "texte": "Bonjour. Oui, alors, notre site actuel a presque dix ans. Il n'est pas en HTTPS, il s'affiche mal sur les téléphones, et surtout, on ne peut pas vendre en ligne. Aujourd'hui, la moitié de nos clients nous écrivent sur WhatsApp pour commander de la vanille."
+ },
+ {
+  "debut": 28.99,
+  "fin": 32.19,
+  "locuteur": "Toky",
+  "texte": "D'accord. Et vous vendez à l'étranger aussi ?"
+ },
+ {
+  "debut": 32.79,
+  "fin": 37.17,
+  "locuteur": "Julie",
+  "texte": "Oui, de plus en plus. En France surtout, et un peu au Canada."
+ },
+ {
+  "debut": 37.77,
+  "fin": 53.4,
+  "locuteur": "Nirina",
+  "texte": "Alors, on a préparé deux options. Option A : un site WordPress, avec WooCommerce pour la boutique. Quatre millions huit cent mille ariary, livré en six semaines. Option B : un développement sur mesure, neuf millions cinq cent mille ariary, et environ trois mois."
+ },
+ {
+  "debut": 54.0,
+  "fin": 59.2,
+  "locuteur": "Julie",
+  "texte": "Neuf millions et demi… Le sur-mesure, c'est trop cher pour nous. On oublie l'option B."
+ },
+ {
+  "debut": 59.8,
+  "fin": 65.58,
+  "locuteur": "Toky",
+  "texte": "L'option A suffit largement pour votre catalogue. Vous avez combien de produits ?"
+ },
+ {
+  "debut": 66.18,
+  "fin": 71.37,
+  "locuteur": "Julie",
+  "texte": "Une quarantaine. La vanille en gousses, en poudre, l'extrait, les coffrets…"
+ },
+ {
+  "debut": 71.97,
+  "fin": 76.13,
+  "locuteur": "Nirina",
+  "texte": "Alors c'est parfait pour WordPress. Donc, on part sur l'option A ?"
+ },
+ {
+  "debut": 76.73,
+  "fin": 78.47,
+  "locuteur": "Julie",
+  "texte": "Oui, on part sur l'option A."
+ },
+ {
+  "debut": 79.07,
+  "fin": 82.46,
+  "locuteur": "Nirina",
+  "texte": "Avec six semaines, le site serait en ligne vers la fin janvier."
+ },
+ {
+  "debut": 83.06,
+  "fin": 87.63,
+  "locuteur": "Julie",
+  "texte": "Fin janvier, c'est bien. C'est juste avant les commandes de la Saint-Valentin."
+ },
+ {
+  "debut": 88.23,
+  "fin": 93.44,
+  "locuteur": "Toky",
+  "texte": "Pour le paiement en ligne, vous voulez la carte bancaire, le mobile money, ou les deux ?"
+ },
+ {
+  "debut": 94.04,
+  "fin": 99.31,
+  "locuteur": "Julie",
+  "texte": "Les deux. La carte surtout pour l'étranger, et le mobile money pour les clients d'ici."
+ },
+ {
+  "debut": 99.91,
+  "fin": 104.87,
+  "locuteur": "Toky",
+  "texte": "WooCommerce gère les deux, pas de problème. On active les deux, alors."
+ },
+ {
+  "debut": 105.47,
+  "fin": 108.86,
+  "locuteur": "Toky",
+  "texte": "Pour les langues, vous voulez le site en français seulement ?"
+ },
+ {
+  "debut": 109.46,
+  "fin": 117.28,
+  "locuteur": "Julie",
+  "texte": "Français et anglais, c'est indispensable pour l'export. Le malgache, j'aimerais bien aussi, mais… je ne sais pas encore si ça vaut le coût."
+ },
+ {
+  "debut": 117.88,
+  "fin": 124.25,
+  "locuteur": "Nirina",
+  "texte": "D'accord, donc français et anglais pour le lancement. Le malgache, on le garde en question ouverte."
+ },
+ {
+  "debut": 124.85,
+  "fin": 130.92,
+  "locuteur": "Toky",
+  "texte": "Pour le référencement, le SEO, il nous faudra de bons textes et de bonnes photos pour chaque produit."
+ },
+ {
+  "debut": 131.52,
+  "fin": 135.2,
+  "locuteur": "Nirina",
+  "texte": "Julie, vous pouvez nous envoyer les photos des produits et les textes ?"
+ },
+ {
+  "debut": 135.8,
+  "fin": 138.1,
+  "locuteur": "Julie",
+  "texte": "Oui, je vous les envoie vendredi prochain."
+ },
+ {
+  "debut": 138.7,
+  "fin": 141.58,
+  "locuteur": "Toky",
+  "texte": "Nirina, tu lui envoies le devis détaillé ?"
+ },
+ {
+  "debut": 142.18,
+  "fin": 144.88,
+  "locuteur": "Nirina",
+  "texte": "Oui, je vous l'envoie demain, pour signature."
+ },
+ {
+  "debut": 145.48,
+  "fin": 146.13,
+  "locuteur": "Julie",
+  "texte": "Parfait."
+ },
+ {
+  "debut": 146.73,
+  "fin": 151.37,
+  "locuteur": "Toky",
+  "texte": "Et pour les statistiques de visite, euh, vous avez déjà quelque chose ?"
+ },
+ {
+  "debut": 151.97,
+  "fin": 155.86,
+  "locuteur": "Julie",
+  "texte": "Oui, j'ai déjà créé un compte Google Analytics la semaine dernière."
+ },
+ {
+  "debut": 156.46,
+  "fin": 162.82,
+  "locuteur": "Toky",
+  "texte": "Super. Autre chose : il faudra acheter le nom de domaine, vanillemazava point mg."
+ },
+ {
+  "debut": 163.42,
+  "fin": 165.37,
+  "locuteur": "Julie",
+  "texte": "C'est vous qui le prenez, ou c'est nous ?"
+ },
+ {
+  "debut": 165.97,
+  "fin": 168.47,
+  "locuteur": "Nirina",
+  "texte": "Euh… ça dépend des contrats. On regardera."
+ },
+ {
+  "debut": 169.07,
+  "fin": 172.77,
+  "locuteur": "Toky",
+  "texte": "Et l'ancien site, qui a les codes d'accès de l'hébergement ?"
+ },
+ {
+  "debut": 173.37,
+  "fin": 175.09,
+  "locuteur": "Julie",
+  "texte": "C'est mon neveu qui l'avait fait."
+ },
+ {
+  "debut": 175.69,
+  "fin": 180.11,
+  "locuteur": "Nirina",
+  "texte": "Julie, vous pouvez récupérer les accès de l'ancien site auprès de lui ?"
+ },
+ {
+  "debut": 180.71,
+  "fin": 182.33,
+  "locuteur": "Julie",
+  "texte": "Oui, je lui demande."
+ },
+ {
+  "debut": 182.93,
+  "fin": 187.49,
+  "locuteur": "Nirina",
+  "texte": "Merci. On se revoit quand ? Je propose le jeudi 17 décembre."
+ },
+ {
+  "debut": 188.09,
+  "fin": 191.58,
+  "locuteur": "Julie",
+  "texte": "Jeudi 17, ça me va. Le matin, plutôt."
+ },
+ {
+  "debut": 192.18,
+  "fin": 199.28,
+  "locuteur": "Nirina",
+  "texte": "Jeudi 17 au matin, c'est noté. Toky, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ?"
+ },
+ {
+  "debut": 199.88,
+  "fin": 205.37,
+  "locuteur": "Toky",
+  "texte": "Oui, je la prépare pour la prochaine réunion, en français et en anglais."
+ },
+ {
+  "debut": 205.97,
+  "fin": 207.48,
+  "locuteur": "Julie",
+  "texte": "J'ai hâte de voir ça."
+ },
+ {
+  "debut": 208.08,
+  "fin": 225.55,
+  "locuteur": "Nirina",
+  "texte": "Alors je récapitule : on part sur l'option A, WordPress, en français et en anglais. Je vous envoie le devis demain, vous nous envoyez les photos et les textes vendredi prochain, et vous récupérez les accès de l'ancien site. Toky présente la maquette jeudi 17. Le nom de domaine et le malgache, on les reverra."
+ },
+ {
+  "debut": 226.15,
+  "fin": 228.43,
+  "locuteur": "Julie",
+  "texte": "C'est parfait. Merci à vous deux."
+ }
+]

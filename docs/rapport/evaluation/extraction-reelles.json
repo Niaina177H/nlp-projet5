@@ -1,0 +1,542 @@
+{
+  "corpus": "reelles",
+  "modele": "qwen2.5:3b",
+  "genere_le": "2026-12-19",
+  "systemes": {
+    "lexique": {
+      "libelle": "Lexique seul (baseline, sans LLM)",
+      "taches": {
+        "attendues": 16,
+        "produites": 33,
+        "appariees": 4,
+        "precision": 0.12121212121212122,
+        "rappel": 0.25,
+        "f1": 0.163265306122449
+      },
+      "decisions": {
+        "attendues": 18,
+        "produites": 1,
+        "appariees": 1,
+        "precision": 1.0,
+        "rappel": 0.05555555555555555,
+        "f1": 0.10526315789473684
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 1.0,
+      "echecs": 0,
+      "relu": {
+        "taches": {
+          "attendues": 16,
+          "produites": 33,
+          "appariees": 6,
+          "precision": 0.18181818181818182,
+          "rappel": 0.375,
+          "f1": 0.24489795918367344
+        },
+        "decisions": {
+          "attendues": 18,
+          "produites": 1,
+          "appariees": 1,
+          "precision": 1.0,
+          "rappel": 0.05555555555555555,
+          "f1": 0.10526315789473684
+        },
+        "responsable": {
+          "exact": 0,
+          "juste_vide": 4,
+          "manquant": 2,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 0,
+          "juste_vide": 6,
+          "manquant": 0,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reelle_02": {
+          "f1": 0.0,
+          "f1_relu": 0.4444444444444444,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reelle_03": {
+          "f1": 0.33333333333333337,
+          "f1_relu": 0.33333333333333337,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reelle_04": {
+          "f1": 0.0,
+          "f1_relu": 0.0,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reelle_05": {
+          "f1": 0.4615384615384615,
+          "f1_relu": 0.30769230769230765,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reelle_06": {
+          "f1": 0.0,
+          "f1_relu": 0.12500000000000003,
+          "duree_s": null,
+          "erreur": null
+        }
+      }
+    },
+    "llm-sans-indices": {
+      "libelle": "LLM, transcription seule",
+      "taches": {
+        "attendues": 16,
+        "produites": 14,
+        "appariees": 4,
+        "precision": 0.2857142857142857,
+        "rappel": 0.25,
+        "f1": 0.26666666666666666
+      },
+      "decisions": {
+        "attendues": 18,
+        "produites": 16,
+        "appariees": 4,
+        "precision": 0.25,
+        "rappel": 0.2222222222222222,
+        "f1": 0.23529411764705882
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 0.9666666666666667,
+      "echecs": 2,
+      "relu": {
+        "taches": {
+          "attendues": 16,
+          "produites": 14,
+          "appariees": 9,
+          "precision": 0.6428571428571429,
+          "rappel": 0.5625,
+          "f1": 0.6000000000000001
+        },
+        "decisions": {
+          "attendues": 18,
+          "produites": 16,
+          "appariees": 1,
+          "precision": 0.0625,
+          "rappel": 0.05555555555555555,
+          "f1": 0.058823529411764705
+        },
+        "responsable": {
+          "exact": 0,
+          "juste_vide": 6,
+          "manquant": 3,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 0,
+          "juste_vide": 9,
+          "manquant": 0,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reelle_02": {
+          "f1": 0.0,
+          "f1_relu": 0.8571428571428571,
+          "duree_s": 899.0,
+          "erreur": null
+        },
+        "reelle_03": {
+          "f1": 0.0,
+          "f1_relu": 0.33333333333333337,
+          "duree_s": 415.1,
+          "erreur": null
+        },
+        "reelle_04": {
+          "f1": null,
+          "f1_relu": null,
+          "duree_s": 1259.6,
+          "erreur": "Le LLM a renvoyé un compte rendu invalide : 1 validation error for CompteRendu\n  Invalid JSON: EOF while parsing a string at line 218 column 29 [type=json_invalid, input_value='{\\n  \"contexte\": \"Discus...scussion sur l\\'ajout d', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid\nDébut : {\n  \"contexte\": \"Discussion sur la sélection des films et des sujets pour une exposition cinématographique\",\n  \"points_discutes\": [\n    \"Proposition de mettre en al"
+        },
+        "reelle_05": {
+          "f1": 0.7272727272727272,
+          "f1_relu": 0.9090909090909091,
+          "duree_s": 423.6,
+          "erreur": null
+        },
+        "reelle_06": {
+          "f1": null,
+          "f1_relu": null,
+          "duree_s": 1099.5,
+          "erreur": "Le LLM a renvoyé un compte rendu invalide : 1 validation error for CompteRendu\n  Invalid JSON: EOF while parsing a string at line 37 column 11349 [type=json_invalid, input_value='{\\n  \"contexte\": \"Discus...ça aussi, il faut voir', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid\nDébut : {\n  \"contexte\": \"Discussion générale sur les tâches à effectuer pour un événement\",\n  \"points_discutes\": [\n    \"Localiser la salle et comprendre son fonctionnement"
+        }
+      }
+    },
+    "llm-sans-indices+completion": {
+      "libelle": "LLM, transcription seule + complétion",
+      "taches": {
+        "attendues": 16,
+        "produites": 14,
+        "appariees": 4,
+        "precision": 0.2857142857142857,
+        "rappel": 0.25,
+        "f1": 0.26666666666666666
+      },
+      "decisions": {
+        "attendues": 18,
+        "produites": 16,
+        "appariees": 4,
+        "precision": 0.25,
+        "rappel": 0.2222222222222222,
+        "f1": 0.23529411764705882
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 0.9666666666666667,
+      "echecs": 2,
+      "relu": {
+        "taches": {
+          "attendues": 16,
+          "produites": 14,
+          "appariees": 9,
+          "precision": 0.6428571428571429,
+          "rappel": 0.5625,
+          "f1": 0.6000000000000001
+        },
+        "decisions": {
+          "attendues": 18,
+          "produites": 16,
+          "appariees": 1,
+          "precision": 0.0625,
+          "rappel": 0.05555555555555555,
+          "f1": 0.058823529411764705
+        },
+        "responsable": {
+          "exact": 0,
+          "juste_vide": 6,
+          "manquant": 3,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 0,
+          "juste_vide": 9,
+          "manquant": 0,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reelle_02": {
+          "f1": 0.0,
+          "f1_relu": 0.8571428571428571,
+          "duree_s": 899.0,
+          "erreur": null
+        },
+        "reelle_03": {
+          "f1": 0.0,
+          "f1_relu": 0.33333333333333337,
+          "duree_s": 415.1,
+          "erreur": null
+        },
+        "reelle_04": {
+          "f1": null,
+          "f1_relu": null,
+          "duree_s": 1259.6,
+          "erreur": "Le LLM a renvoyé un compte rendu invalide : 1 validation error for CompteRendu\n  Invalid JSON: EOF while parsing a string at line 218 column 29 [type=json_invalid, input_value='{\\n  \"contexte\": \"Discus...scussion sur l\\'ajout d', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid\nDébut : {\n  \"contexte\": \"Discussion sur la sélection des films et des sujets pour une exposition cinématographique\",\n  \"points_discutes\": [\n    \"Proposition de mettre en al"
+        },
+        "reelle_05": {
+          "f1": 0.7272727272727272,
+          "f1_relu": 0.9090909090909091,
+          "duree_s": 423.6,
+          "erreur": null
+        },
+        "reelle_06": {
+          "f1": null,
+          "f1_relu": null,
+          "duree_s": 1099.5,
+          "erreur": "Le LLM a renvoyé un compte rendu invalide : 1 validation error for CompteRendu\n  Invalid JSON: EOF while parsing a string at line 37 column 11349 [type=json_invalid, input_value='{\\n  \"contexte\": \"Discus...ça aussi, il faut voir', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid\nDébut : {\n  \"contexte\": \"Discussion générale sur les tâches à effectuer pour un événement\",\n  \"points_discutes\": [\n    \"Localiser la salle et comprendre son fonctionnement"
+        }
+      }
+    },
+    "llm": {
+      "libelle": "LLM + indices du lexique",
+      "taches": {
+        "attendues": 16,
+        "produites": 27,
+        "appariees": 4,
+        "precision": 0.14814814814814814,
+        "rappel": 0.25,
+        "f1": 0.18604651162790697
+      },
+      "decisions": {
+        "attendues": 18,
+        "produites": 27,
+        "appariees": 7,
+        "precision": 0.25925925925925924,
+        "rappel": 0.3888888888888889,
+        "f1": 0.3111111111111111
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 1,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 1,
+        "voix_juste": 2,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 0.7777777777777778,
+      "echecs": 0,
+      "relu": {
+        "taches": {
+          "attendues": 16,
+          "produites": 27,
+          "appariees": 9,
+          "precision": 0.3333333333333333,
+          "rappel": 0.5625,
+          "f1": 0.4186046511627907
+        },
+        "decisions": {
+          "attendues": 18,
+          "produites": 27,
+          "appariees": 4,
+          "precision": 0.14814814814814814,
+          "rappel": 0.2222222222222222,
+          "f1": 0.17777777777777776
+        },
+        "responsable": {
+          "exact": 0,
+          "juste_vide": 3,
+          "manquant": 3,
+          "faux": 0,
+          "invente": 1,
+          "voix_juste": 2,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 0,
+          "juste_vide": 9,
+          "manquant": 0,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reelle_02": {
+          "f1": 0.0,
+          "f1_relu": 0.8571428571428571,
+          "duree_s": 250.6,
+          "erreur": null
+        },
+        "reelle_03": {
+          "f1": 0.2857142857142857,
+          "f1_relu": 0.0,
+          "duree_s": 358.3,
+          "erreur": null
+        },
+        "reelle_04": {
+          "f1": 0.0,
+          "f1_relu": 0.5,
+          "duree_s": 280.0,
+          "erreur": null
+        },
+        "reelle_05": {
+          "f1": 0.6,
+          "f1_relu": 0.6,
+          "duree_s": 376.3,
+          "erreur": null
+        },
+        "reelle_06": {
+          "f1": 0.0,
+          "f1_relu": 0.26666666666666666,
+          "duree_s": 435.9,
+          "erreur": null
+        }
+      }
+    },
+    "llm+completion": {
+      "libelle": "LLM + indices + complétion",
+      "taches": {
+        "attendues": 16,
+        "produites": 27,
+        "appariees": 4,
+        "precision": 0.14814814814814814,
+        "rappel": 0.25,
+        "f1": 0.18604651162790697
+      },
+      "decisions": {
+        "attendues": 18,
+        "produites": 27,
+        "appariees": 7,
+        "precision": 0.25925925925925924,
+        "rappel": 0.3888888888888889,
+        "f1": 0.3111111111111111
+      },
+      "responsable": {
+        "exact": 0,
+        "juste_vide": 1,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 1,
+        "voix_juste": 2,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 0,
+        "juste_vide": 4,
+        "manquant": 0,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 0.7777777777777778,
+      "echecs": 0,
+      "relu": {
+        "taches": {
+          "attendues": 16,
+          "produites": 27,
+          "appariees": 9,
+          "precision": 0.3333333333333333,
+          "rappel": 0.5625,
+          "f1": 0.4186046511627907
+        },
+        "decisions": {
+          "attendues": 18,
+          "produites": 27,
+          "appariees": 4,
+          "precision": 0.14814814814814814,
+          "rappel": 0.2222222222222222,
+          "f1": 0.17777777777777776
+        },
+        "responsable": {
+          "exact": 0,
+          "juste_vide": 3,
+          "manquant": 3,
+          "faux": 0,
+          "invente": 1,
+          "voix_juste": 2,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 0,
+          "juste_vide": 9,
+          "manquant": 0,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reelle_02": {
+          "f1": 0.0,
+          "f1_relu": 0.8571428571428571,
+          "duree_s": 250.6,
+          "erreur": null
+        },
+        "reelle_03": {
+          "f1": 0.2857142857142857,
+          "f1_relu": 0.0,
+          "duree_s": 358.3,
+          "erreur": null
+        },
+        "reelle_04": {
+          "f1": 0.0,
+          "f1_relu": 0.5,
+          "duree_s": 280.0,
+          "erreur": null
+        },
+        "reelle_05": {
+          "f1": 0.6,
+          "f1_relu": 0.6,
+          "duree_s": 376.3,
+          "erreur": null
+        },
+        "reelle_06": {
+          "f1": 0.0,
+          "f1_relu": 0.26666666666666666,
+          "duree_s": 435.9,
+          "erreur": null
+        }
+      }
+    }
+  }
+}

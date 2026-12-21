@@ -51,6 +51,38 @@ def test_segment_coupe_au_changement_de_locuteur():
     assert resultat.texte == "Tu peux d'ici mercredi ? Oui."
 
 
+def test_un_mot_n_est_jamais_coupe_entre_deux_locuteurs():
+    # Whisper horodate « c'est » en deux morceaux ; la frontière du tour tombe entre les deux.
+    t = _transcription([
+        Segment(
+            debut=0.0, fin=3.0, texte="Bon, c'est peut-être ça.",
+            mots=_mots((0.0, 0.8, " Bon,"), (0.8, 0.9, " c"), (0.9, 1.5, "'est"),
+                       (1.4, 2.0, " peut"), (2.0, 3.0, "-être ça.")),
+        )
+    ])
+    tours = [Tour(0.0, 1.0, locuteur=0), Tour(1.0, 3.0, locuteur=1)]
+    resultat = attribuer_locuteurs(t, tours)
+
+    # Seul « c » tombe dans le premier tour ; « c'est » recouvre surtout le second et le suit.
+    assert [(s.locuteur, s.texte) for s in resultat.segments] == [
+        ("Locuteur 1", "Bon,"),
+        ("Locuteur 2", "c'est peut-être ça."),
+    ]
+    assert resultat.texte == "Bon, c'est peut-être ça."
+
+
+def test_diariser_a_nouveau_recolle_les_mots_coupes():
+    # Une diarisation précédente a coupé « c'est » entre deux segments.
+    t = _transcription([
+        Segment(debut=0.0, fin=1.0, texte="Bon, c", locuteur="Locuteur 1",
+                mots=_mots((0.0, 0.8, " Bon,"), (0.8, 1.0, " c"))),
+        Segment(debut=1.0, fin=2.0, texte="'est ça.", locuteur="Locuteur 2",
+                mots=_mots((1.0, 1.4, "'est"), (1.4, 2.0, " ça."))),
+    ])
+    resultat = attribuer_locuteurs(t, [Tour(0.0, 2.0, locuteur=0)])
+    assert [(s.locuteur, s.texte) for s in resultat.segments] == [("Locuteur 1", "Bon, c'est ça.")]
+
+
 def test_etiquettes_dans_l_ordre_d_apparition():
     t = _transcription([
         Segment(debut=0, fin=1, texte="A"), Segment(debut=1, fin=2, texte="B"),

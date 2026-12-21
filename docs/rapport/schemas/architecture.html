@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Architecture</title>
+<style>
+  @font-face { font-family: "plex-sans"; src: url("../../../app/static/polices/IBMPlexSans-Regular.ttf"); }
+  @font-face { font-family: "plex-sans"; font-weight: 600; src: url("../../../app/static/polices/IBMPlexSans-SemiBold.ttf"); }
+  @font-face { font-family: "plex-serif"; src: url("../../../app/static/polices/IBMPlexSerif-Regular.ttf"); }
+  :root {
+    --encre: #1B2330; --gris: #5A6575; --gris-clair: #8B95A3; --filet: #D9DEE6;
+    --bleu: #2443A6; --jaune: #FFF4C2; --vert: #E3F7E7; --rose-texte: #7A1235; --fond: #F6F7F9;
+  }
+  body { margin: 0; background: white; }
+  #schema { position: relative; width: 1600px; height: 860px; background: white;
+            font-family: "plex-sans", sans-serif; color: var(--encre); }
+  .titre { position: absolute; left: 30px; top: 22px; font-family: "plex-serif", serif;
+           font-size: 30px; }
+  .sous-titre { position: absolute; left: 30px; top: 66px; font-size: 16px; color: var(--gris); }
+  .zone { position: absolute; border: 1.5px dashed var(--gris-clair); border-radius: 14px; }
+  .zone-nom { position: absolute; top: -12px; left: 18px; background: white; padding: 0 8px;
+              font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--gris); }
+  .boite { position: absolute; box-sizing: border-box; border: 1.5px solid var(--filet);
+           border-radius: 10px; background: white; padding: 12px 14px; }
+  .boite.traitement { border-top: 5px solid var(--bleu); }
+  .boite.humain { background: var(--jaune); border-color: #EBD98A; }
+  .boite.automate { background: var(--vert); border-color: #A9D9B3; }
+  .boite.donnees { background: var(--fond); }
+  .num { display: inline-block; min-width: 22px; height: 22px; border-radius: 11px;
+         background: var(--bleu); color: white; font-size: 13px; font-weight: 600;
+         text-align: center; line-height: 22px; margin-right: 6px; }
+  h3 { margin: 0 0 6px; font-size: 18px; font-weight: 600; }
+  p { margin: 0; font-size: 14px; line-height: 1.38; color: var(--gris); }
+  p b { color: var(--encre); font-weight: 600; }
+  .sous { display: flex; gap: 8px; margin-top: 8px; }
+  .sous div { flex: 1; border: 1px solid var(--filet); border-radius: 8px; padding: 7px 8px;
+              font-size: 13px; line-height: 1.3; color: var(--gris); background: white; }
+  .sous div b { display: block; color: var(--encre); font-weight: 600; margin-bottom: 2px; }
+  .gardefous { font-size: 13.5px; line-height: 1.45; color: var(--gris); }
+  .gardefous li { margin-bottom: 3px; }
+  .gardefous ul { margin: 6px 0 0; padding-left: 18px; }
+  svg { position: absolute; left: 0; top: 0; }
+  .etiquette { font-size: 13px; fill: var(--gris); font-family: "plex-sans", sans-serif; }
+</style>
+</head>
+<body>
+<div id="schema">
+  <div class="titre">Architecture du système</div>
+  <div class="sous-titre">Tout tourne sur la machine (PC à 2 cœurs, 8 Go de RAM, sans GPU) : chaque service n'écoute que sur 127.0.0.1, rien n'est envoyé en ligne.</div>
+
+  <div class="zone" style="left:16px; top:112px; width:1568px; height:226px;"><span class="zone-nom">Traitement de l'audio</span></div>
+  <div class="zone" style="left:16px; top:372px; width:1568px; height:196px;"><span class="zone-nom">Relecture humaine</span></div>
+  <div class="zone" style="left:16px; top:602px; width:1568px; height:236px;"><span class="zone-nom">Automatisation et suivi</span></div>
+
+  <!-- Ligne 1 : traitement -->
+  <div class="boite donnees" style="left:36px; top:140px; width:200px; height:176px;">
+    <h3>Audio</h3>
+    <p>Enregistrement de la réunion (WAV, MP3, M4A…), lu en mono 16 kHz avec PyAV.</p>
+  </div>
+  <div class="boite traitement" style="left:286px; top:140px; width:290px; height:176px;">
+    <h3><span class="num">1</span>Transcription</h3>
+    <p><b>faster-whisper</b>, modèle « small », calcul int8 sur le processeur, 3 threads. Texte horodaté mot par mot.</p>
+  </div>
+  <div class="boite traitement" style="left:626px; top:140px; width:330px; height:176px;">
+    <h3><span class="num">2</span>Locuteurs</h3>
+    <p><b>sherpa-onnx</b> : segmentation pyannote 3.0, empreintes de voix CAM++, regroupement. Chaque mot reçoit le locuteur qui parle à cet instant.</p>
+  </div>
+  <div class="boite traitement" style="left:1006px; top:140px; width:558px; height:176px;">
+    <h3><span class="num">3</span>Compte rendu et tâches</h3>
+    <div class="sous">
+      <div><b>Lexique</b>repère les phrases de décision, de tâche, d'échéance (indices)</div>
+      <div><b>LLM local</b>Ollama, qwen2.5:3b, sortie JSON contrainte par le schéma Pydantic</div>
+      <div><b>Complétion</b>dates et responsables tirés du seul passage cité</div>
+    </div>
+  </div>
+
+  <!-- Ligne 2 : relecture -->
+  <div class="boite donnees" style="left:36px; top:398px; width:540px; height:150px;">
+    <h3>Garde-fous</h3>
+    <ul class="gardefous">
+      <li>adresses non locales et modèles « -cloud » refusés par la configuration ;</li>
+      <li>Whisper et le LLM jamais en mémoire en même temps ;</li>
+      <li>responsable ou échéance non dits : <b>null</b>, jamais devinés.</li>
+    </ul>
+  </div>
+  <div class="boite donnees" style="left:626px; top:398px; width:330px; height:150px;">
+    <h3>Export</h3>
+    <p>Compte rendu validé en <b>PDF</b> ou en <b>Markdown</b>, avec les mêmes surligneurs que l'interface.</p>
+  </div>
+  <div class="boite humain" style="left:1006px; top:398px; width:558px; height:150px;">
+    <h3><span class="num">4</span>Validation dans Streamlit</h3>
+    <p>L'utilisateur relit la transcription et le compte rendu : passages cités surlignés (jaune décision, vert tâche, rose manque), prénoms des locuteurs, champs corrigés, puis validation.</p>
+  </div>
+
+  <!-- Ligne 3 : automatisation -->
+  <div class="boite donnees" style="left:36px; top:640px; width:200px; height:170px;">
+    <h3>Suivi des tâches</h3>
+    <p>Page Streamlit : en retard, dans les 7 jours, plus tard, sans échéance ; statut modifiable.</p>
+  </div>
+  <div class="boite donnees" style="left:286px; top:640px; width:290px; height:170px;">
+    <h3>SQLite</h3>
+    <p>Tables <b>reunions</b>, <b>taches</b>, <b>signalements</b>, définies par un seul fichier schema.sql.</p>
+  </div>
+  <div class="boite traitement" style="left:626px; top:640px; width:330px; height:170px;">
+    <h3>API locale</h3>
+    <p><b>FastAPI</b> sur 127.0.0.1:8765, seule à écrire dans la base. Valide le JSON avec les modèles de l'application ; refuse une réunion déjà enregistrée (409).</p>
+  </div>
+  <div class="boite automate" style="left:1006px; top:640px; width:558px; height:170px;">
+    <h3><span class="num">5</span>Workflows n8n</h3>
+    <div class="sous">
+      <div><b>Enregistrement</b>Webhook POST /webhook/taches → POST /reunions → réponse à l'application</div>
+      <div><b>Rappel des échéances</b>chaque jour à 8 h : GET /echeances → POST /signalements, une fois par tâche et par motif</div>
+    </div>
+  </div>
+
+  <svg width="1600" height="860" viewBox="0 0 1600 860">
+    <defs>
+      <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="#1B2330"/>
+      </marker>
+    </defs>
+    <g stroke="#1B2330" stroke-width="2" fill="none" marker-end="url(#fleche)">
+      <line x1="238" y1="228" x2="282" y2="228"/>
+      <line x1="578" y1="228" x2="622" y2="228"/>
+      <line x1="958" y1="228" x2="1002" y2="228"/>
+      <line x1="1285" y1="318" x2="1285" y2="394"/>
+      <line x1="1004" y1="473" x2="960" y2="473"/>
+      <line x1="1285" y1="550" x2="1285" y2="636"/>
+      <line x1="1004" y1="725" x2="960" y2="725"/>
+      <line x1="624" y1="725" x2="580" y2="725"/>
+      <line x1="284" y1="725" x2="240" y2="725"/>
+    </g>
+    <text class="etiquette" x="1295" y="362">compte rendu proposé</text>
+    <text class="etiquette" x="1295" y="598">tâches validées (JSON)</text>
+  </svg>
+</div>
+</body>
+</html>

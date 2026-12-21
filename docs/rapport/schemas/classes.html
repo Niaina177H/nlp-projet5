@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Diagramme de classes</title>
+<style>
+  @font-face { font-family: "plex-sans"; src: url("../../../app/static/polices/IBMPlexSans-Regular.ttf"); }
+  @font-face { font-family: "plex-sans"; font-weight: 600; src: url("../../../app/static/polices/IBMPlexSans-SemiBold.ttf"); }
+  @font-face { font-family: "plex-serif"; src: url("../../../app/static/polices/IBMPlexSerif-Regular.ttf"); }
+  :root { --encre: #1B2330; --gris: #5A6575; --filet: #9AA4B2; --bleu: #2443A6; --fond: #F6F7F9;
+          --vert: #E3F7E7; }
+  body { margin: 0; background: white; }
+  #schema { position: relative; width: 1500px; height: 1060px; background: white;
+            font-family: "plex-sans", sans-serif; color: var(--encre); }
+  .titre { position: absolute; left: 30px; top: 22px; font-family: "plex-serif", serif; font-size: 30px; }
+  .sous-titre { position: absolute; left: 30px; top: 66px; font-size: 16px; color: var(--gris); width: 1440px; }
+  .classe { position: absolute; box-sizing: border-box; border: 1.6px solid var(--encre);
+            background: white; font-size: 14.5px; }
+  .classe .nom { background: #EEF1F8; border-bottom: 1.6px solid var(--encre); padding: 7px 10px;
+                 text-align: center; font-weight: 600; font-size: 17px; }
+  .classe .nom small { display: block; font-weight: 400; font-size: 12.5px; color: var(--gris); }
+  .classe.base .nom { background: var(--vert); }
+  .classe ul { list-style: none; margin: 0; padding: 7px 10px; line-height: 1.5; }
+  .classe li span { color: var(--gris); }
+  svg { position: absolute; left: 0; top: 0; }
+  .mult { font-size: 14px; fill: var(--encre); font-family: "plex-sans", sans-serif; }
+  .legende { position: absolute; left: 30px; top: 990px; font-size: 14px; color: var(--gris); }
+  .pastille { display: inline-block; width: 14px; height: 14px; border: 1.4px solid var(--encre);
+              vertical-align: -2px; margin: 0 6px 0 18px; }
+</style>
+</head>
+<body>
+<div id="schema">
+  <div class="titre">Diagramme de classes</div>
+  <div class="sous-titre">Modèles Pydantic de schemas.py : toute donnée qui passe d'une étape à l'autre est validée par eux. Une réunion est enregistrée en JSON après chaque étape ; les tâches validées vont en base SQLite.</div>
+
+  <div class="classe" id="c-reunion" style="left:560px; top:120px; width:380px;">
+    <div class="nom">Reunion</div>
+    <ul>
+      <li>identifiant : str</li>
+      <li>titre : str</li>
+      <li>date_reunion : date <span>[0..1]</span></li>
+      <li>participants : list[str]</li>
+      <li>fichier_audio : str <span>[0..1]</span></li>
+      <li>modele_llm : str <span>[0..1]</span></li>
+      <li>valide : bool</li>
+    </ul>
+  </div>
+
+  <div class="classe" id="c-transcription" style="left:40px; top:430px; width:400px;">
+    <div class="nom">Transcription</div>
+    <ul>
+      <li>modele : str</li>
+      <li>langue : str</li>
+      <li>duree_audio : float</li>
+      <li>duree_traitement : float <span>[0..1]</span></li>
+      <li>duree_diarisation : float <span>[0..1]</span></li>
+      <li>noms_locuteurs : dict[str, str]</li>
+      <li>origine_noms : dict[str, OrigineNom]</li>
+    </ul>
+  </div>
+
+  <div class="classe" id="c-segment" style="left:40px; top:780px; width:190px;">
+    <div class="nom">Segment</div>
+    <ul>
+      <li>debut : float</li>
+      <li>fin : float</li>
+      <li>texte : str</li>
+      <li>locuteur : str <span>[0..1]</span></li>
+    </ul>
+  </div>
+
+  <div class="classe" id="c-mot" style="left:300px; top:780px; width:150px;">
+    <div class="nom">Mot</div>
+    <ul>
+      <li>debut : float</li>
+      <li>fin : float</li>
+      <li>texte : str</li>
+    </ul>
+  </div>
+
+  <div class="classe" id="c-cr" style="left:820px; top:430px; width:330px;">
+    <div class="nom">CompteRendu</div>
+    <ul>
+      <li>contexte : str</li>
+      <li>points_discutes : list[str]</li>
+    </ul>
+  </div>
+
+  <div class="classe" id="c-decision" style="left:560px; top:700px; width:300px;">
+    <div class="nom">Decision</div>
+    <ul>
+      <li>description : str</li>
+      <li>extrait_source : str <span>[0..1]</span></li>
+    </ul>
+  </div>
+
+  <div class="classe" id="c-tache" style="left:930px; top:660px; width:330px;">
+    <div class="nom">Tache</div>
+    <ul>
+      <li>description : str</li>
+      <li>responsable : str <span>[0..1]</span></li>
+      <li>echeance : date <span>[0..1]</span></li>
+      <li>echeance_texte : str <span>[0..1]</span></li>
+      <li>extrait_source : str <span>[0..1]</span></li>
+      <li>statut : str <span>(en base)</span></li>
+    </ul>
+  </div>
+
+  <div class="classe base" id="c-signalement" style="left:1300px; top:700px; width:170px;">
+    <div class="nom">Signalement<small>table SQLite</small></div>
+    <ul>
+      <li>type : proche | retard</li>
+      <li>signale_le : datetime</li>
+    </ul>
+  </div>
+
+  <svg id="liens" width="1500" height="1060" viewBox="0 0 1500 1060">
+    <defs>
+      <marker id="losange" viewBox="0 0 20 12" refX="0" refY="6" markerWidth="20" markerHeight="12" orient="auto">
+        <path d="M0,6 L10,0 L20,6 L10,12 z" fill="#1B2330"/>
+      </marker>
+    </defs>
+  </svg>
+  <script>
+    // Liens tracés d'après la position réelle des boîtes : les losanges touchent toujours le bord.
+    const NS = "http://www.w3.org/2000/svg", svg = document.getElementById("liens");
+    const ref = document.getElementById("schema").getBoundingClientRect();
+    function boite(id) {
+      const b = document.getElementById(id).getBoundingClientRect();
+      return { l: b.left - ref.left, t: b.top - ref.top, r: b.right - ref.left, b: b.bottom - ref.top };
+    }
+    function texte(x, y, t, ancre) {
+      const e = document.createElementNS(NS, "text");
+      e.setAttribute("x", x); e.setAttribute("y", y); e.setAttribute("class", "mult");
+      if (ancre) e.setAttribute("text-anchor", ancre);
+      e.textContent = t; svg.appendChild(e);
+    }
+    function trait(points, composition) {
+      const e = document.createElementNS(NS, "polyline");
+      e.setAttribute("points", points.map(p => p.join(",")).join(" "));
+      e.setAttribute("fill", "none"); e.setAttribute("stroke", "#1B2330"); e.setAttribute("stroke-width", "1.8");
+      if (composition) e.setAttribute("marker-start", "url(#losange)");
+      svg.appendChild(e);
+    }
+    // Composition verticale : du bas du tout (x = xTout) au haut de la partie (x = xPartie).
+    function versLeBas(tout, xTout, partie, xPartie, multTout, multPartie) {
+      const y0 = tout.b, y1 = partie.t, ym = Math.round((y0 + 36 + y1) / 2) + 6;
+      trait(xTout === xPartie ? [[xTout, y0], [xPartie, y1]]
+                              : [[xTout, y0], [xTout, ym], [xPartie, ym], [xPartie, y1]], true);
+      texte(xTout - 12, y0 + 30, multTout, "end");
+      texte(xPartie + 8, y1 - 8, multPartie);
+    }
+    document.fonts.ready.then(() => {
+    const R = boite("c-reunion"), T = boite("c-transcription"), S = boite("c-segment"), M = boite("c-mot"),
+          C = boite("c-cr"), D = boite("c-decision"), Ta = boite("c-tache"), Si = boite("c-signalement");
+    versLeBas(R, R.l + 80, T, T.l + 200, "1", "0..1");
+    versLeBas(R, R.r - 80, C, C.l + 165, "1", "0..1");
+    versLeBas(T, S.l + 95, S, S.l + 95, "1", "1..*");
+    versLeBas(C, C.l + 80, D, D.l + 150, "1", "0..*");
+    versLeBas(C, C.l + 260, Ta, C.l + 260, "1", "0..*");
+    // Segment -> Mot (horizontal)
+    const yM = S.t + 62;
+    trait([[S.r, yM], [M.l, yM]], true);
+    texte(S.r + 4, yM - 12, "1");
+    texte(M.l - 6, yM + 22, "0..*", "end");
+    // Tache -> Signalement (association simple)
+    const yS = Si.t + 60;
+    trait([[Ta.r, yS], [Si.l, yS]], false);
+    texte(Ta.r + 5, yS - 8, "1");
+    texte(Si.l - 5, yS + 22, "0..2", "end");
+    });
+  </script>
+
+  <div class="legende">Losange plein : composition (la partie n'existe pas sans le tout).
+    <span class="pastille" style="background:#EEF1F8"></span>JSON dans data/sorties/&lt;id&gt;/reunion.json
+    <span class="pastille" style="background:#E3F7E7"></span>base SQLite seulement (reunions, taches et signalements y sont enregistrés après validation)</div>
+</div>
+</body>
+</html>

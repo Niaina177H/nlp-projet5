@@ -1,0 +1,480 @@
+{
+  "consigne": "Pour chaque élément produit (tâche ou décision), indiquer dans « annotation » le rang (à partir de 0) de l'élément annoté du même genre qui désigne la même action à faire ou la même décision, ou null s'il n'y en a pas. Ignorer le responsable, la date et le niveau de détail ; un élément trop général (« répartir les tâches ») ne correspond à rien. Plusieurs éléments produits peuvent désigner le même élément annoté. Les extraits produits viennent d'une transcription automatique, avec ses erreurs.",
+  "reunions": {
+    "reunion_01": {
+      "taches_annotees": [
+        "Corriger le bug de connexion sur Android 12 (extrait : Fanja, tu peux corriger ce bug d'ici mercredi ?)",
+        "Préparer les maquettes de l'écran d'accueil (extrait : Hery, tu peux les préparer avant le 10 décembre ?)",
+        "Envoyer au client l'invitation à la démo, avec l'ordre du jour (extrait : Oui, je l'envoie aujourd'hui, avec l'ordre du jour.)",
+        "Mettre à jour la liste des arrêts (extrait : Oui, quelqu'un devra mettre à jour la liste des arrêts.)"
+      ],
+      "decisions_annotees": [
+        "Le paiement mobile est retiré de la version 1.2 et reporté à la version 2 (extrait : Donc on sort le paiement mobile de la version 1.2. C'est décidé, on le garde pour la version 2.)"
+      ],
+      "taches": [
+        {
+          "description": "Fanja corrige le bug Android d'ici mercredi",
+          "extrait_source": null,
+          "annotation": 0
+        },
+        {
+          "description": "Andry envoie l'invitation au client",
+          "extrait_source": null,
+          "annotation": 2
+        },
+        {
+          "description": "Fanja fait les maquettes avant le 10 décembre",
+          "extrait_source": null,
+          "annotation": 1
+        },
+        {
+          "description": "Tu peux les préparer avant le 10 décembre.",
+          "extrait_source": "Tu peux les préparer avant le 10 décembre.",
+          "annotation": 1
+        },
+        {
+          "description": "Ça, FANJA, tu peux corriger ce bug d'ici mercredi.",
+          "extrait_source": "Ça, FANJA, tu peux corriger ce bug d'ici mercredi.",
+          "annotation": 0
+        }
+      ],
+      "decisions": [
+        {
+          "description": "C'est décidé.",
+          "extrait_source": "C'est décidé.",
+          "annotation": null
+        },
+        {
+          "description": "Fanja fait les maquettes avant le 10 décembre",
+          "extrait_source": "Oui, d'ici mercredi, c'est faisable. Et IEM, j'avais une idée. Refaire toute l'interface en mode sombre avant la démo. Ça ferait plus moderne. Tu peux les préparer avant le 10 décembre.",
+          "annotation": null
+        },
+        {
+          "description": "Fanja corrige le bug Android d'ici mercredi",
+          "extrait_source": "Et les 15% qui restent. Ou, revenons au bug. Ça, FANJA, tu peux corriger ce bug d'ici mercredi.",
+          "annotation": null
+        },
+        {
+          "description": "Andry envoie l'invitation au client",
+          "extrait_source": "Et on fait une répétition avant. Et le paiement mobile passe en version 2. C'est décidé. On le garde pour la version 2. Oui. Oui, c'est bon. Merci. Bonne semaine.",
+          "annotation": null
+        },
+        {
+          "description": "Ça me va.",
+          "extrait_source": "Ça me va.",
+          "annotation": null
+        }
+      ]
+    },
+    "reunion_02": {
+      "taches_annotees": [
+        "Ramener trois devis pour la sonorisation (extrait : Oui, Tsiry, tu nous ramènes trois devis pour la sono d'ici le 12 décembre ?)",
+        "Faire les affiches (extrait : Oui, je reprends. Je les fais pour lundi prochain.)",
+        "Publier l'annonce sur la page Facebook du BDE (extrait : Je la publie dans deux semaines, comme ça c'est frais dans la tête des gens.)",
+        "Contacter les anciens élèves pour qu'ils viennent témoigner (extrait : Miora, tu contactes les anciens ?)",
+        "Demander à l'administration l'autorisation d'utiliser l'amphi B (extrait : Il faut demander l'autorisation à l'administration pour l'amphi, et rapidement, parce qu'ils sont lents à répondre.)"
+      ],
+      "decisions_annotees": [
+        "La journée portes ouvertes a lieu le samedi 19 décembre, de 9 h à 16 h (extrait : Oui, c'est confirmé pour le 19.)",
+        "Une scène ouverte avec les étudiants remplace le concert (extrait : Alors on part sur la scène ouverte.)"
+      ],
+      "taches": [
+        {
+          "description": "Oui, je m'en occupe",
+          "extrait_source": "Oui, je m'en occupe.",
+          "annotation": null
+        },
+        {
+          "description": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre.",
+          "extrait_source": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre.",
+          "annotation": 4
+        },
+        {
+          "description": "Par contre, pour la scène ouverte, il faut une sonneau.",
+          "extrait_source": "Par contre, pour la scène ouverte, il faut une sonneau.",
+          "annotation": null
+        },
+        {
+          "description": "Rado fait les affiches pour lundi prochain",
+          "extrait_source": "Rado, tu peux reprendre les affiches. Je les fais pour lundi prochain.",
+          "annotation": 1
+        },
+        {
+          "description": "Mais il faut le faire rapidement.",
+          "extrait_source": "Mais il faut le faire rapidement.",
+          "annotation": null
+        },
+        {
+          "description": "La Lena publit sur Facebook dans deux semaines",
+          "extrait_source": "Je la publie dans deux semaines.",
+          "annotation": 2
+        },
+        {
+          "description": "Sans le concert, il nous reste à peu près 1 million pour la sonneau, la découle et les flailleux.",
+          "extrait_source": "Sans le concert, il nous reste à peu près 1 million pour la sonneau, la découle et les flailleux.",
+          "annotation": null
+        },
+        {
+          "description": "Rado, tu peux reprendre les affiches.",
+          "extrait_source": "Rado, tu peux reprendre les affiches.",
+          "annotation": 1
+        },
+        {
+          "description": "Si on vend, il faut une caisse, quelqu'un pour tenir le stand toute la journée.",
+          "extrait_source": "Si on vend, il faut une caisse, quelqu'un pour tenir le stand toute la journée.",
+          "annotation": null
+        },
+        {
+          "description": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre",
+          "extrait_source": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre.",
+          "annotation": 4
+        },
+        {
+          "description": "Je les fais pour lundi prochain.",
+          "extrait_source": "Je les fais pour lundi prochain.",
+          "annotation": 1
+        },
+        {
+          "description": "Il arreste l'autorisation pour l'enfi à faire rapidement et la buvette qu'on verra la semaine prochaine.",
+          "extrait_source": "Il arreste l'autorisation pour l'enfi à faire rapidement et la buvette qu'on verra la semaine prochaine.",
+          "annotation": 4
+        }
+      ],
+      "decisions": [
+        {
+          "description": "On fait une scène ouverte et pas de concert",
+          "extrait_source": "Rado, tu peux reprendre les affiches. Rado, tu peux reprendre les affiches.",
+          "annotation": 1
+        },
+        {
+          "description": "Alors, on part sur la scène ouverte.",
+          "extrait_source": "Alors, on part sur la scène ouverte.",
+          "annotation": 1
+        },
+        {
+          "description": "On part sur la scène ouverte",
+          "extrait_source": "On part sur la scène ouverte.",
+          "annotation": 1
+        },
+        {
+          "description": "Ça me plait, tout le monde est d'accord.",
+          "extrait_source": "Ça me plait, tout le monde est d'accord.",
+          "annotation": null
+        },
+        {
+          "description": "Oui, c'est confirmé pour le 19.",
+          "extrait_source": "Oui, c'est confirmé pour le 19.",
+          "annotation": 0
+        },
+        {
+          "description": "Et le reste du programme, on garde ce qu'on avait dit.",
+          "extrait_source": "Et le reste du programme, on garde ce qu'on avait dit.",
+          "annotation": null
+        },
+        {
+          "description": "On fait une scène ouverte et pas de concert",
+          "extrait_source": "On fait une scène ouverte et pas de concert.",
+          "annotation": 1
+        },
+        {
+          "description": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre",
+          "extrait_source": "Il faut demander l'autorisation à l'administration pour l'enfi et rapidement parce qu'ils sont lents à répondre.",
+          "annotation": null
+        },
+        {
+          "description": "La journée porte ouverte aura lieu le samedi 19 décembre de 9h à 16h",
+          "extrait_source": "D'abord, j'ai vu l'administration hier, la journée aura lieu le samedi 19 décembre, de 9 heures à 16 heures.",
+          "annotation": 0
+        }
+      ]
+    },
+    "reunion_03": {
+      "taches_annotees": [
+        "Envoyer les photos des produits et les textes (extrait : Oui, je vous les envoie vendredi prochain.)",
+        "Envoyer le devis détaillé de l'option A pour signature (extrait : Oui, je vous l'envoie demain, pour signature.)",
+        "Acheter le nom de domaine vanillemazava.mg (extrait : Autre chose : il faudra acheter le nom de domaine, vanillemazava point mg.)",
+        "Récupérer auprès de son neveu les codes d'accès de l'hébergement de l'ancien site (extrait : Julie, vous pouvez récupérer les accès de l'ancien site auprès de lui ?)",
+        "Préparer une maquette de la page d'accueil, en français et en anglais (extrait : Toky, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ?)"
+      ],
+      "decisions_annotees": [
+        "Le site est fait avec l'option A : WordPress et WooCommerce (extrait : Oui, on part sur l'option A.)",
+        "Le paiement en ligne accepte la carte bancaire et le mobile money (extrait : WooCommerce gère les deux, pas de problème. On active les deux, alors.)",
+        "Le site est en français et en anglais pour le lancement (extrait : D'accord, donc français et anglais pour le lancement.)"
+      ],
+      "taches": [
+        {
+          "description": "Aujourd'hui, on voudrait faire le point sur vos besoins, vous présentez le devis et fixez les prochaines étapes.",
+          "extrait_source": "Aujourd'hui, on voudrait faire le point sur vos besoins, vous présentez le devis et fixez les prochaines étapes.",
+          "annotation": null
+        },
+        {
+          "description": "Bonjour Julie, merci de nous recevoir.",
+          "extrait_source": "Bonjour Julie, merci de nous recevoir.",
+          "annotation": null
+        },
+        {
+          "description": "Julie peut envoyer les photos et les textes pour le devis détaillé.",
+          "extrait_source": "Julie : Oui, j'ai déjà créé un compte Google Analytics la semaine dernière. Tokyo : Pour le référencement, le SEO, il nous faudra de bons textes et de bonnes photos pour chaque produit. Julie : Oui, j'ai déjà créé un compte Google Analytics la semaine dernière. Nirina : Julie, vous pouvez nous envoyer les photos des produits et les textes. Tokyo : Nirina, tu lui envoies le devis détaillé ? Nirina : Oui, je vous l'envoie demain pour signature.",
+          "annotation": 0
+        },
+        {
+          "description": "Nirina peut envoyer le devis détaillé à Julie.",
+          "extrait_source": "Tokyo : Nirina, tu lui envoies le devis détaillé ? Nirina : Oui, je vous l'envoie demain pour signature.",
+          "annotation": 1
+        },
+        {
+          "description": "Super, autre chose, il faudra acheter le nom de domaine vanimazava.mg.",
+          "extrait_source": "Super, autre chose, il faudra acheter le nom de domaine vanimazava.mg.",
+          "annotation": 2
+        },
+        {
+          "description": "Julie, vous pouvez nous envoyer les photos des produits et les textes.",
+          "extrait_source": "Julie, vous pouvez nous envoyer les photos des produits et les textes.",
+          "annotation": 0
+        },
+        {
+          "description": "Toi qui, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ?",
+          "extrait_source": "Toi qui, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ?",
+          "annotation": 4
+        },
+        {
+          "description": "Tokyo peut préparer une maquette de la page d'accueil pour la prochaine réunion.",
+          "extrait_source": "Tokyo : Toi qui, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ? Tokyo : Oui, je la prépare pour la prochaine réunion en français et en anglais.",
+          "annotation": 4
+        }
+      ],
+      "decisions": [
+        {
+          "description": "Passer à l'option a, un site Wood Press, avec un devis détaillé à signer dans les prochains jours.",
+          "extrait_source": "Donc, on part sur l'option a. Oui, on part sur l'option a. Avec six semaines, le site serait en ligne vers la fin janvier. Fin janvier, c'est bien. C'est juste avant les commandes de la Saint-Valentin.",
+          "annotation": 0
+        },
+        {
+          "description": "Préparer une maquette de la page d'accueil pour la prochaine réunion.",
+          "extrait_source": "Tokyo : Toi qui, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ? Tokyo : Oui, je la prépare pour la prochaine réunion en français et en anglais.",
+          "annotation": null
+        },
+        {
+          "description": "Jeudi 17, ça me va, le matin, plus tôt.",
+          "extrait_source": "Jeudi 17, ça me va, le matin, plus tôt.",
+          "annotation": null
+        },
+        {
+          "description": "Acheter le nom de domaine vanimazava.mg.",
+          "extrait_source": "Tokyo : Pour le nom de domaine, il faudra acheter le nom de domaine vanimazava.mg. Nirina : C'est vous qui le prenez, ou sinon ? Ça dépend des contrats, on regardera. Tokyo : C'est mon neveu qu'il avait fait. Nirina : Je lui demande. Je vous pose le jeudi 17 décembre. Jeudi 17, ça me va, le matin, plus tôt. Jeudi 17 au matin, c'est noté.",
+          "annotation": null
+        },
+        {
+          "description": "Créer un compte Google Analytics pour suivre les statistiques de visite.",
+          "extrait_source": "Tokyo : Pour le référencement, le SEO, il nous faudra de bons textes et de bonnes photos pour chaque produit. Julie : Oui, j'ai déjà créé un compte Google Analytics la semaine dernière.",
+          "annotation": null
+        },
+        {
+          "description": "Vendre en ligne avec les deux méthodes de paiement : carte bancaire et mobile monnaie. Le site sera en français et en anglais pour l'export.",
+          "extrait_source": "Pour le paiement en ligne, vous voulez la carte bancaire, le mobile monnaie ou les deux ? Julie : Les deux, la carte surtout pour l'étranger et le mobile monnaie pour les clients d'ici. Tokyo : Où commerce gère les deux ? Pas de problème. On active les deux, alors. Pour les langues, vous voulez le site en français seulement ? Julie : Français et anglais, c'est indispensable pour l'export. Le malgâche, j'aimerais bien aussi, mais je ne sais pas.",
+          "annotation": 1
+        },
+        {
+          "description": "Préparer une maquette de la page d'accueil pour la prochaine réunion.",
+          "extrait_source": "Toi qui, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ? Tokyo : Oui, je la prépare pour la prochaine réunion en français et en anglais.",
+          "annotation": null
+        },
+        {
+          "description": "Donc, on part sur l'option a.",
+          "extrait_source": "Donc, on part sur l'option a.",
+          "annotation": 0
+        },
+        {
+          "description": "Oui, on part sur l'option a.",
+          "extrait_source": "Oui, on part sur l'option a.",
+          "annotation": 0
+        },
+        {
+          "description": "Alors je récapitule, on part sur l'option là, web, caisse, en français et en anglais.",
+          "extrait_source": "Alors je récapitule, on part sur l'option là, web, caisse, en français et en anglais.",
+          "annotation": 0
+        }
+      ]
+    },
+    "reunion_04": {
+      "taches_annotees": [
+        "Configurer l'alerte de remplissage du disque à 80 % (extrait : Mamy, tu configures l'alerte pour demain matin ?)",
+        "Faire un test de restauration complet des sauvegardes (extrait : Il faut faire un test de restauration complet d'ici la fin du mois. Je m'en occupe.)",
+        "Rédiger une procédure en cas de panne (extrait : Et il faudrait aussi rédiger une procédure en cas de panne, pour que tout le monde sache qui appeler.)",
+        "Envoyer la liste des 42 salariés à vérifier avant l'import (extrait : Oui, je vous l'envoie dès que possible.)",
+        "Former Haingo et son équipe sur le logiciel Karama (extrait : D'accord, alors c'est Sitraka qui forme Haingo, mardi.)"
+      ],
+      "decisions_annotees": [
+        "Une alerte est mise en place dès que le disque dépasse 80 % (extrait : On met en place une alerte dès que le disque dépasse quatre-vingts pour cent. C'est décidé.)"
+      ],
+      "taches": [
+        {
+          "description": "Il faut faire un test de restauration complète ici la fin du mois.",
+          "extrait_source": "Il faut faire un test de restauration complète ici la fin du mois.",
+          "annotation": 1
+        },
+        {
+          "description": "Ingo envoie la liste des salariés dès que possible.",
+          "extrait_source": "Par contre, il faut vérifier la liste des salariés avant l'import. Ingo, tu peux nous envoyer, cette liste.",
+          "annotation": 3
+        },
+        {
+          "description": "Ingo, tu peux nous envoyer, cette",
+          "extrait_source": "Ingo, tu peux nous envoyer, cette",
+          "annotation": 3
+        },
+        {
+          "description": "Et il faudrait aussi rédiger une procédure en cas de panne",
+          "extrait_source": "Et il faudrait aussi rédiger une procédure en cas de panne",
+          "annotation": 2
+        },
+        {
+          "description": "Et il faudra former Ingo et son équipe sur Karama.",
+          "extrait_source": "Et il faudra former Ingo et son équipe sur Karama.",
+          "annotation": 4
+        },
+        {
+          "description": "Il faut voir avec le fournisseur.",
+          "extrait_source": "Il faut voir avec le fournisseur.",
+          "annotation": null
+        },
+        {
+          "description": "Je fais le test de restauration d'ici la fin du mois.",
+          "extrait_source": "Je m'en occupe.",
+          "annotation": 1
+        },
+        {
+          "description": "Par contre, il faut vérifier la liste des salariés avant l'import.",
+          "extrait_source": "Par contre, il faut vérifier la liste des salariés avant l'import.",
+          "annotation": null
+        },
+        {
+          "description": "Citraka forme Ingo mardi après-midi.",
+          "extrait_source": "Et il faudra former Ingo et son équipe sur Karama. Mais tu peux la former mardi. Alors c'est Citraka qui forme Ingo, mardi après-midi.",
+          "annotation": 4
+        },
+        {
+          "description": "Mais tu peux la former mardi.",
+          "extrait_source": "Mais tu peux la former mardi.",
+          "annotation": 4
+        },
+        {
+          "description": "Mimi configure l'alerte à 80% demain matin.",
+          "extrait_source": "Mémis, tu configures l'alerte pour demain matin ?",
+          "annotation": 0
+        }
+      ],
+      "decisions": [
+        {
+          "description": "C'est décidé.",
+          "extrait_source": "C'est décidé.",
+          "annotation": null
+        },
+        {
+          "description": "Ingo envoie la liste des salariés dès que possible.",
+          "extrait_source": "Par contre, il faut vérifier la liste des salariés avant l'import. Ingo, tu peux nous envoyer, cette liste.",
+          "annotation": null
+        },
+        {
+          "description": "Citraka forme Ingo mardi après-midi.",
+          "extrait_source": "Et il faudra former Ingo et son équipe sur Karama. Mais tu peux la former mardi. Alors c'est Citraka qui forme Ingo, mardi après-midi.",
+          "annotation": null
+        },
+        {
+          "description": "Je fais le test de restauration d'ici la fin du mois.",
+          "extrait_source": "Je m'en occupe.",
+          "annotation": null
+        },
+        {
+          "description": "Oui, alors, on change de logiciel de paix, on passe sur Karama.",
+          "extrait_source": "Oui, alors, on change de logiciel de paix, on passe sur Karama.",
+          "annotation": null
+        },
+        {
+          "description": "Mimi configure l'alerte à 80% demain matin.",
+          "extrait_source": "Mémis, tu configures l'alerte pour demain matin ?",
+          "annotation": null
+        }
+      ]
+    },
+    "reunion_05": {
+      "taches_annotees": [
+        "Appeler les trois candidats pour fixer les heures d'entretien (extrait : Nomena, tu peux appeler les trois candidats demain pour fixer les heures ?)",
+        "Préparer les questions d'entretien (extrait : Oui, je les prépare pour lundi prochain.)",
+        "Réserver un ordinateur, un bureau et l'accès au logiciel de comptabilité pour le stagiaire (extrait : Nomena, tu peux réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier ?)",
+        "Préparer la convention de stage avec l'université (extrait : Il faudra aussi préparer la convention de stage avec l'université.)"
+      ],
+      "decisions_annotees": [
+        "Tahina, Elie et Mendrika sont retenus pour les entretiens (extrait : Oui, on retient ces trois-là pour les entretiens.)",
+        "Les entretiens ont lieu en présentiel à l'agence, les après-midi du mercredi 9 et du jeudi 10 décembre (extrait : On les fait en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi.)",
+        "L'indemnité de stage est de 300 000 ariary par mois pendant six mois (extrait : Oui, trois cent mille par mois, pendant six mois. C'est validé avec la direction.)",
+        "Faly est le tuteur du stagiaire (extrait : Oui, c'est moi qui serai son tuteur.)"
+      ],
+      "taches": [
+        {
+          "description": "Nomuna, tu peux réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier.",
+          "extrait_source": "Nomuna, tu peux réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier.",
+          "annotation": 2
+        },
+        {
+          "description": "Farli prépare les questions d'entretien pour lundi prochain.",
+          "extrait_source": "Et les questions d'entretien, Farli, c'est toi qui les prépare ?",
+          "annotation": 1
+        },
+        {
+          "description": "Nomuna, tu peux appeler les trois candidats demain pour fixer les heures.",
+          "extrait_source": "Nomuna, tu peux appeler les trois candidats demain pour fixer les heures.",
+          "annotation": 0
+        },
+        {
+          "description": "Il faudra aussi préparer la convention de stage avec l'université.",
+          "extrait_source": "Il faudra aussi préparer la convention de stage avec l'université.",
+          "annotation": 3
+        },
+        {
+          "description": "Nomuna réserve un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier.",
+          "extrait_source": "Nomuna, tu peux réserver un ordinateur, un bureau et l'accès au logiciel pour le stagiaire avant le 15 janvier.",
+          "annotation": 2
+        },
+        {
+          "description": "Nomuna appelle les trois candidats pour fixer les heures.",
+          "extrait_source": "Nomuna, tu peux appeler les trois candidats demain pour fixer les heures.",
+          "annotation": 0
+        }
+      ],
+      "decisions": [
+        {
+          "description": "La convention de stage sera préparée avec l'université.",
+          "extrait_source": "Il faudra aussi préparer la convention de stage avec l'université.",
+          "annotation": null
+        },
+        {
+          "description": "Oui, on retient ces trois-là pour les entretiens.",
+          "extrait_source": "Oui, on retient ces trois-là pour les entretiens.",
+          "annotation": 0
+        },
+        {
+          "description": "On retient les trois candidats pour les entretiens.",
+          "extrait_source": "Oui, on retient ces trois-là pour les entretiens.",
+          "annotation": 0
+        },
+        {
+          "description": "Le stagiaire commencera son stage le 15 janvier.",
+          "extrait_source": "Le 15 janvier.",
+          "annotation": null
+        },
+        {
+          "description": "Oui, 300 000 par mois pendant 6 mois, c'est validé avec la direction.",
+          "extrait_source": "Oui, 300 000 par mois pendant 6 mois, c'est validé avec la direction.",
+          "annotation": 2
+        },
+        {
+          "description": "On fait les entretiens en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi.",
+          "extrait_source": "On les fait en présentiel, ici, à l'agence, mercredi 9 et jeudi 10 décembre, l'après-midi.",
+          "annotation": 1
+        }
+      ]
+    }
+  },
+  "relecture": "Faite le 19/12/2026 par un assistant IA (Claude) qui avait déjà vu les comptes rendus de l'application : le nom du système n'est pas écrit, mais cette relecture n'est pas à l'aveugle. À vérifier par l'équipe."
+}

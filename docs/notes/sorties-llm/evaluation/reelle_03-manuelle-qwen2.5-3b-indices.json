@@ -1,0 +1,43 @@
+{
+  "reunion": "reelle_03",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "transcription manuelle",
+  "duree_s": 620.7,
+  "genere_le": "2026-12-19T09:30:19",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Discussion sur la programmation d'un festival de musique",
+    "points_discutes": [
+      "Proposer une programmation de trois jours de jazz et trois jours de rock",
+      "Mettre le rock à la fin du festival",
+      "Inviter Spring Off",
+      "Évaluer la pertinence d'un festival de trois jours",
+      "Évaluer la pertinence d'un festival de deux jours",
+      "Proposer une plage horaire pour les concerts",
+      "Évaluer la pertinence d'un festival de deux jours"
+    ],
+    "decisions": [
+      {
+        "description": "Inviter Spring Off",
+        "extrait_source": "il faudrait inviter Spring Off, ils sont super"
+      },
+      {
+        "description": "Évaluer la pertinence d'un festival de deux jours",
+        "extrait_source": "je pense qu'un festival de deux jours serait plus propice"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Inviter Spring Off",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "il faudrait inviter Spring Off, ils sont super"
+      }
+    ]
+  }
+}

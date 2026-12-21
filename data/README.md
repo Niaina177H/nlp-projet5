@@ -49,6 +49,14 @@ Cas couverts (chaque cas apparaît dans au moins deux réunions, sauf les cas li
 | Chiffres, sigles, noms propres | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Interruptions, hésitations | ✓ | ✓ | ✓ | ✓ | ✓ |
 
+## Audio actuel : voix de synthèse
+
+Les `audio.wav` des cinq réunions sont lus par des **voix de synthèse**, pas par des personnes : `scripts/voix_synthese.py` lit le dialogue de `scenario.md` avec des modèles Piper, hors ligne (sherpa-onnx 1.13.8, dans un environnement à part). Chaque dossier contient alors aussi `source_audio.md` (quelle voix joue quel rôle) et `tours_reference.json` (qui parle et quand). Les dialogues et les annotations ont été écrits avec un assistant IA (Claude).
+
+Ces fichiers servent à essayer toute la chaîne à partir d'un fichier audio. Une voix de synthèse est nette, parle seule et n'hésite pas : la transcription y est plus facile que sur une vraie réunion. Les comptes rendus obtenus dans l'interface sont gardés dans `docs/notes/sorties-llm/application/`, avant toute correction, et mesurés par `python -m compte_rendu evaluer --corpus fictif-audio`.
+
+De vrais enregistrements par l'équipe, en suivant les consignes ci-dessous, restent préférables.
+
 ## Enregistrer une réunion
 
 - Le dialogue de `scenario.md` est une proposition. Le dire naturellement, sans le lire d'une voix monotone. Les hésitations, les « euh » et les reformulations sont bienvenues.

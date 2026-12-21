@@ -6,8 +6,9 @@ from compte_rendu.extraction import (
     formater_indices,
     normaliser_recherche,
     reperer,
+    resoudre_renvois,
 )
-from compte_rendu.schemas import Segment, Transcription
+from compte_rendu.schemas import CompteRendu, Decision, Segment, Tache, Transcription
 
 DIALOGUE = (
     "Réunion du mardi 18 novembre 2026. Sarah : On doit finir la maquette de l'application. "
@@ -106,3 +107,26 @@ def test_formatage_pour_le_prompt():
     assert "aucun responsable : " in texte
     assert "rejet" not in texte  # seules les étiquettes présentes sont expliquées
     assert formater_indices([]) == ""
+
+
+def test_renvois_aux_numeros_des_indices():
+    texte = "Bonjour à tous. Marc, tu peux t'en charger pour vendredi ? Oui. On garde la salle B."
+    cr = CompteRendu(
+        contexte="Essai", points_discutes=[],
+        decisions=[Decision(description="Salle B", extrait_source="[4]")],
+        taches=[
+            Tache(description="Charge", extrait_source="[2], [3]"),
+            Tache(description="Recopie", extrait_source="[2] (Tâche, Échéance) Marc, tu peux"),
+            Tache(description="Hors liste", extrait_source="[99]"),
+            Tache(description="Normale", extrait_source="On garde la salle B."),
+        ],
+    )
+    resolu = resoudre_renvois(cr, texte)
+    assert resolu.decisions[0].extrait_source == "On garde la salle B."
+    assert [t.extrait_source for t in resolu.taches] == [
+        "Marc, tu peux t'en charger pour vendredi ? Oui.",
+        "Marc, tu peux",
+        "[99]",
+        "On garde la salle B.",
+    ]
+    assert resoudre_renvois(resolu, texte) == resolu

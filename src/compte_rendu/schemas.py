@@ -1,6 +1,7 @@
 """Modèles de données partagés par tout le pipeline.
 
-`CompteRendu.model_json_schema()` sert aussi de schéma de sortie imposé au LLM (Ollama `format`).
+`CompteRendu.model_json_schema()` donne aussi le schéma de sortie imposé au LLM
+(`synthese.schema_sortie`).
 """
 
 from __future__ import annotations
@@ -71,6 +72,7 @@ class Transcription(BaseModel):
         description="Comment chaque prénom a été trouvé : échantillon de voix, déduction "
         "d'après le texte, ou saisie lors de la validation",
     )
+    corrections: int = Field(default=0, description="Nombre de phrases corrigées à la main")
 
     @property
     def texte(self) -> str:
@@ -141,3 +143,35 @@ class CompteRendu(BaseModel):
     points_discutes: list[str]
     decisions: list[Decision]
     taches: list[Tache]
+
+
+# --- Réunion traitée dans l'interface ------------------------------------------------------
+
+OrigineCompteRendu = Literal["modele", "annotation"]
+
+
+class Reunion(BaseModel):
+    """Tout ce que l'interface sait d'une réunion. Enregistrée dans `data/sorties/<identifiant>/`
+    après chaque étape, pour qu'un rafraîchissement de la page ne fasse pas perdre les minutes
+    de calcul de la transcription."""
+
+    identifiant: str = Field(description="Nom du dossier, ex. « 2026-11-30-point-hebdo »")
+    titre: str
+    date_reunion: date | None = None
+    participants: list[str] = Field(default_factory=list)
+    fichier_audio: str | None = Field(default=None, description="Nom du fichier importé")
+    transcription: Transcription | None = None
+    compte_rendu: CompteRendu | None = None
+    origine_compte_rendu: OrigineCompteRendu | None = Field(
+        default=None,
+        description="« modele » : rédigé par le LLM local ; « annotation » : écrit à la main "
+        "(vérité terrain du corpus)",
+    )
+    modele_llm: str | None = None
+    duree_synthese: float | None = Field(default=None, description="Temps de calcul du LLM, en s")
+    exemple: bool = Field(
+        default=False,
+        description="Réunion du corpus fictif ouverte sans audio : la transcription est le "
+        "dialogue du scénario, pas une sortie de Whisper",
+    )
+    valide: bool = Field(default=False, description="Compte rendu relu et validé")

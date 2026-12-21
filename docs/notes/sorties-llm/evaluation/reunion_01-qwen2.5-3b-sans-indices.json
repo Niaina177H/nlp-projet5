@@ -1,0 +1,60 @@
+{
+  "reunion": "reunion_01",
+  "modele": "qwen2.5:3b",
+  "indices": false,
+  "transcription": "dialogue du scénario",
+  "duree_s": 400.4,
+  "genere_le": "2026-12-17T23:26:07",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Règles absolu : ne jamais inventer un responsable ou une échéance absents de la réunion",
+    "points_discutes": [
+      "L'avancement du sprint : l'écran de recherche des lignes est terminé, mais il reste à corriger le bug de connexion sur Android 12 et à changer l'icône des favoris",
+      "Le bug de connexion : sur Android 12, l'application plante au lieu d'afficher le message d'erreur lorsqu'il n'y a pas de réseau. Fanja est chargé de corriger ce bug d'ici mercredi",
+      "Les favoris : ils marchent, mais il reste à changer l'icône. Hery est chargé de la refaire",
+      "Le mode sombre : Hery est chargé de refaire toute l'interface en mode sombre avant la démo, mais Andry a décidé de ne pas le faire pour l'instant",
+      "Le paiement mobile : il est décidé de le garder pour la version 2, et non pour la version 1.2",
+      "La liste des arrêts : il est décidé de la mettre à jour avant la démo",
+      "La démo : elle est fixée au vendredi 11 décembre, à quatorze heures, chez le client. Elle montrera la recherche des lignes, les favoris, et le nouvel écran d'accueil si les maquettes sont prêtes. Vingt minutes de démo, puis les questions"
+    ],
+    "decisions": [
+      {
+        "description": "Fanja corrige le bug Android d'ici mercredi",
+        "extrait_source": "Andry : Et les quinze pour cent qui restent ? Fanja, tu peux corriger ce bug d'ici mercredi ? Fanja : Oui, d'ici mercredi c'est faisable."
+      },
+      {
+        "description": "Hery fait les maquettes avant le 10 décembre",
+        "extrait_source": "Andry : Et le paiement mobile ? Le client en parlait la dernière fois. Fanja : Ça me va, ça me laisse du temps pour la stabilité. Andry : Et la liste des arrêts ? Elle date de l'an dernier, il y a des arrêts qui ont changé de place. Hery : OK. Et Hery fait les maquettes avant le 10 décembre ? Hery : Avant le 10 décembre, oui, pas de souci."
+      },
+      {
+        "description": "Andry envoie l'invitation au client",
+        "extrait_source": "Andry : Et on fait une répétition avant ? Fanja : Euh, peut-être. On verra selon l'avancement du bug. Andry : Et on envoie l'invitation au client ? Fanja : Oui, je l'envoie aujourd'hui, avec l'ordre du jour."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Fanja corrige le bug Android d'ici mercredi",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Andry : Et les quinze pour cent qui restent ? Fanja, tu peux corriger ce bug d'ici mercredi ? Fanja : Oui, d'ici mercredi c'est faisable."
+      },
+      {
+        "description": "Hery fait les maquettes avant le 10 décembre",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Andry : Et le paiement mobile ? Le client en parlait la dernière fois. Fanja : Ça me va, ça me laisse du temps pour la stabilité. Andry : Et la liste des arrêts ? Elle date de l'an dernier, il y a des arrêts qui ont changé de place. Hery : OK. Et Hery fait les maquettes avant le 10 décembre ? Hery : Avant le 10 décembre, oui, pas de souci."
+      },
+      {
+        "description": "Andry envoie l'invitation au client",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Andry : Et on fait une répétition avant ? Fanja : Euh, peut-être. On verra selon l'avancement du bug. Andry : Et on envoie l'invitation au client ? Fanja : Oui, je l'envoie aujourd'hui, avec l'ordre du jour."
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "corpus": "fictif-audio",
+  "modele": "qwen2.5:3b",
+  "genere_le": "2026-12-19",
+  "systemes": {
+    "lexique": {
+      "libelle": "Lexique seul (baseline, sans LLM)",
+      "taches": {
+        "attendues": 23,
+        "produites": 25,
+        "appariees": 14,
+        "precision": 0.56,
+        "rappel": 0.6086956521739131,
+        "f1": 0.5833333333333334
+      },
+      "decisions": {
+        "attendues": 11,
+        "produites": 14,
+        "appariees": 5,
+        "precision": 0.35714285714285715,
+        "rappel": 0.45454545454545453,
+        "f1": 0.4
+      },
+      "responsable": {
+        "exact": 3,
+        "juste_vide": 4,
+        "manquant": 7,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 5,
+        "juste_vide": 6,
+        "manquant": 3,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 1.0,
+      "echecs": 0,
+      "relu": {
+        "taches": {
+          "attendues": 23,
+          "produites": 25,
+          "appariees": 14,
+          "precision": 0.56,
+          "rappel": 0.6086956521739131,
+          "f1": 0.5833333333333334
+        },
+        "decisions": {
+          "attendues": 11,
+          "produites": 14,
+          "appariees": 5,
+          "precision": 0.35714285714285715,
+          "rappel": 0.45454545454545453,
+          "f1": 0.4
+        },
+        "responsable": {
+          "exact": 3,
+          "juste_vide": 4,
+          "manquant": 7,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 5,
+          "juste_vide": 6,
+          "manquant": 3,
+          "faux": 0,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reunion_01": {
+          "f1": 0.6666666666666666,
+          "f1_relu": 0.6666666666666666,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reunion_02": {
+          "f1": 0.3076923076923077,
+          "f1_relu": 0.3076923076923077,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reunion_03": {
+          "f1": 0.6,
+          "f1_relu": 0.6,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reunion_04": {
+          "f1": 0.6666666666666666,
+          "f1_relu": 0.6666666666666666,
+          "duree_s": null,
+          "erreur": null
+        },
+        "reunion_05": {
+          "f1": 0.8571428571428571,
+          "f1_relu": 0.8571428571428571,
+          "duree_s": null,
+          "erreur": null
+        }
+      }
+    },
+    "llm+completion": {
+      "libelle": "LLM + indices + complétion",
+      "taches": {
+        "attendues": 23,
+        "produites": 17,
+        "appariees": 12,
+        "precision": 0.7058823529411765,
+        "rappel": 0.5217391304347826,
+        "f1": 0.6
+      },
+      "decisions": {
+        "attendues": 11,
+        "produites": 22,
+        "appariees": 8,
+        "precision": 0.36363636363636365,
+        "rappel": 0.7272727272727273,
+        "f1": 0.4848484848484849
+      },
+      "responsable": {
+        "exact": 3,
+        "juste_vide": 1,
+        "manquant": 8,
+        "faux": 0,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "echeance": {
+        "exact": 5,
+        "juste_vide": 3,
+        "manquant": 3,
+        "faux": 1,
+        "invente": 0,
+        "voix_juste": 0,
+        "voix_fausse": 0
+      },
+      "fidelite": 0.6410256410256411,
+      "echecs": 0,
+      "relu": {
+        "taches": {
+          "attendues": 23,
+          "produites": 17,
+          "appariees": 16,
+          "precision": 0.9411764705882353,
+          "rappel": 0.6956521739130435,
+          "f1": 0.7999999999999999
+        },
+        "decisions": {
+          "attendues": 11,
+          "produites": 22,
+          "appariees": 6,
+          "precision": 0.2727272727272727,
+          "rappel": 0.5454545454545454,
+          "f1": 0.3636363636363636
+        },
+        "responsable": {
+          "exact": 4,
+          "juste_vide": 1,
+          "manquant": 10,
+          "faux": 1,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        },
+        "echeance": {
+          "exact": 8,
+          "juste_vide": 3,
+          "manquant": 4,
+          "faux": 1,
+          "invente": 0,
+          "voix_juste": 0,
+          "voix_fausse": 0
+        }
+      },
+      "par_reunion": {
+        "reunion_01": {
+          "f1": 0.28571428571428575,
+          "f1_relu": 0.8571428571428571,
+          "duree_s": 342.6059726999956,
+          "erreur": null
+        },
+        "reunion_02": {
+          "f1": 0.4444444444444445,
+          "f1_relu": 0.6666666666666665,
+          "duree_s": 641.1335480999842,
+          "erreur": null
+        },
+        "reunion_03": {
+          "f1": 0.7499999999999999,
+          "f1_relu": 0.7499999999999999,
+          "duree_s": 458.7652894000057,
+          "erreur": null
+        },
+        "reunion_04": {
+          "f1": 0.6666666666666665,
+          "f1_relu": 0.888888888888889,
+          "duree_s": 356.6407080999925,
+          "erreur": null
+        },
+        "reunion_05": {
+          "f1": 0.8571428571428571,
+          "f1_relu": 0.8571428571428571,
+          "duree_s": 436.59069819998695,
+          "erreur": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "reunion": "reelle_02",
+  "modele": "qwen2.5:3b",
+  "indices": false,
+  "transcription": "Whisper small",
+  "duree_s": 899.0,
+  "genere_le": "2026-12-18T23:30:06",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "num_predict": 3072,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Définition de la date de l'événement et planification des tâches",
+    "points_discutes": [
+      "Définition de la date de l'événement : juin 2022, samedi du premier mois de juin",
+      "Choix de la date : 3 semaines minimum avant l'événement",
+      "Liste des tâches à réaliser : contact des invités, réservation d'une salle, pré-réservation, sondage",
+      "Responsabilités : contact des invités : Marie, réservation d'une salle : Christophe, pré-réservation : Anne, sondage : Anne"
+    ],
+    "decisions": [
+      {
+        "description": "Définition de la date de l'événement : juin 2022, samedi du premier mois de juin",
+        "extrait_source": "Locuteur 1 : Alors du coup partageons nous et planifions nos tâches, en premier lieu peut-être qu'on va pouvoir définir la date définitive de l'événement, ça nous permettra ensuite de planifier nos tâches plus précisément, on verra. Donc on avait dit pour l'instant, on avait dit juin 2020. Samedi du mois de juin. Locuteur 2 : de juin en évitant un fait de la lycique. Locuteur 3 : pense qu'il vaut mieux prévoir début juin moi parce que après les feints d'année du mois de juin sont bien chargés. Promets samedi de juin."
+      },
+      {
+        "description": "Choix de la date : 3 semaines minimum avant l'événement",
+        "extrait_source": "Locuteur 1 : Choisir une date dans 3 semaines au minimum, ça va, on a 3 semaines minimum."
+      },
+      {
+        "description": "Liste des tâches à réaliser : contact des invités, réservation d'une salle, pré-réservation, sondage",
+        "extrait_source": "Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock."
+      },
+      {
+        "description": "Responsabilités : contact des invités : Marie, réservation d'une salle : Christophe, pré-réservation : Anne, sondage : Anne",
+        "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock. Locuteur 3 : Bon, je veux bien. Locuteur 1 : Donc, OK. Sonder et mettre à disposition des pré-réservations. Par Anne. Tock. Locuteur 4 : On me fait regarder, parce que si tu prends sondage, on ne pourra plus jouer au Monopoly. Locuteur 1 : Préservations. Tu veux que l'on va tricher ? Tout à l'heure. Locuteur 1 : Du coup, on va avoir une date approximative de début pour les préservations. Je pense... Est-ce qu'on peut le faire dès maintenant ? On peut peut-être le faire un peu plus proche de la date. Locuteur 3 : Ben, du coup, si on veut... Mais en même temps, c'est vrai que si on doit réserver la salle et tout, peut-être, il faut peut-être le prévoir. Bien avance. Locuteur 1 : Donc, c'est dès maintenant. Ben, c'est dès maintenant, parce qu'il faudra contacter les invités dès maintenant. C'est le plus important. Et le sondage, par contre, ne pas le dater sur la demande. Si il y a un truc comme ça qui se crée, est-ce que ça intervient les gens ? Tock. OK. Donc, on met à disposition des pré-réservations. Dès maintenant, on fait par Anne. Et on ne le date pas. OK. Tu veux que... Ensuite, donc, en deuxième, on aurait le contact des invités qui ne seraient pas maman. Donc, là, on aurait des personnes qui vont revenir, des invités à mettre en contact. Et enfin, on peut rêver sur la salle, je pense."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Contact des invités",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock."
+      },
+      {
+        "description": "Réservation d'une salle",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock."
+      },
+      {
+        "description": "Pré-réservation",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock."
+      },
+      {
+        "description": "Sondage",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Locuteur 1 : Maintenant qu'on a les invité, qu'est-ce qu'il va falloir ? La salle. Locuteur 3 : La salle, oui. Locuteur 1 : Donc, réservation d'une salle pour les deux os. Il a pré-communiqué, effectivement, sur l'événement, pour peut-être voir le retour avant, non ? Non, il faut... Ah, c'était plus intéressant au niveau business. Il faut aussi prendre. Parce que c'est ce que tu disais tout à l'heure. Si on a la salle mais qu'on a personne... Avant d'avoir la salle, il faut peut-être savoir si il y a du monde intéressé ou pas. Donc, du coup, on va faire ça. Donc, on ferait des sondages, peut-être des pré-réservations, pour voir si on a du monde qui est déjà prêt à s'engager à venir. Tock. Qui va voudrer s'en occuper de ces sondages ? Tock."
+      }
+    ]
+  }
+}

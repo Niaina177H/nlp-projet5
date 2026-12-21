@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Séquence de conception « Consulter et suivre les tâches »</title>
+<!-- Même aspect que les séquences de conception du rapport (figures 8 à 10, faites avec
+     PlantUML) : acteur, frontière, contrôles, base de données, cadres loop et opt. -->
+<style>
+  body { margin: 0; background: #fff; }
+  #schema { display: inline-block; background: #fff; padding: 8px; }
+  svg text { font-family: Arial, "Liberation Sans", Helvetica, sans-serif; fill: #000; }
+</style>
+</head>
+<body>
+<div id="schema"></div>
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const TRAIT = "#181818", GRIS = "#E2E2E2";
+
+const PARTICIPANTS = [
+  { id: "u", nom: "Utilisateur", type: "acteur", x: 95 },
+  { id: "s", nom: "streamlit_app", type: "frontiere", x: 390 },
+  { id: "n", nom: "n8n", type: "controle", x: 700 },
+  { id: "a", nom: "api", type: "controle", x: 1015 },
+  { id: "b", nom: "SQLite", type: "base", x: 1430 },
+];
+
+// [de, vers, libellé (texte ou lignes), retour ?] ; ["cadre", mot-clé, garde, de, vers, marge]
+// ouvre un cadre ; ["fin"] ferme le dernier cadre ouvert.
+const ETAPES = [
+  ["cadre", "loop", "chaque jour à 8 h, ou lancement manuel", "n", "b", 70],
+  ["n", "a", "GET /echeances?jours=2"],
+  ["a", "b", ["sélectionner les tâches non terminées", "en retard ou dues dans les 2 jours"]],
+  ["b", "a", "tâches pas encore signalées pour ce motif", true],
+  ["a", "n", "liste des tâches (JSON)", true],
+  ["cadre", "loop", "pour chaque tâche", "n", "b", 45],
+  ["n", "n", "composer le message de rappel"],
+  ["n", "a", "POST /signalements (tâche, motif)"],
+  ["a", "b", "insérer le signalement"],
+  ["a", "n", "201", true],
+  ["fin"],
+  ["fin"],
+  ["u", "s", "ouvrir le suivi des tâches"],
+  ["s", "b", "lister_taches()"],
+  ["b", "s", "tâches, statuts et signalements", true],
+  ["s", "u", ["tâches par échéance,", "« rappelée par n8n le … »"], true],
+  ["cadre", "opt", "changement de statut", "u", "b", 70],
+  ["u", "s", "choisir le nouveau statut"],
+  ["s", "b", "changer_statut(tâche, statut)"],
+  ["fin"],
+];
+
+const svg = document.createElementNS(NS, "svg");
+document.getElementById("schema").appendChild(svg);
+const fond = el("g", {}), devant = el("g", {});
+svg.append(fond, devant);
+
+function el(nom, attrs, parent) {
+  const e = document.createElementNS(NS, nom);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function texte(x, y, t, opts = {}, parent = devant) {
+  const e = el("text", { x, y, "font-size": opts.taille || 19, "text-anchor": opts.ancre || "start",
+                         "font-weight": opts.gras ? "bold" : "normal" }, parent);
+  e.textContent = t;
+  return e;
+}
+const par = Object.fromEntries(PARTICIPANTS.map(p => [p.id, p]));
+
+// --- Symboles des participants (en haut, puis répétés en bas comme PlantUML) -------------------
+function symbole(p, haut) {
+  const g = el("g", { fill: GRIS, stroke: TRAIT, "stroke-width": 1.6 }, devant);
+  const x = p.x, c = haut + 38;  // centre vertical du symbole
+  if (p.type === "acteur") {
+    el("circle", { cx: x, cy: haut + 11, r: 11 }, g);
+    el("path", { d: `M${x} ${haut + 22} V${haut + 52} M${x - 22} ${haut + 32} H${x + 22}` +
+                    ` M${x - 20} ${haut + 76} L${x} ${haut + 52} L${x + 20} ${haut + 76}`, fill: "none" }, g);
+  } else if (p.type === "frontiere") {
+    el("path", { d: `M${x - 34} ${c - 22} V${c + 22} M${x - 34} ${c} H${x - 10}`, fill: "none" }, g);
+    el("circle", { cx: x + 12, cy: c, r: 22 }, g);
+  } else if (p.type === "controle") {
+    el("circle", { cx: x, cy: c, r: 22 }, g);
+    el("path", { d: `M${x + 4} ${c - 32} L${x - 6} ${c - 22} L${x + 5} ${c - 14}`, fill: "none",
+                 "stroke-width": 2 }, g);
+  } else if (p.type === "base") {
+    const l = 34, h = 70, t = haut + 4;
+    el("path", { d: `M${x - l} ${t + 9} V${t + h - 9} A${l} 9 0 0 0 ${x + l} ${t + h - 9} V${t + 9}` +
+                    ` A${l} 9 0 0 0 ${x - l} ${t + 9} Z` }, g);
+    el("path", { d: `M${x - l} ${t + 9} A${l} 9 0 0 0 ${x + l} ${t + 9}`, fill: "none" }, g);
+  }
+}
+const HAUT = 6, NOM_Y = HAUT + 104;
+for (const p of PARTICIPANTS) {
+  symbole(p, HAUT);
+  texte(p.x, NOM_Y, p.nom, { ancre: "middle", taille: 21 });
+}
+
+// --- Messages et cadres ------------------------------------------------------------------------
+let y = NOM_Y + 30;
+const PAS = 50, LIGNE = 23;
+const pile = [];
+
+function fleche(x1, x2, yy, retour) {
+  el("line", { x1, y1: yy, x2, y2: yy, stroke: TRAIT, "stroke-width": 1.4,
+               "stroke-dasharray": retour ? "4 4" : "none" }, devant);
+  const d = x2 > x1 ? 1 : -1;
+  if (retour) {
+    el("path", { d: `M${x2 - d * 12} ${yy - 7} L${x2} ${yy} L${x2 - d * 12} ${yy + 7}`, fill: "none",
+                 stroke: TRAIT, "stroke-width": 2 }, devant);
+  } else {
+    el("path", { d: `M${x2} ${yy} L${x2 - d * 13} ${yy - 6} L${x2 - d * 9} ${yy} L${x2 - d * 13} ${yy + 6} Z`,
+                 fill: TRAIT, stroke: TRAIT, "stroke-width": 1 }, devant);
+  }
+}
+
+for (const e of ETAPES) {
+  if (e[0] === "cadre") {
+    const [, mot, garde, de, vers, marge] = e;
+    pile.push({ mot, garde, x1: par[de].x - marge, x2: par[vers].x + marge, y1: y - 8 });
+    y += 58;
+    continue;
+  }
+  if (e[0] === "fin") {
+    const c = pile.pop();
+    const h = y - 18 - c.y1;
+    el("rect", { x: c.x1, y: c.y1, width: c.x2 - c.x1, height: h, fill: "none", stroke: TRAIT,
+                 "stroke-width": 2 }, devant);
+    const lt = 78, ht = 28;
+    el("path", { d: `M${c.x1} ${c.y1} H${c.x1 + lt} V${c.y1 + ht - 10} L${c.x1 + lt - 10} ${c.y1 + ht}` +
+                    ` H${c.x1} Z`, fill: "#EEEEEE", stroke: TRAIT, "stroke-width": 2 }, devant);
+    texte(c.x1 + 14, c.y1 + 20, c.mot, { gras: true, taille: 19 });
+    texte(c.x1 + lt + 16, c.y1 + 19, `[${c.garde}]`, { gras: true, taille: 16 });
+    y += 22;
+    continue;
+  }
+  const [de, vers, libelle, retour] = e;
+  const lignes = Array.isArray(libelle) ? libelle : [libelle];
+  y += (lignes.length - 1) * LIGNE;
+  const x1 = par[de].x, x2 = par[vers].x;
+  if (de === vers) {
+    lignes.forEach((t, k) => texte(x1 + 13, y - 8 - (lignes.length - 1 - k) * LIGNE, t));
+    el("path", { d: `M${x1} ${y} H${x1 + 76} V${y + 26} H${x1 + 4}`, fill: "none", stroke: TRAIT,
+                 "stroke-width": 1.4 }, devant);
+    el("path", { d: `M${x1 + 2} ${y + 26} L${x1 + 15} ${y + 20} L${x1 + 11} ${y + 26} L${x1 + 15} ${y + 32} Z`,
+                 fill: TRAIT, stroke: TRAIT }, devant);
+    y += PAS + 18;
+    continue;
+  }
+  const gauche = Math.min(x1, x2);
+  lignes.forEach((t, k) => texte(gauche + 13, y - 9 - (lignes.length - 1 - k) * LIGNE, t));
+  fleche(x1 + (x2 > x1 ? 1 : -1), x2 + (x2 > x1 ? -2 : 2), y, retour);
+  y += PAS;
+}
+
+// --- Lignes de vie et symboles du bas ------------------------------------------------------------
+const basLignes = y - 10;
+for (const p of PARTICIPANTS) {
+  el("line", { x1: p.x, y1: NOM_Y + 10, x2: p.x, y2: basLignes, stroke: TRAIT, "stroke-width": 1,
+               "stroke-dasharray": "5 5" }, fond);
+  texte(p.x, basLignes + 26, p.nom, { ancre: "middle", taille: 21 });
+  symbole(p, basLignes + 36);
+}
+const largeur = Math.max(...PARTICIPANTS.map(p => p.x)) + 90;
+const hauteur = basLignes + 36 + 84;
+svg.setAttribute("width", largeur);
+svg.setAttribute("height", hauteur);
+svg.setAttribute("viewBox", `0 0 ${largeur} ${hauteur}`);
+</script>
+</body>
+</html>

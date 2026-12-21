@@ -1,0 +1,76 @@
+{
+  "reunion": "reunion_03",
+  "modele": "qwen2.5:3b",
+  "indices": true,
+  "transcription": "dialogue du scénario",
+  "duree_s": 582.2,
+  "genere_le": "2026-12-18T19:03:49",
+  "num_thread": 3,
+  "num_ctx": 8192,
+  "erreur": null,
+  "compte_rendu": {
+    "contexte": "Règlement de compte de la réunion tenue le mardi 8 décembre 2026",
+    "points_discutes": [
+      "Toky propose deux options : un site WordPress avec WooCommerce pour la boutique (9.5 millions ariary, 6 semaines) et un développement sur mesure (9.5 millions ariary, 3 mois). Julie refuse l'option sur mesure et choisit l'option A.",
+      "Julie a 40 produits à vendre. Toky suggère de faire un site en français et en anglais. Julie accepte.",
+      "Toky demande des photos et des textes pour le site. Julie les enverra vendredi prochain.",
+      "Nirina demande le devis détaillé à Toky. Toky le lui envoie demain.",
+      "Julie demande le nom de domaine. Toky l'achète pour l'entreprise.",
+      "Toky demande les accès de l'ancien site. Julie les récupère auprès de son neveu.",
+      "Toky propose de se revoir le jeudi 17 décembre pour présenter la maquette de la page d'accueil.",
+      "Julie accepte de se revoir le jeudi 17 décembre pour présenter la maquette de la page d'accueil."
+    ],
+    "decisions": [
+      {
+        "description": "Julie choisit l'option A (site WordPress avec WooCommerce) pour son site.",
+        "extrait_source": "Nirina : Alors c'est parfait pour WordPress. Donc, on part sur l'option A ?\nJulie : Oui, on part sur l'option A."
+      },
+      {
+        "description": "Julie demande des photos et des textes pour son site.",
+        "extrait_source": "Toky : Julie, vous pouvez nous envoyer les photos des produits et les textes ?\nJulie : Oui, je vous les envoie vendredi prochain."
+      },
+      {
+        "description": "Julie demande les accès de l'ancien site.",
+        "extrait_source": "Toky : Julie, vous pouvez récupérer les accès de l'ancien site auprès de lui ?\nJulie : Oui, je lui demande."
+      },
+      {
+        "description": "Toky propose de se revoir le jeudi 17 décembre pour présenter la maquette de la page d'accueil.",
+        "extrait_source": "Nirina : Je propose le jeudi 17 décembre.\nJulie : Jeudi 17, ça me va. Le matin, plutôt."
+      },
+      {
+        "description": "Toky prépare une maquette de la page d'accueil pour la prochaine réunion.",
+        "extrait_source": "Toky : Toky, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ?\nJulie : Oui, je la prépare pour la prochaine réunion, en français et en anglais."
+      }
+    ],
+    "taches": [
+      {
+        "description": "Julie envoie les photos et les textes pour son site vendredi prochain.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Toky : Julie, vous pouvez nous envoyer les photos des produits et les textes ?\nJulie : Oui, je vous les envoie vendredi prochain."
+      },
+      {
+        "description": "Nirina envoie le devis détaillé à Toky demain.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Nirina : Tu lui envoies le devis détaillé ?\nToky : Oui, je vous l'envoie demain, pour signature."
+      },
+      {
+        "description": "Julie récupère les accès de l'ancien site auprès de son neveu.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Toky : Julie, vous pouvez récupérer les accès de l'ancien site auprès de lui ?\nJulie : Oui, je lui demande."
+      },
+      {
+        "description": "Toky prépare une maquette de la page d'accueil pour la prochaine réunion.",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "Toky : Toky, tu peux préparer une maquette de la page d'accueil pour la prochaine réunion ?\nJulie : Oui, je la prépare pour la prochaine réunion, en français et en anglais."
+      }
+    ]
+  }
+}

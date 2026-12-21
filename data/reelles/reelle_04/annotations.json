@@ -1,0 +1,56 @@
+{
+  "id": "reelle_04",
+  "titre": "Fin de la sélection des films d'un événement de projection dans un cinéma art déco",
+  "date_reunion": null,
+  "participants": [],
+  "compte_rendu": {
+    "contexte": "Trois personnes préparent un événement de projection de films dans un cinéma et notent leurs réponses au fur et à mesure sur une tablette. Dans cet extrait, la fin de la réunion, elles complètent la liste des films, rédigent l'explication du choix du cinéma, parlent des pauses entre les films et du public, puis récapitulent leurs choix.",
+    "points_discutes": [
+      "Place de Rosa Parks dans la liste : juste après Frida Kahlo (deux films sur des femmes d'affilée) ou en alternance ; la liste est notée sans ordre et le choix sera rediscuté",
+      "Rosa Parks présentée comme une personne simple dont l'action a changé une vision du monde ; orthographe du nom épelée (« p a r k »)",
+      "Les deux derniers films : d'abord un historique et un suspense, puis l'idée de ne garder que l'historique, puisque les films historiques retenus ont déjà du suspense et qu'on peut choisir un seul thème",
+      "Humour : le film de Charlie Chaplin suffit à rendre l'ensemble plus léger",
+      "Un sujet plus actuel est suggéré, puis Titanic est proposé : un événement historique et une romance, un grand succès qui touche tout public et attire toujours, qui entre aussi dans la catégorie historique (l'entêtement d'un capitaine qui mène à la mort de plusieurs centaines de personnes) ; objection : le film est lent",
+      "Nombre de films : « nos huit films » est corrigé, la liste en compte neuf ; un dixième film est jugé inutile",
+      "Explication du choix du cinéma, déjà notée en partie sur la tablette : une expérience en soi grâce à la beauté du bâtiment ; complétée par un petit cinéma plus intimiste et convivial, plus facile à organiser, avec moins d'intendance qu'une « usine à gaz »",
+      "Pauses entre les films : après trois films de deux heures, il faut une pause (un quart d'heure à vingt minutes, pause café) ; idées pour les occuper, sans décision : un intervenant qui présente l'architecture et l'histoire du bâtiment (souvenir d'une visite des coulisses d'un théâtre), de petits stands, plus faciles à organiser dans un petit cinéma",
+      "Public : les films sont tout public, les enfants peuvent venir (par exemple pour Pasteur), la seule difficulté étant la durée",
+      "Récapitulatif final : genre historique, cinéma art déco et neuf films (Amadeus, Pasteur, Charlemagne, Départ en Syrie, Le Dictateur de Charlie Chaplin, Les Temps modernes, Frida Kahlo, Rosa Parks, Titanic) ; l'ordre de projection n'est pas encore fait"
+    ],
+    "decisions": [
+      {
+        "description": "Un seul genre est gardé, l'historique : le suspense n'est plus un genre à part",
+        "extrait_source": "autant rester plutôt peut-être que sur l historique"
+      },
+      {
+        "description": "Titanic complète la sélection, arrêtée à neuf films sans dixième : Amadeus, Pasteur, Charlemagne, Départ en Syrie, Le Dictateur, Les Temps modernes, Frida Kahlo, Rosa Parks et Titanic",
+        "extrait_source": "c'est bon neuf on on part sur ceux-là"
+      },
+      {
+        "description": "Des pauses avec de petits événements (intermèdes) sont prévues entre les films",
+        "extrait_source": "on pourrait avoir des petits én- événements entre chaque film"
+      },
+      {
+        "description": "Titanic sera projeté en dernier",
+        "extrait_source": "à part qu on finirait sur titanic"
+      },
+      {
+        "description": "Les projections sont tout public, sans limite d'âge pour les enfants",
+        "extrait_source": "du coup c'est tout public oui c'est tout public oui"
+      },
+      {
+        "description": "L'événement aura lieu dans un cinéma art déco, une petite salle plus intimiste et conviviale",
+        "extrait_source": "on partirait sur un genre historique dans un cinéma d art déco"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Fixer l'ordre de projection des films (seul Titanic est placé, en dernier)",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "tu notes et après on va rediscuter le choix"
+      }
+    ]
+  }
+}

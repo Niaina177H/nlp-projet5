@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Workflow d'enregistrement</title>
+<style>
+  @font-face { font-family: "plex-sans"; src: url("../../../app/static/polices/IBMPlexSans-Regular.ttf"); }
+  @font-face { font-family: "plex-sans"; font-weight: 600; src: url("../../../app/static/polices/IBMPlexSans-SemiBold.ttf"); }
+  @font-face { font-family: "plex-serif"; src: url("../../../app/static/polices/IBMPlexSerif-Regular.ttf"); }
+  :root { --encre: #1B2330; --gris: #5A6575; --filet: #D9DEE6; --bleu: #2443A6; --vert: #E3F7E7;
+          --rose: #FBE3EA; --rose-texte: #7A1235; }
+  body { margin: 0; background: white; }
+  #schema { position: relative; width: 1500px; height: 560px; background: white;
+            font-family: "plex-sans", sans-serif; color: var(--encre); }
+  .titre { position: absolute; left: 30px; top: 22px; font-family: "plex-serif", serif; font-size: 30px; }
+  .sous-titre { position: absolute; left: 30px; top: 66px; font-size: 16px; color: var(--gris); }
+  .noeud { position: absolute; box-sizing: border-box; border: 1.6px solid var(--filet);
+           border-radius: 12px; background: white; padding: 12px 14px; }
+  .noeud.declencheur { border-left: 6px solid #E8833A; }
+  .noeud.http { border-left: 6px solid var(--bleu); }
+  .noeud.reponse { border-left: 6px solid #2E9E5B; }
+  .noeud.erreur { border-left: 6px solid #A3214B; background: var(--rose); }
+  .type { font-size: 12.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--gris); }
+  h3 { margin: 3px 0 6px; font-size: 18px; font-weight: 600; }
+  p { margin: 0; font-size: 14px; line-height: 1.4; color: var(--gris); }
+  code { font-family: "plex-sans", monospace; color: var(--bleu); font-weight: 600; font-size: 13.5px; }
+  svg { position: absolute; left: 0; top: 0; }
+  .etiquette { font-size: 13px; fill: var(--gris); font-family: "plex-sans", sans-serif; }
+  .note { position: absolute; left: 30px; top: 500px; font-size: 14px; color: var(--gris); width: 1440px; }
+</style>
+</head>
+<body>
+<div id="schema">
+  <div class="titre">Workflow n8n « Compte rendu : enregistrement des tâches »</div>
+  <div class="sous-titre">Fichier n8n/workflows/enregistrement-taches.json. Déclenché par l'application quand l'utilisateur valide un compte rendu.</div>
+
+  <div class="noeud declencheur" style="left:30px; top:140px; width:320px; height:200px;">
+    <div class="type">Webhook</div>
+    <h3>Compte rendu validé</h3>
+    <p><code>POST /webhook/taches</code><br>Reçoit le JSON envoyé par Streamlit : identifiant, titre, date de la réunion, tâches. Répond seulement quand le dernier nœud a répondu.</p>
+  </div>
+
+  <div class="noeud http" style="left:420px; top:140px; width:360px; height:200px;">
+    <div class="type">HTTP Request</div>
+    <h3>Enregistrer en base</h3>
+    <p><code>POST 127.0.0.1:8765/reunions</code><br>L'API locale valide chaque tâche avec le modèle Pydantic, puis écrit la réunion et ses tâches dans SQLite. Code HTTP renvoyé tel quel.</p>
+  </div>
+
+  <div class="noeud reponse" style="left:900px; top:110px; width:560px; height:150px;">
+    <div class="type">Respond to Webhook</div>
+    <h3>Réponse de l'API</h3>
+    <p>Renvoie à l'application la réponse de l'API : <b>201</b> tâches enregistrées, <b>409</b> réunion déjà envoyée, <b>422</b> données invalides.</p>
+  </div>
+
+  <div class="noeud erreur" style="left:900px; top:300px; width:560px; height:150px;">
+    <div class="type">Respond to Webhook</div>
+    <h3>API injoignable</h3>
+    <p>Sortie d'erreur du nœud précédent : répond <b>503</b>. L'application affiche alors qu'il faut lancer l'API locale.</p>
+  </div>
+
+  <svg width="1500" height="560" viewBox="0 0 1500 560">
+    <defs>
+      <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+        <path d="M0,0 L10,5 L0,10 z" fill="#1B2330"/>
+      </marker>
+    </defs>
+    <g stroke="#1B2330" stroke-width="2" fill="none" marker-end="url(#fleche)">
+      <line x1="352" y1="240" x2="416" y2="240"/>
+      <polyline points="782,220 846,220 846,185 896,185"/>
+      <polyline points="782,280 846,280 846,375 896,375"/>
+    </g>
+    <text class="etiquette" x="790" y="212">succès</text>
+    <text class="etiquette" x="790" y="298">erreur</text>
+  </svg>
+  <div class="note">n8n n'écrit jamais directement dans la base : il n'existe pas de nœud SQLite dans n8n 2, et le passage par l'API garde un seul point de validation des données.</div>
+</div>
+</body>
+</html>

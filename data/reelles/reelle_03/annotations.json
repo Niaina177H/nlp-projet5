@@ -1,0 +1,47 @@
+{
+  "id": "reelle_03",
+  "titre": "Choix des genres et de la durée d'un festival de musique",
+  "date_reunion": null,
+  "participants": [],
+  "compte_rendu": {
+    "contexte": "Quatre personnes préparent un festival de musique. Dans cet extrait, elles choisissent les deux genres musicaux du festival, sa durée et la façon d'organiser les journées de concerts.",
+    "points_discutes": [
+      "Organisation par blocs de jours, un genre puis l'autre (par exemple six jours, trois par genre), pour ne pas mélanger les publics, comme l'avait fait le Delta Festival",
+      "Le rock à la fin du festival, parce que son public risque de « foutre le bordel » et qu'il serait difficile de ramasser les gobelets entre deux genres",
+      "Choix des genres : le jazz et le rock, qui permettent le plein air et attirent une tranche d'âge semblable ; la pop et la k-pop sont écartées, car les plus jeunes devraient venir avec leurs parents sur un festival de plusieurs jours (une participante objecte qu'au concert de BTS il y avait peu de parents)",
+      "Proposition d'inviter un groupe de rock connu à la fin des années 2000 (« Spring Off », puis « Off Spring ») ; débat sur l'âge du groupe et sur les styles de rock (pop rock, grunge, Nirvana), sans décision",
+      "Trois jours par genre remis en question : un concert dure deux heures au plus, il faudrait remplir les journées ; l'emploi du temps de la journée reste à voir et dépend des invités ; il faut inviter six artistes, trois par genre",
+      "Concerts le matin : proposition de faire jouer les artistes les moins connus en ouverture et de faire trois artistes par soir ; objection : en festival personne n'est levé à 10 h (expériences de festivals, camping à l'extérieur) ; un « jazz lunch » est évoqué, puis une plage horaire de 14 h à 1 h du matin, sans décision",
+      "Festival plus court mais plus intense, avec des groupes qui se succèdent en roulement : chacun vient aux horaires qui l'intéressent",
+      "Durée des morceaux : avec les improvisations, un morceau de jazz peut durer dix minutes, un bon morceau de rock environ cinq minutes",
+      "Durée ramenée à « deux jours deux jours », un format « petit week-end » adapté aux étudiants qui ont cours en semaine ; les vacances d'été sont évoquées comme période possible, sans être retenues"
+    ],
+    "decisions": [
+      {
+        "description": "Les deux genres du festival sont le jazz et le rock",
+        "extrait_source": "du coup on part on part sur jazz rock"
+      },
+      {
+        "description": "Les genres se suivent sans se mélanger, le rock passe à la fin du festival",
+        "extrait_source": "et tant qu à faire mettre le rock à la fin"
+      },
+      {
+        "description": "Les groupes se succèdent en roulement, sur un festival plus court mais plus intense",
+        "extrait_source": "ouais avec un roulement ouais ok je suis chaud"
+      },
+      {
+        "description": "Durée du festival : « deux jours deux jours » au lieu de trois jours de jazz et trois jours de rock",
+        "extrait_source": "on partirait sur deux jours euh deux jours"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Inviter six artistes, trois de jazz et trois de rock",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": null,
+        "extrait_source": "on doit inviter six artistes"
+      }
+    ]
+  }
+}

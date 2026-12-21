@@ -1,0 +1,69 @@
+{
+  "id": "reelle_06",
+  "titre": "Organisation d'un concert : répartition des premières tâches",
+  "date_reunion": null,
+  "participants": [],
+  "compte_rendu": {
+    "contexte": "Réunion de planification d'un concert organisé par une association, avec deux têtes d'affiche, prévu l'année prochaine. Dans l'extrait, les participants listent les premières tâches à lancer (salle, artistes, matériel, recrutement, budget) et se les répartissent.",
+    "points_discutes": [
+      "Réservation de la salle : connaître ses dates disponibles et savoir si elle travaille déjà avec d'autres entreprises (bar, sécurité, ménage, ingénieurs du son) ou si c'est à l'association de les contacter",
+      "Calendrier : il faut commencer tout de suite, six mois avant le concert, ce qui n'est jamais trop tôt à cause des aléas",
+      "Communication et prise de contact avec les deux têtes d'affiche pour connaître leurs plannings de l'année prochaine et trouver une date ; le planning des artistes et celui de la salle passent en premier, beaucoup de choses en découleront",
+      "Organisation : un responsable par tâche, qui peut ensuite déléguer aux stagiaires ou à des membres de l'association (par exemple pour contacter des entreprises de sécurité, s'il le faut)",
+      "Location de matériel : transport du matériel en camion, infrastructures déjà installées dans la salle (pas besoin de les louer, selon l'un des participants), eau et boissons à apporter, instruments spécifiques demandés par les artistes",
+      "Recrutement des personnes qui assisteront pendant l'événement (stagiaires ou bénévoles) : combien de personnes, comment et quel jour les former, ou passer par une boîte ou une agence d'intérim ; cela dépend du budget",
+      "Budget : voir le comptable de l'association (Charles, d'après l'un des participants) pour connaître le budget disponible ; le budget prévisionnel revient au comptable, pas à l'équipe"
+    ],
+    "decisions": [
+      {
+        "description": "Les préparatifs commencent dès maintenant, six mois avant le concert",
+        "extrait_source": "il faut commencer euh ben là quasiment là maintenant quoi six mois avant moi je dirais ouais ouais d'accord"
+      },
+      {
+        "description": "Chaque tâche a un responsable, qui peut ensuite la déléguer",
+        "extrait_source": "l idée c'est pour avoir quelqu'un qui est responsable à ce niveau là voilà et après tu peux déléguer"
+      }
+    ],
+    "taches": [
+      {
+        "description": "Prendre rendez-vous avec la salle : dates disponibles et entreprises avec lesquelles elle travaille (bar, sécurité, ménage, son)",
+        "responsable": null,
+        "responsable_piste": "205",
+        "echeance": null,
+        "echeance_texte": "six mois avant",
+        "extrait_source": "ça je peux m en charger euh amorcer on va dire euh les premières communications avec la salle"
+      },
+      {
+        "description": "Contacter les deux têtes d'affiche pour connaître leurs plannings et leurs disponibilités de l'année prochaine",
+        "responsable": null,
+        "responsable_piste": "205",
+        "echeance": null,
+        "echeance_texte": "six mois avant",
+        "extrait_source": "tu t'en charges euh de cette tâche euh je me charge oui éventuellement de ça"
+      },
+      {
+        "description": "S'occuper de la location et du transport du matériel, dont les instruments spécifiques demandés par les artistes",
+        "responsable": null,
+        "responsable_piste": "204",
+        "echeance": null,
+        "echeance_texte": "six mois avant",
+        "extrait_source": "je m'en charge ça ça tu t en charges alors hein"
+      },
+      {
+        "description": "Organiser le recrutement et la formation des stagiaires ou bénévoles qui assisteront pendant l'événement",
+        "responsable": null,
+        "responsable_piste": "204",
+        "echeance": null,
+        "echeance_texte": "un mois avant",
+        "extrait_source": "recrutement je pense que c'est moi qui s en charge"
+      },
+      {
+        "description": "Voir le comptable de l'association pour connaître le budget disponible et le budget prévisionnel",
+        "responsable": null,
+        "echeance": null,
+        "echeance_texte": "aussitôt",
+        "extrait_source": "une des tâches ça serait quand même de de voir le comptable"
+      }
+    ]
+  }
+}
